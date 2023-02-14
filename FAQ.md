@@ -64,6 +64,7 @@ First of all, you will have direct access to developers who can answer any of yo
 
 The second point is community. You can share your progress, and ask for help or collaboration.
 
+***
 ### 11. Do I receive any special treats if I become Supporter/Patreon?
 Yes and no.
 
