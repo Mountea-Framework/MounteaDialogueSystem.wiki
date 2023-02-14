@@ -15,3 +15,5 @@ Other similar to Dark Souls.
 
 # Creating Dialogue Trees
 Right click, Mountea Dialogue, Mountea Dialogue Tree
+![image](https://user-images.githubusercontent.com/37410226/218872710-7216e224-79d7-46e5-80a5-4f540b945e67.png)
+
