@@ -4,12 +4,11 @@ This is an early version and will be updated!
 `Edit` / `Project Settings` / `Mountea Framework` / `Mountea Dialogue System`
 
 ## Theme
-![image](https://user-images.githubusercontent.com/37410226/219471657-dde0e7c8-0717-44c2-98ae-86ba28054299.png)
-![image](https://user-images.githubusercontent.com/37410226/219471677-1a1a844c-18e6-43ed-8536-85274ecfe848.png)
-
-
-
-HERE COMES IMAGE
+<p align="center" width="100%">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219471657-dde0e7c8-0717-44c2-98ae-86ba28054299.png">
+<img width="5%" src="">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219472388-b13a9afa-71e4-4822-87aa-85af75e05008.png">
+</p>
 
 # Dialogue Data
 Data Table from plugin duplicate, populate, use, profit.
