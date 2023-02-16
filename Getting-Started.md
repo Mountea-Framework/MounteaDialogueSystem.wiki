@@ -4,11 +4,8 @@ This is an early version and will be updated!
 `Edit` / `Project Settings` / `Mountea Framework` / `Mountea Dialogue System`
 
 ## Theme
-<p align="center" width="100%">
-    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219471657-dde0e7c8-0717-44c2-98ae-86ba28054299.png">
-<img width="5%" src="">
-    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219472388-b13a9afa-71e4-4822-87aa-85af75e05008.png">
-</p>
+Almost all elements are affected by Themes.
+![image](https://user-images.githubusercontent.com/37410226/219474308-e58671e1-c9c9-4d5c-81d8-3f4c2f71eb28.png)
 
 # Dialogue Data
 Data Table from plugin duplicate, populate, use, profit.
