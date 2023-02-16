@@ -4,7 +4,9 @@ This is an early version and will be updated!
 `Edit` / `Project Settings` / `Mountea Framework` / `Mountea Dialogue System`
 
 ## Theme
-![image](https://user-images.githubusercontent.com/37410226/219132093-3b02ed70-f67e-43a0-a1e4-caa2535bc577.png)
+![image](https://user-images.githubusercontent.com/37410226/219471657-dde0e7c8-0717-44c2-98ae-86ba28054299.png)
+![image](https://user-images.githubusercontent.com/37410226/219471677-1a1a844c-18e6-43ed-8536-85274ecfe848.png)
+
 
 
 HERE COMES IMAGE
