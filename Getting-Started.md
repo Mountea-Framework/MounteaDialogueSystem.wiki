@@ -117,3 +117,22 @@ Default settings can be found here: `Window`/`Project Settings`/`Mountea Framewo
 Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality. Runtime settings contain two categories, which are:
 * User Interface
 * Subtitles
+
+### User Interface
+User Interface category contains options to tweak what UI is displayed for the Dialogue. Version 1.0.0.x comes with this options:
+* Default Dialogue Widget Class
+* Input Mode
+
+#### Default Dialogue Widget Class
+Default Dialogue Widget Class is used to determine what User Interface class is used for Dialogue. 
+
+❗ This value is not mandatory for funtionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.
+
+❗ Default Dialogie Widget class must implement `IMounteaDialogueManagerInterface` in order to be displayed in the dropdown.
+
+#### Input Mode
+This value provides information whether player is allowed to use just UI or Game and UI inputs during dialogues.
+
+❗ This value is only informative and does not provide any logic by its own.
+
+### Subtitles
