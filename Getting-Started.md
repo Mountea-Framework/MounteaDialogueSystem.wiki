@@ -40,11 +40,11 @@ If you have already the plugin claimed, simply select the plugin and install it 
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
 
 ## GitHub release <a name="github-download"></a>
-If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/ActorInteractionPlugin/releases). 
+If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases). 
 
 There are always two versions:
-* ActorInteractionPlugin
-* ActorInteractionPlugin_Binaries
+* MounteaDialogueSystem
+* MounteaDialogueSystem_Binaries
 
 The _Binaries_ version skips the code build when opening the project and is recommended for Blueprint-based projects.
 
