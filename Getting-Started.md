@@ -110,7 +110,7 @@ Dialogue System comes with two configurations, one for Runtime (Game) and the ot
 
 Default settings can be found here: `Window`/`Project Settings`/`Mountea Framework`
 <p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/229531105-95c916dd-57b6-44ac-b73b-51fea1aebdc2.png">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/229556813-1ddbb06c-eccc-41e4-a6f8-efb7b2b30419.png">
 </p>
 
 ## Dialogue Defaults <a name="dialogue-before-start"></a>
