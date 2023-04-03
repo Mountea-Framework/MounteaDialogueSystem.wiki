@@ -1,22 +1,104 @@
-This is an early version and will be updated!
+# Table of contents
+1. [Download the Plugin](#download)
+    1. [Marketplace](#marketplace-download)
+    2. [GitHub](#github-download)
+2. [Instal the Plugin](#install)
+    1. [Marketplace](#marketplace-install)
+    2. [GitHub](#github-install)
+        1. [Game Folder](#game-github-install)
+        1. [Engine Folder](#engine-github-install)
+3. [Enable the Plugin](#enable)
+    1. [Marketplace](#marketplace-enable)
+    2. [GitHub](#github-enable)
+4. [Open the Project](#open-project)
+5. [Before you Start](#before-start)
+    1. [Collision Channels](#collision-before-start)
+        1. [Config Files](#config-collision-before-start)
+        2. [Project Settings](#settings-collision-before-start)
+    2. [Interaction Defaults](#defaults-before-start)
+6. [Interactor Component](#interactor-component)
+    1. [Add Component](#add-interactor-component)
+    2. [Setup Component](#setup-interactor-component)
+        1. [Custom Trace Start](#customtrace-setup-interactor-component)
+7. [Interactable Component](#interactable-component)
+    1. [Prepare Actor](#prepare-interactable-component)
+    2. [Add Component](#add-interactable-component)
+    3. [Setup Component](#setup-interactable-component)
+        1. [Interactable Data](#data-setup-interactable-component)
+        2. [Widget Class](#widget-setup-interactable-component)
+8. [Fix Issues](#play-editor)
+    1. [Widget Size](#widget-play-editor)
+    2. [Fix Highlights](#highlights-play-editor)
+        1. [Highlights through Player Pawn](#player-highlights-play-editor)
+    3. [Fix Input](#input-play-editor)
 
-# Configuration
-`Edit` / `Project Settings` / `Mountea Framework` / `Mountea Dialogue System`
+***
+# 1. Download the Plugin <a name="download"></a>
+## Marketplace <a name="marketplace-download"></a>
+If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).
 
-## Theme
-Explanation of how themes work and what they affect.
+If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
 
-# Dialogue Data
-Explanation how to use Dialogue data.
-Explanation which Data Table is supported.
+## GitHub release <a name="github-download"></a>
+If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/ActorInteractionPlugin/releases). 
 
-# User Interface
-At least two Widget sets for UI.
-One stealing from Witcher 2/3.
-Other similar to Dark Souls.
+There are always two versions:
+* ActorInteractionPlugin
+* ActorInteractionPlugin_Binaries
 
-# Creating Dialogue Trees
-Explanation on how to make new:
-1. Dialogue Tree
-2. Dialogue Decorator
+The _Binaries_ version skips the code build when opening the project and is recommended for Blueprint-based projects.
 
+***
+# 2. Instal the Plugin <a name="install"></a>
+## Marketplace <a name="marketplace-install"></a>
+Epic Games Launcher does the job for you, so you can continue to another chapter.
+
+## GitHub <a name="github-install"></a>
+With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
+
+### Game Folder <a name="game-github-install"></a>
+If you instal the plugin in Game Folder, this plugin will be available for this specific project only. If you are using the Blueprint project, it might require creating a dummy C++ class for packaging.
+
+Installation to Game Folder requires you to drop the plugin into: `...`/`ProjectFolder`/`Plugins`
+
+If you have no `Plugins` folder, simply create a new one.
+
+### Engine Folder <a name="engine-github-install"></a>
+If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.
+
+Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/
+
+Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
+
+***
+# 3. Enable the Plugin <a name="enable"></a>
+## Marketplace <a name="marketplace-enable"></a>
+If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
+
+<p align="center" width="100%">
+    <img width="35%" src="https://user-images.githubusercontent.com/37410226/219002944-7f3baaec-5b25-4ad2-bc50-812db0c8b480.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219003180-ea75f536-2039-4c2e-bca9-89ce2aaa1c26.png">
+</p>
+
+It will ask you to restart your Editor.
+
+## GitHub <a name="github-enable"></a>
+If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
+
+It will ask you to restart your Editor.
+
+***
+# 4. Open the Project <a name="open-project"></a>
+If you are opening the project for the first time, you will be greeted by a `Welcome Screen`. This popup window shows:
+* If you open the project for the first time
+* If a new version is released
+
+`Welcome Screen` contains useful links as well as full **Changelog**, so you can see what version with what features.
+
+❗ `Welcome Screen` requests those data from GitHub page, so if you have no access to the internet, this popup will not show any Changelog information ❗
+
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png">
+</p>
+
+***
