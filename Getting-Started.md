@@ -118,7 +118,7 @@ Dialogue Defaults are the Runtime (Game) default values we are using for in-game
 * User Interface
 * Subtitles
 
-### User Interface
+### User Interface <a name="UI-dialogue-before-start"></a>
 User Interface category contains options to tweak what UI is displayed for the Dialogue. Version 1.0.0.x comes with this options:
 * Default Dialogue Widget Class
 * Input Mode
@@ -135,4 +135,4 @@ This value provides information whether player is allowed to use just UI or Game
 
 ❗ This value is only informative and does not provide any logic by its own.
 
-### Subtitles
+### Subtitles <a name="subtitles-collision-before-start"></a>
