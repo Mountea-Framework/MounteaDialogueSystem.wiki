@@ -13,7 +13,7 @@
 4. [Open the Project](#open-project)
 5. [Before you Start](#before-start)
     1. [Dialogue Defaults](#dialogue-before-start)
-        1. [User Interface](#userInterface-dialogue-before-start)
+        1. [User Interface](#ui-dialogue-before-start)
         2. [Subtitles](#subtitles-collision-before-start)
             1. [UI Commands](#commands-subtitles-collision-before-start)
             2. [Visual Overrides](#override-subtitles-collision-before-start)
@@ -118,7 +118,7 @@ Dialogue Defaults are the Runtime (Game) default values we are using for in-game
 * User Interface
 * Subtitles
 
-### User Interface <a name="userInterface-dialogue-before-start"></a>
+### User Interface <a name="ui-dialogue-before-start"></a>
 User Interface category contains options to tweak what UI is displayed for the Dialogue. Version 1.0.0.x comes with this options:
 * Default Dialogue Widget Class
 * Input Mode
