@@ -76,7 +76,7 @@ Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_ve
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 <p align="center" width="100%">
-    <img width="35%" src="https://user-images.githubusercontent.com/37410226/219002944-7f3baaec-5b25-4ad2-bc50-812db0c8b480.png">
+    <img width="35%" src="https://user-images.githubusercontent.com/37410226/229511704-64b48aad-2f52-4dbd-a6e3-90f056396067.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/229511430-c27513bd-f0bb-4643-a06c-891f04ce9502.png">
 </p>
 
