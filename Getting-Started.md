@@ -102,3 +102,5 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 </p>
 
 ***
+# 5. Before you Start <a name="before-start">
+Before you start creating any super complex dialogue, there are a few steps that must be done. In order to make everything work, you should set up default values and. So let's start with those annoying configurations before so we can focus on dialogues later.
