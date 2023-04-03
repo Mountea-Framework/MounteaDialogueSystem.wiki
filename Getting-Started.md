@@ -103,5 +103,12 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 </p>
 
 ***
-# 5. Before you Start <a name="before-start">
+# 5. Before you Start <a name="before-start"></a>
 Before you start creating any super complex dialogue, there are a few steps that must be done. In order to make everything work, you should set up default values and. So let's start with those annoying configurations before so we can focus on dialogues later.
+
+Dialogue System comes with two configurations, one for Runtime (Game) and the other for Editor. We will go over both configurations in more detail in a second.
+
+Default settings can be found here: `Window`/`ProjectSettings`/`Mountea`
+
+## Dialogue Defaults <a name="dialogue-before-start"></a>
+Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality.
