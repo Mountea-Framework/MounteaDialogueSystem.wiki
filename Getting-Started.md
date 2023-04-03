@@ -98,7 +98,7 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 ❗ `Welcome Screen` requests those data from GitHub page, so if you have no access to the internet, this popup will not show any Changelog information ❗
 
 <p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/229512281-8acbbfc9-4c66-4f50-96ce-51c20c1100c0.png">
 </p>
 
 ***
