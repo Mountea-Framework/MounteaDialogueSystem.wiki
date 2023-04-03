@@ -110,9 +110,10 @@ Dialogue System comes with two configurations, one for Runtime (Game) and the ot
 
 Default settings can be found here: `Window`/`Project Settings`/`Mountea Framework`
 <p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/229557124-c8166364-5765-4ecd-9d01-1c4c8afeb4f1.png">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/229558550-e43385a7-079c-46b8-a969-f452de0020cc.png">
 </p>
 
-
 ## Dialogue Defaults <a name="dialogue-before-start"></a>
-Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality.
+Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality. Runtime settings contain two categories, which are:
+* User Interface
+* Subtitles
