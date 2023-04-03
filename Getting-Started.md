@@ -108,7 +108,10 @@ Before you start creating any super complex dialogue, there are a few steps that
 
 Dialogue System comes with two configurations, one for Runtime (Game) and the other for Editor. We will go over both configurations in more detail in a second.
 
-Default settings can be found here: `Window`/`ProjectSettings`/`Mountea`
+Default settings can be found here: `Window`/`Project Settings`/`Mountea Framework`
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/229531105-95c916dd-57b6-44ac-b73b-51fea1aebdc2.png">
+</p>
 
 ## Dialogue Defaults <a name="dialogue-before-start"></a>
 Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality.
