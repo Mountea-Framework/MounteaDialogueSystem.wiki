@@ -77,7 +77,7 @@ If you are opening the project for the first time, you need to enable the plugin
 
 <p align="center" width="100%">
     <img width="35%" src="https://user-images.githubusercontent.com/37410226/219002944-7f3baaec-5b25-4ad2-bc50-812db0c8b480.png">
-    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219003180-ea75f536-2039-4c2e-bca9-89ce2aaa1c26.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/229511430-c27513bd-f0bb-4643-a06c-891f04ce9502.png">
 </p>
 
 It will ask you to restart your Editor.
