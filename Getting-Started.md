@@ -143,7 +143,7 @@ Subtitles settings provide a lot of options to tweak out various options which a
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
 
 #### Update Frequency
-This value defines how often (per second) is UI updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, higher the performance impact. Higher the value, less smooth the output is. Generally good balance is 0.05s to achieve solid visual results combined with small performance impact.
+This value defines how often (per second) UI is updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, higher the performance impact. Higher the value, less smooth the output is. Generally good balance is 0.05s to achieve solid visual results combined with small performance impact.
 
 #### Skip Fade Duration
 This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally this value should not be changed, as this provides solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
@@ -164,8 +164,8 @@ Those values are used in this Widget Blueprint class:
 `/MounteaDialogueSystem/WBP/WBP_Dialogue`
 
 #### Allow Subtitles
-Quite self-explanatory option, which drives if Subtitles can even be shown.
+Quite a self-explanatory option, which drives if Subtitles can even be shown.
 
-Currently, C++ funtion is driven by this specific value, that means if this value is changed/saved in runtime, it must be overriden!
+Currently, C++ function is driven by this specific value, that means if this value is changed/saved in runtime, it must be overriden!
 
 #### Subtitles Settings <a name="override-subtitles-collision-before-start"></a>
