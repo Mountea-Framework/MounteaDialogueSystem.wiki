@@ -36,13 +36,11 @@
 ***
 # 1. Download the Plugin <a name="download"></a>
 ## Marketplace <a name="marketplace-download"></a>
-If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).
-
+If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).<br>
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
 
 ## GitHub release <a name="github-download"></a>
-If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases). 
-
+If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases).<br>
 There are always two versions:
 * MounteaDialogueSystem
 * MounteaDialogueSystem_Binaries
@@ -58,17 +56,13 @@ Epic Games Launcher does the job for you, so you can continue to another chapter
 With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
 
 ### Game Folder <a name="game-github-install"></a>
-If you instal the plugin in Game Folder, this plugin will be available for this specific project only. If you are using the Blueprint project, it might require creating a dummy C++ class for packaging.
-
-Installation to Game Folder requires you to drop the plugin into: `...`/`ProjectFolder`/`Plugins`
-
+If you instal the plugin in Game Folder, this plugin will be available for this specific project only. If you are using the Blueprint project, it might require creating a dummy C++ class for packaging.<br>
+Installation to Game Folder requires you to drop the plugin into: `...`/`ProjectFolder`/`Plugins`<br>
 If you have no `Plugins` folder, simply create a new one.
 
 ### Engine Folder <a name="engine-github-install"></a>
-If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.
-
-Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/
-
+If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.<br>
+Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/<br>
 Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
 
 ***
@@ -84,8 +78,7 @@ If you are opening the project for the first time, you need to enable the plugin
 It will ask you to restart your Editor.
 
 ## GitHub <a name="github-enable"></a>
-If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
-
+If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`<br>
 It will ask you to restart your Editor.
 
 ***
@@ -94,8 +87,7 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 * If you open the project for the first time
 * If a new version is released
 
-`Welcome Screen` contains useful links as well as full **Changelog**, so you can see what version with what features.
-
+`Welcome Screen` contains useful links as well as full **Changelog**, so you can see what version with what features.<br>
 ❗ `Welcome Screen` requests those data from GitHub page, so if you have no access to the internet, this popup will not show any Changelog information ❗
 
 <p align="center" width="100%">
@@ -104,8 +96,7 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 
 ***
 # 5. Before you Start <a name="before-start"></a>
-Before you start creating any super complex dialogue, there are a few steps that must be done. In order to make everything work, you should set up default values and. So let's start with those annoying configurations before so we can focus on dialogues later.
-
+Before you start creating any super complex dialogue, there are a few steps that must be done. In order to make everything work, you should set up default values and. So let's start with those annoying configurations before so we can focus on dialogues later.<br>
 Dialogue System comes with two configurations, one for Runtime (Game) and the other for Editor. We will go over both configurations in more detail in a second.
 
 Default settings can be found here: `Window`/`Project Settings`/`Mountea Framework`
@@ -126,31 +117,26 @@ User Interface category contains options to tweak what UI is displayed for the D
 #### Default Dialogue Widget Class
 Default Dialogue Widget Class is used to determine what User Interface class is used for Dialogue. 
 
-❗ This value is not mandatory for funtionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.
-
-❗ Default Dialogie Widget class must implement `IMounteaDialogueManagerInterface` in order to be displayed in the dropdown.
-
+❗ This value is not mandatory for funtionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.<br>
+❗ Default Dialogie Widget class must implement `IMounteaDialogueManagerInterface` in order to be displayed in the dropdown.<br>
 ❗ This value is by default empty and must be populated by hand.
 
 #### Input Mode
-This value provides information whether player is allowed to use just UI or Game and UI inputs during dialogues.
-
+This value provides information whether player is allowed to use just UI or Game and UI inputs during dialogues.<br>
 ❗ This value is only informative and does not provide any logic by its own.
 
 ### Subtitles <a name="subtitles-collision-before-start"></a>
-Subtitles settings provide a lot of options to tweak out various options which are then propagated to Widget Classes. Subtitle Settings can be ignored if better or different option is implemented, this serves just the __safe defaults__ purpose.
-
+Subtitles settings provide a lot of options to tweak out various options which are then propagated to Widget Classes. Subtitle Settings can be ignored if better or different option is implemented, this serves just the __safe defaults__ purpose.<br>
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
 
 #### Update Frequency
-This value defines how often (per second) UI is updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, higher the performance impact. Higher the value, less smooth the output is. Generally good balance is 0.05s to achieve solid visual results combined with small performance impact.
+This value defines how often (per second) is UI updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, higher the performance impact. Higher the value, less smooth the output is. Generally good balance is 0.05s to achieve solid visual results combined with small performance impact.
 
 #### Skip Fade Duration
 This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally this value should not be changed, as this provides solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
 
 #### Dialogue Widget Commands <a name="commands-subtitles-collision-before-start"></a>
-Dialogue Widget Commands is a list of string commands that define what actions is supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.
-
+Dialogue Widget Commands is a list of string commands that define what actions is supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
 There are a few hard-coded values which are in use by the the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
 * CreateDialogueWidget
 * CloseDialogueWidget
@@ -164,8 +150,7 @@ Those values are used in this Widget Blueprint class:
 `/MounteaDialogueSystem/WBP/WBP_Dialogue`
 
 #### Allow Subtitles
-Quite a self-explanatory option, which drives if Subtitles can even be shown.
-
-Currently, C++ function is driven by this specific value, that means if this value is changed/saved in runtime, it must be overriden!
+Quite self-explanatory option, which drives if Subtitles can even be shown.<br>
+Currently, C++ funtion is driven by this specific value, that means if this value is changed/saved in runtime, it must be overriden!
 
 #### Subtitles Settings <a name="override-subtitles-collision-before-start"></a>
