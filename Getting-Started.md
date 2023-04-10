@@ -1,4 +1,6 @@
-# Table of contents
+<details>
+<summary>Table of contents</summary>
+
 1. [Download the Plugin](#download)
     1. [Marketplace](#marketplace-download)
     2. [GitHub](#github-download)
@@ -32,6 +34,7 @@
 8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
     2. [Fix Input](#input-play-editor)
+</details>
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -172,13 +175,13 @@ What options Subtitles Settings provide you with? Basically the same you know fr
 All those settings are useful for making a nice font, which is readable while being editable using config write in runtime.
 
 ##### Subtitles Settings Override
-Subtitles Settings Override do nothing different than Subtitles Settings, but provides ability to specify **Row ID**.<br>
-But what actually is **Row ID**? The row ID is a unique identifier which consists of:
+Subtitles Settings Override do nothing different than Subtitles Settings, but provide ability to specify **Row ID**.<br>
+But what actually is **Row ID**? Row ID is unique identifier which consists of:
 * int index
 * Widget Class
 
-This way you can specify for each Dialogue Row what unique ID it has (in arange between 0 - 255).<br>
+This way you can specify for each Dialogue Row what unique ID it has (in range between 0 - 255).<br>
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230912666-29ae74df-5646-40f4-830b-7e576c5f071c.png">
 </p>
-This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
+This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without need to define any new widgets or any complex logic in Blueprints.
