@@ -154,3 +154,10 @@ Quite self-explanatory option, which drives if Subtitles can even be shown.<br>
 Currently, C++ funtion is driven by this specific value, that means if this value is changed/saved in runtime, it must be overriden!
 
 #### Subtitles Settings <a name="override-subtitles-collision-before-start"></a>
+Subtitles Settings are useful, very powerful tool providing a lot of versitality to tweak out subtitles visuals.<br>
+Subtitles Settings are split into two parts: 
+1. one is Subtitles Settings setting up the default subtitles
+2. other is Subtitles Settings Override settings, which give one more step to tweak out specific subtitles types
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/230910342-31220324-9d49-4d3b-808f-8c2df4ec8cb2.png">
+</p>
