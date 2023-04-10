@@ -161,3 +161,24 @@ Subtitles Settings are split into two parts:
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230910342-31220324-9d49-4d3b-808f-8c2df4ec8cb2.png">
 </p>
+
+##### Subtitles Settings
+What options Subtitles Settings provide you with? Basically the same you know from Widget Blueprints, ability to set:
+* Subtitles Color and Opacity
+* Subtitles Font with font fize and font material
+* Shadow offset
+* Shadow Color
+
+All those settings are useful for making a nice font, which is readable while being editable using config write in runtime.
+
+##### Subtitles Settings Override
+Subtitles Settings Override do nothing different than Subtitles Settings, but provides ability to specify **Row ID**.<br>
+But what actually is **Row ID**? The row ID is a unique identifier which consists of:
+* int index
+* Widget Class
+
+This way you can specify for each Dialogue Row what unique ID it has (in arange between 0 - 255).<br>
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/230912666-29ae74df-5646-40f4-830b-7e576c5f071c.png">
+</p>
+This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
