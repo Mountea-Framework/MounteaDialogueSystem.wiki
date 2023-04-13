@@ -185,3 +185,18 @@ This way you can specify for each Dialogue Row what unique ID it has (in range b
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230912666-29ae74df-5646-40f4-830b-7e576c5f071c.png">
 </p>
 This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without need to define any new widgets or any complex logic in Blueprints.
+
+## Dialogue Editor Defaults <a name="dialogueEditor-before-start"></a>
+Same way as Runtime values have their default values saved in the Project Settings, Editor values are saved there as well. Those values are per-project, therefore once set up for one project, all other projects won't reflect those changes (unless using default config files, explained later).<br>
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/231805019-f974f845-05a2-4b7d-bad5-93e0d3a73158.png">
+</p>
+Dialogue Editor Defaults are split into three main categories:
+* Nodes Settings
+* Node Wiring
+* Auto Arrange
+
+Updating any value affects the Dialogue Editor in real-time.
+
+### Nodes Settings <a name="nodes-dialogueEditor-before-start"></a>
+This category is the one which is probably most important and affects most visuals.
