@@ -186,7 +186,7 @@ This way you can specify for each Dialogue Row what unique ID it has (in the ran
 </p>
 This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
 
-## Dialogue Editor Defaults
+## Dialogue Editor Defaults<a name="dialogueEditor-before-start"></a>
 Same way as Runtime values have their default values saved in the Project Settings, Editor values are saved there as well. Those values are per-project, therefore once set up for one project, all other projects won't reflect those changes (unless using default config files, explained later).<br>
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/231805019-f974f845-05a2-4b7d-bad5-93e0d3a73158.png">
