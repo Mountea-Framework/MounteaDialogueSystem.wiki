@@ -120,12 +120,12 @@ User Interface category contains options to tweak what UI is displayed for the D
 #### Default Dialogue Widget Class
 Default Dialogue Widget Class is used to determine what User Interface class is used for Dialogue. 
 
-❗ This value is not mandatory for funtionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.<br>
+❗ This value is not mandatory for functionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.<br>
 ❗ Default Dialogie Widget class must implement `IMounteaDialogueManagerInterface` in order to be displayed in the dropdown.<br>
 ❗ This value is by default empty and must be populated by hand.
 
 #### Input Mode
-This value provides information whether player is allowed to use just UI or Game and UI inputs during dialogues.<br>
+This value provides information on whether player is allowed to use just UI or Game and UI inputs during dialogues.<br>
 ❗ This value is only informative and does not provide any logic by its own.
 
 ### Subtitles <a name="subtitles-collision-before-start"></a>
@@ -133,14 +133,14 @@ Subtitles settings provide a lot of options to tweak out various options which a
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
 
 #### Update Frequency
-This value defines how often (per second) is UI updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, higher the performance impact. Higher the value, less smooth the output is. Generally good balance is 0.05s to achieve solid visual results combined with small performance impact.
+This value defines how often (per second) is UI updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, the higher the performance impact. The higher the value, less smooth the output is. Generally, good balance is 0.05s to achieve solid visual results combined with a small performance impact.
 
 #### Skip Fade Duration
-This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally this value should not be changed, as this provides solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
+This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally, this value should not be changed, as this provides a solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
 
 #### Dialogue Widget Commands <a name="commands-subtitles-collision-before-start"></a>
-Dialogue Widget Commands is a list of string commands that define what actions is supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
-There are a few hard-coded values which are in use by the the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
+Dialogue Widget Commands are a list of string commands that define what actions are supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
+There are a few hard-coded values which are in use by the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
 * CreateDialogueWidget
 * CloseDialogueWidget
 * ShowDialogueRow
@@ -153,38 +153,38 @@ Those values are used in this Widget Blueprint class:
 `/MounteaDialogueSystem/WBP/WBP_Dialogue`
 
 #### Allow Subtitles
-Quite self-explanatory option, which drives if Subtitles can even be shown.<br>
-Currently, C++ funtion is driven by this specific value, that means if this value is changed/saved in runtime, it must be overriden!
+Quite a self-explanatory option, which drives if Subtitles can even be shown.<br>
+Currently, C++ function is driven by this specific value, which means if this value is changed/saved in runtime, it must be overridden!
 
 #### Subtitles Settings <a name="override-subtitles-collision-before-start"></a>
-Subtitles Settings are useful, very powerful tool providing a lot of versitality to tweak out subtitles visuals.<br>
+Subtitles Settings are useful, a very powerful tool providing a lot of versatility to tweak out subtitles visuals.<br>
 Subtitles Settings are split into two parts: 
 1. one is Subtitles Settings setting up the default subtitles
-2. other is Subtitles Settings Override settings, which give one more step to tweak out specific subtitles types
+2. another is Subtitles Settings Override settings, which give one more step to tweak out specific subtitles types
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230910342-31220324-9d49-4d3b-808f-8c2df4ec8cb2.png">
 </p>
 
 ##### Subtitles Settings
-What options Subtitles Settings provide you with? Basically the same you know from Widget Blueprints, ability to set:
+What options do Subtitles Settings provide you with? Basically the same you know from Widget Blueprints, the ability to set:
 * Subtitles Color and Opacity
-* Subtitles Font with font fize and font material
+* Subtitles Font with font size and font material
 * Shadow offset
 * Shadow Color
 
 All those settings are useful for making a nice font, which is readable while being editable using config write in runtime.
 
 ##### Subtitles Settings Override
-Subtitles Settings Override do nothing different than Subtitles Settings, but provide ability to specify **Row ID**.<br>
-But what actually is **Row ID**? Row ID is unique identifier which consists of:
+Subtitles Settings Override do nothing different than Subtitles Settings, but provides ability to specify **Row ID**.<br>
+But what actually is **Row ID**? Row ID is a unique identifier which consists of:
 * int index
 * Widget Class
 
-This way you can specify for each Dialogue Row what unique ID it has (in range between 0 - 255).<br>
+This way you can specify for each Dialogue Row what unique ID it has (in the range between 0 - 255).<br>
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230912666-29ae74df-5646-40f4-830b-7e576c5f071c.png">
 </p>
-This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without need to define any new widgets or any complex logic in Blueprints.
+This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
 
 ## Dialogue Editor Defaults <a name="dialogueEditor-before-start"></a>
 Same way as Runtime values have their default values saved in the Project Settings, Editor values are saved there as well. Those values are per-project, therefore once set up for one project, all other projects won't reflect those changes (unless using default config files, explained later).<br>
