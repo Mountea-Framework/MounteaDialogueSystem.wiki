@@ -292,3 +292,4 @@ Arrow Type provides simple way to change the Wire arrow. There are the following
 
 Default: Hollow Arrow
 
+### Auto Arrange Settings<a name="arrange-dialogue-editor-defaults"></a>
