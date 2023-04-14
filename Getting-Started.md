@@ -270,3 +270,25 @@ Thow two values define what info is visible in the Dialogue Node itself. In the 
 Default: Yes/Yes
 
 ### Wiring Settings<a name="wiring-dialogue-editor-defaults"></a>
+Wiring settings affect only the edge wire, connecting Nodes together.<br>
+In the currect version, the edge is straight and goes directly from Node to Node, with no additional settings, logic or advanced visuals. For the next releases, we plan to add nicer wiring, where the edge wire would deform nicely based on tangents from point A to point B.<br>
+
+In this category, there are only two settings:
+1. Wire Width
+2. Arrow Type
+
+##### Wire Width
+Wire Width defines how thick the connecting wire is, using a range to avoid strange clipping and visual artefacts.<br>
+Range: 0.1 - 1.5<br>
+Default: 0.5
+
+##### Arrow Type
+Arrow Type provides simple way to change the Wire arrow. There are the following options:
+* Simple Arrow
+* Hollow Arrow
+* Fancy Arrow
+* Bubble
+* Nothing
+
+Default: Hollow Arrow
+
