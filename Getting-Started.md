@@ -186,7 +186,7 @@ This way you can specify for each Dialogue Row what unique ID it has (in the ran
 </p>
 This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
 
-## Dialogue Editor Defaults <a name="dialogueEditor-before-start"></a>
+## Dialogue Editor Defaults <a name="dialogue-editor-defaults"></a>
 Same way as Runtime values have their default values saved in the Project Settings, Editor values are saved there as well. Those values are per-project, therefore once set up for one project, all other projects won't reflect those changes (unless using default config files, explained later).<br>
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/231805019-f974f845-05a2-4b7d-bad5-93e0d3a73158.png">
@@ -198,9 +198,9 @@ Dialogue Editor Defaults are split into three main categories:
 
 Updating any value affects the Dialogue Editor in real-time.
 
-### Nodes Settings<a name="nodes-dialogueEditor-before-start"></a>
-This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set different colours for specific Node Classes!<br>
-In the screenshots below, you can see the difference between different settings, affecting the Nodes.
+### Nodes Settings<a name="nodes-dialogue-editor-defaults"></a>
+This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set different colour for specific Node Classes!<br>
+In the screenshots below, you can see difference between different settings, affecting the Nodes.
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082141-629994fb-a48c-4355-ac95-48e7ac2c4a02.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082487-21b206d0-ac03-4f54-a001-270074ea074f.png">
