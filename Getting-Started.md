@@ -21,7 +21,7 @@
             2. [Visual Overrides](#override-subtitles-collision-before-start)
     2. [Dialogue Editor Defaults](#dialogue-editor-defaults)
         1. [Nodes Settings](#nodes-dialogue-editor-defaults)
-        2. [Decorators Settings](#decorators-dialogue-editor-defaults)
+        2. [Decorators Settings](#decorators-editor-defaults)
         3. [Wiring](#wiring-dialogue-editor-defaults)
         4. [Auto Arrange](#arrange-dialogue-editor-defaults)
 6. [Dialogue Manager Component](#manager-component)
@@ -250,7 +250,7 @@ If Native Decorators Edit would be allowed, this decorator would have the tool i
 
 Default: False
 
-##### Decorators Info <a name="decorators-dialogue-editor-defaultss"></a>
+##### Decorators Info <a name="decorators-editor-defaults"></a>
 Decorators info sub-category contains two options:
 1. Show Detailed Info: Number of Decorators
 2. Show Detailed Info: Does inherit Decorators
