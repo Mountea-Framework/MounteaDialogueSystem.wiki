@@ -293,3 +293,11 @@ Arrow Type provides simple way to change the Wire arrow. There are the following
 Default: Hollow Arrow
 
 ### Auto Arrange Settings<a name="arrange-dialogue-editor-defaults"></a>
+Auto arrange settings contain one main value and multiple advanced ones.<br>
+Advanced settings won't be covered in this part!
+
+##### Optimal Distance
+Defines how far Dialogue nodes should stay apart.<br>
+The lower the value, closer the nodes are together. This can lead to clipping!
+
+Default: 100
