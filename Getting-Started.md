@@ -248,12 +248,14 @@ If Native Decorators Edit would be allowed, this decorator would have the tool i
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232087265-7cfa131b-bb3f-414f-830b-7a7a7fc9e936.png">
 </p>
 
-##### Decorators Info
-The decorators info sub-category contains two options:
+Default: False
+
+##### Decorators Info <a name="decorators-dialogue-editor-defaultss"></a>
+Decorators info sub-category contains two options:
 1. Show Detailed Info: Number of Decorators
 2. Show Detailed Info: Does inherit Decorators
 
-The two values define what info is visible in the Dialogue Node itself. In the screenshot below, you can the following:
+Thow two values define what info is visible in the Dialogue Node itself. In the screenshot below, you can the following:
 1. Yes/Yes
 2. Yes/False
 3. False/False
@@ -264,3 +266,7 @@ The two values define what info is visible in the Dialogue Node itself. In the s
     <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089884-623c5f18-3b3a-49e4-b0be-76caa74d4ad8.png">
     <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089974-b585061d-aa5a-4984-b441-9ac1d95e946f.png">
 </p>
+
+Default: Yes/Yes
+
+### Wiring Settings<a name="wiring-dialogue-editor-defaults"></a>
