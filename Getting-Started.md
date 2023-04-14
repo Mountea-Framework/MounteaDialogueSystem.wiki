@@ -239,3 +239,11 @@ Some nodes are not allowed to be selected, those are not visible in the graph an
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232085948-bf82d4e9-7c7b-4727-9c6e-148a5ab3a917.png">
 </p>
+
+##### Allow Native Decorator Edit
+True/false value, allowing opening Decorators in IDE if those decorators are C++ based.<br>
+In the screenshot below, you can see that the last decorator doesn't have the tool icon next to it. That indicates it is native C++ decorator.<br>
+If Native Decorators Edit would be allowed, this decorator would have the tool icon next to it as well, opening the default IDE when clicked on.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232087265-7cfa131b-bb3f-414f-830b-7a7a7fc9e936.png">
+</p>
