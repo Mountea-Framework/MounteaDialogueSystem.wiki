@@ -202,6 +202,6 @@ Updating any value affects the Dialogue Editor in real-time.
 This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set different colours for specific Node Classes!<br>
 In the screenshots below, you can see the difference between different settings, affecting the Nodes.
 <p align="center" width="100%">
-    <img width="35%" src="https://user-images.githubusercontent.com/37410226/232082141-629994fb-a48c-4355-ac95-48e7ac2c4a02.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082141-629994fb-a48c-4355-ac95-48e7ac2c4a02.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082487-21b206d0-ac03-4f54-a001-270074ea074f.png">
 </p>
