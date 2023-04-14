@@ -21,9 +21,9 @@
             2. [Visual Overrides](#override-subtitles-collision-before-start)
     2. [Dialogue Editor Defaults](#dialogue-editor-defaults)
         1. [Nodes Settings](#nodes-dialogue-editor-defaults)
-        2. [Decorators Settings](#decorators-dialogueEditor-before-start)
-        3. [Wiring](#wiring-dialogueEditor-before-start)
-        4. [Auto Arrange](#arrange-dialogueEditor-before-start)
+        2. [Decorators Settings](#decorators-dialogue-editor-defaults)
+        3. [Wiring](#wiring-dialogue-editor-defaults)
+        4. [Auto Arrange](#arrange-dialogue-editor-defaults)
 6. [Dialogue Manager Component](#manager-component)
     1. [Add Component](#add-manager-component)
     2. [Setup Component](#setup-manager-component)
@@ -204,4 +204,38 @@ In the screenshots below, you can see difference between different settings, aff
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082141-629994fb-a48c-4355-ac95-48e7ac2c4a02.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082487-21b206d0-ac03-4f54-a001-270074ea074f.png">
+</p>
+All settings in this category have just and only visual impact and has no effect on functionality whatsoever. We made those to give you more room to make the system easier to adopt and fit your style.
+
+##### Node Type
+Node type defines whether nodes will have Hard Corners or Soft corners.<br>
+Default: Soft Corners
+
+##### Node Theme
+Node theme defines whether node foreground colour is bright or dark. This affects Node Validation too!<br>
+Default: Dark Theme
+
+##### Decorators Info Style
+This setting has quite visual impact. There are two options:
+* Unified
+* Stack
+
+Unified display one large bubble, containin all text fields. This style comes with nice icons for Inheritance.<br>
+Stack breaks texts into individual chunks, in order:
+1. Inheritance
+2. Implementation
+3. Node name
+
+Default: Unified
+
+##### Display Automatic names
+This value allows showing node class name, instead of manual label. This is a non-destructive operation, therefore changing this from false to true and back again doesn't remove manual names.<br>
+Default: false
+
+##### Override Node Background Colours
+Using this map, you can select Node Class and give it a different background colour.<br>
+In the screenshot, you can see Start Node (the first one) being pink instead of green.<br>
+Some nodes are not allowed to be selected, those are not visible in the graph and serve only as base abstract classes.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232085948-bf82d4e9-7c7b-4727-9c6e-148a5ab3a917.png">
 </p>
