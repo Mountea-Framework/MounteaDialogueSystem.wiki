@@ -242,8 +242,25 @@ Some nodes are not allowed to be selected, those are not visible in the graph an
 
 ##### Allow Native Decorator Edit
 True/false value, allowing opening Decorators in IDE if those decorators are C++ based.<br>
-In the screenshot below, you can see that the last decorator doesn't have the tool icon next to it. That indicates it is native C++ decorator.<br>
-If Native Decorators Edit would be allowed, this decorator would have the tool icon next to it as well, opening the default IDE when clicked on.
+In the screenshot below, you can see that last decorator doesn't have the tool icon next to it. That indicates it is native C++ decorator.<br>
+If Native Decorators Edit would be allowed, this decorator would have the tool icon next to it as well, opening default IDE when clicked on.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232087265-7cfa131b-bb3f-414f-830b-7a7a7fc9e936.png">
+</p>
+
+##### Decorators Info
+The decorators info sub-category contains two options:
+1. Show Detailed Info: Number of Decorators
+2. Show Detailed Info: Does inherit Decorators
+
+The two values define what info is visible in the Dialogue Node itself. In the screenshot below, you can the following:
+1. Yes/Yes
+2. Yes/False
+3. False/False
+4. False/Yes
+<p align="center" width="100%">
+    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089789-069be029-697e-498f-9fd8-d35e8383ef33.png">
+    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089844-c669ce32-22f4-4387-b5fb-c5fed66db7a3.png">
+    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089884-623c5f18-3b3a-49e4-b0be-76caa74d4ad8.png">
+    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089974-b585061d-aa5a-4984-b441-9ac1d95e946f.png">
 </p>
