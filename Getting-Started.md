@@ -351,7 +351,8 @@ Dialogue Manager Component comes with a handful amount of Events, which can help
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232324852-772d99ab-9a06-4db1-ab11-6318eb35a321.png">
 </p>
 
-Here is a list of Events with a short description:
+Here is a list of Events with short explanations.
+
 ##### On Dialogue Initialized <a name="event-OnDialogueInitialized"></a>
 This Event is called once Dialogue successfully initializes, which means that Participants can start a dialogue and all needs are met.<br>
 If Dialogue doesn't start, [On Dialogue Failed](#event-OnDialogueFailed) is called instead.<br>
@@ -399,3 +400,19 @@ This Event provides a *Dialogue Context* pin, which contains transient Dialogue 
 This Event is called for each Dialogue Row and its data once it is processed.<br>
 Once the last Dialogue Row is finished [On Dialogue Row Finished](#event-OnDialogueRowFinished) is called to close the Node itself.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Failed <a name="event-OnDialogueFailed"></a>
+This Event is called if Dialogue fails to proceed. This could be called during initialization or during gameplay for various reasons.<br>
+The reason, why the Dialogue failed, should be described in the `Error Message` pin this Event provides.
+
+##### On Dialogue Manager State Changed <a name="event-OnDialogueFailed"></a>
+This Event is called once Dialogue Manager State has changed in value, providing the new value as a pin.
+
+##### On Dialogue Voice Start Request <a name="event-OnDialogueVoiceStartRequest"></a>
+This Event is called once Voice is requested to start playing.<br>
+This plugin does provide a **Decorator** to handle voices, however, to avoid any hardcoded logic, this could be easily updated. This Event allows to abstract the Voice calls in Events based fashion.<br>
+This Event provides the Voice Sound Base which is requested to play.
+
+##### On Dialogue Voice Skip Request <a name="event-OnDialogueVoiceSkipRequest"></a>
+In the same manner as [On Dialogue Voice Start Request](#event-OnDialogueVoiceStartRequest) provides a way to start the voice, this Event is called once Skip is requested.<br>
+This Event provides the Voice Sound Base which is requested to play.
