@@ -27,6 +27,7 @@
 6. [Dialogue Manager Component](#manager-component)
     1. [Add Component](#add-manager-component)
     2. [Setup Component](#setup-manager-component)
+    3. [Component Events](#dialoguemanagerevents)
 7. [Participant Component](#participant-component)
     1. [Prepare Actor](#prepare-participant-component)
     2. [Add Component](#add-participant-component)
@@ -328,4 +329,73 @@ As you can see, the Dialogue sub-category is under the **Mountea** category. Thi
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232318851-d31ea7f8-e077-4846-8d44-df64ac9166af.png">
 </p>
 
-### Widget
+### Dialogue Widget Class
+Same as with the [Defaults](#defaultdialoguewidgetclass), this is Class picker.<br>
+❗ Either this value or [Defaults](#defaultdialoguewidgetclass) value must be defined in order to make the Dialogue System work. 
+
+The same rules and limitations apply as for the Defaults:<br>
+❗ Dialogue Widget class must implement `IMounteaDialogueWBPInterface` in order to be displayed in the dropdown.
+
+Any Widget Blueprint can implement this interface, so making your own Dialogue WBP is actually quite a simple task.
+
+### Default Manager State
+Default Manager State defines which state will be set once this component's Begin Play is called.<br>
+❗ Active state is not allowed to be set as the Default state
+
+***
+All other variables in **Dialogue Manager Component** are read-only values shown for debugging purposes.
+
+## Events <a name="dialoguemanagerevents"></a>
+Dialogue Manager Component comes with a handful amount of Events, which can help either debug or tie logic to them.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232324852-772d99ab-9a06-4db1-ab11-6318eb35a321.png">
+</p>
+
+Here is a list of Events with a short description:
+##### On Dialogue Initialized <a name="event-OnDialogueInitialized"></a>
+This Event is called once Dialogue successfully initializes, which means that Participants can start a dialogue and all needs are met.<br>
+If Dialogue doesn't start, [On Dialogue Failed](#event-OnDialogueFailed) is called instead.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Started <a name="event-OnDialogueStarted"></a>
+This Event is called once Dialogue successfully start, which means that Participants are now in dialogue with each other.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Closed <a name="event-OnDialogueClosed"></a>
+This Event is called once Dialogue is closed, no matter how this happened - either manually by ending the dialogue or by any other means.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Context Updated <a name="event-OnDialogueContextUpdated"></a>
+This Event is called once Dialogue Context is updated, no matter what changes.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance. This data contains up-to-date values.
+
+##### On Dialogue UI Changed <a name="event-OnDialogueUIChanged"></a>
+This Event is called once Dialogue UI has changed, either by creating a new one or closing an existing one.<br>
+This Event is called once Dialogue Starts and once Dialogue is Closed.<br>
+This Event provides *Dialogue UI Class* and *Dialogue UI Reference* pins, which contain what UI data are in use.<br>
+❗ Those pins might be Null, please validate them before using them
+
+##### On Dialogue Node Selected <a name="event-OnDialogueNodeSelected"></a>
+This Event is called once any Dialogue Node is selected, therefore becoming the Active Node.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Node Started <a name="event-OnDialogueNodeStarted"></a>
+This Event is called once any Dialogue Node starts, indicating this is the Active Node.<br>
+This Event means that Dialogue Rows are being executed if any are attached. The same for Decorators.<br>
+If this Node has any Dialogue Rows, each will be executed, calling [On Dialogue Row Started](#event-OnDialogueRowStarted).<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Node Finished <a name="event-OnDialogueNodeFinished"></a>
+This Event is called once any Dialogue Node finishes, indicating this Node has no Dialogue Rows to be executed or any other logic.<br>
+This Event will be called after the last Row is finished, which is called from [On Dialogue Row Finished](#event-OnDialogueRowFinished).<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Row Started <a name="event-OnDialogueRowStarted"></a>
+This Event is called for each Dialogue Row and its data to be processed.<br>
+Once Dialogue row is finished [On Dialogue Row Finished](#event-OnDialogueRowFinished) is called to close this Dialogue Row.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
+
+##### On Dialogue Row Finished <a name="event-OnDialogueRowFinished"></a>
+This Event is called for each Dialogue Row and its data once it is processed.<br>
+Once the last Dialogue Row is finished [On Dialogue Row Finished](#event-OnDialogueRowFinished) is called to close the Node itself.<br>
+This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
