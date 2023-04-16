@@ -353,66 +353,66 @@ Dialogue Manager Component comes with a handful amount of Events, which can help
 
 Here is a list of Events with short explanations.
 
-##### On Dialogue Initialized <a name="OnDialogueInitialized"></a>
+##### On Dialogue Initialized <a name="on-dialogue-initialized"></a>
 This Event is called once Dialogue successfully initializes, which means that Participants can start a dialogue and all needs are met.<br>
-If Dialogue doesn't start, [On Dialogue Failed](#OnDialogueFailed) is called instead.<br>
+If Dialogue doesn't start, [On Dialogue Failed](#on-dialogue-failed) is called instead.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Started <a name="OnDialogueStarted"></a>
+##### On Dialogue Started <a name="on-dialogue-started"></a>
 This Event is called once Dialogue successfully start, which means that Participants are now in dialogue with each other.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Closed <a name="OnDialogueClosed"></a>
+##### On Dialogue Closed <a name="on-dialogue-closed"></a>
 This Event is called once Dialogue is closed, no matter how this happened - either manually by ending the dialogue or by any other means.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Context Updated <a name="OnDialogueContextUpdated"></a>
+##### On Dialogue Context Updated <a name="on-dialogue-context-updated"></a>
 This Event is called once Dialogue Context is updated, no matter what changes.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance. This data contains up-to-date values.
 
-##### On Dialogue UI Changed <a name="OnDialogueUIChanged"></a>
+##### On Dialogue UI Changed <a name="on-dialogue-ui-changed"></a>
 This Event is called once Dialogue UI has changed, either by creating a new one or closing an existing one.<br>
 This Event is called once Dialogue Starts and once Dialogue is Closed.<br>
 This Event provides *Dialogue UI Class* and *Dialogue UI Reference* pins, which contain what UI data are in use.<br>
 ❗ Those pins might be Null, please validate them before using them
 
-##### On Dialogue Node Selected <a name="OnDialogueNodeSelected"></a>
+##### On Dialogue Node Selected <a name="on-dialogue-node-selected"></a>
 This Event is called once any Dialogue Node is selected, therefore becoming the Active Node.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Node Started <a name="OnDialogueNodeStarted"></a>
+##### On Dialogue Node Started <a name="on-dialogue-node-started"></a>
 This Event is called once any Dialogue Node starts, indicating this is the Active Node.<br>
 This Event means that Dialogue Rows are being executed if any are attached. The same for Decorators.<br>
-If this Node has any Dialogue Rows, each will be executed, calling [On Dialogue Row Started](#OnDialogueRowStarted).<br>
+If this Node has any Dialogue Rows, each will be executed, calling [On Dialogue Row Started](#on-dialogue-row-started).<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Node Finished <a name="OnDialogueNodeFinished"></a>
+##### On Dialogue Node Finished <a name="on-dialogue-node-finished"></a>
 This Event is called once any Dialogue Node finishes, indicating this Node has no Dialogue Rows to be executed or any other logic.<br>
-This Event will be called after the last Row is finished, which is called from [On Dialogue Row Finished](#OnDialogueRowFinished).<br>
+This Event will be called after the last Row is finished, which is called from [On Dialogue Row Finished](#on-dialogue-row-finished).<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Row Started <a name="OnDialogueRowStarted"></a>
+##### On Dialogue Row Started <a name="on-dialogue-row-started"></a>
 This Event is called for each Dialogue Row and its data to be processed.<br>
-Once Dialogue row is finished [On Dialogue Row Finished](#OnDialogueRowFinished) is called to close this Dialogue Row.<br>
+Once Dialogue row is finished [On Dialogue Row Finished](#on-dialogue-row-finished) is called to close this Dialogue Row.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Row Finished <a name="OnDialogueRowFinished"></a>
+##### On Dialogue Row Finished <a name="on-dialogue-row-finished"></a>
 This Event is called for each Dialogue Row and its data once it is processed.<br>
-Once the last Dialogue Row is finished [On Dialogue Row Finished](#OnDialogueRowFinished) is called to close the Node itself.<br>
+Once the last Dialogue Row is finished [On Dialogue Node Finished](#on-dialogue-node-finished) is called to close the Node itself.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Failed <a name="OnDialogueFailed"></a>
+##### On Dialogue Failed <a name="on-dialogue-failed"></a>
 This Event is called if Dialogue fails to proceed. This could be called during initialization or during gameplay for various reasons.<br>
 The reason, why the Dialogue failed, should be described in the `Error Message` pin this Event provides.
 
-##### On Dialogue Manager State Changed <a name="OnDialogueFailed"></a>
+##### On Dialogue Manager State Changed <a name="on-dialogue-manager-state-changed"></a>
 This Event is called once Dialogue Manager State has changed in value, providing the new value as a pin.
 
-##### On Dialogue Voice Start Request <a name="OnDialogueVoiceStartRequest"></a>
+##### On Dialogue Voice Start Request <a name="on-dialogue-voice-start-request"></a>
 This Event is called once Voice is requested to start playing.<br>
 This plugin does provide a **Decorator** to handle voices, however, to avoid any hardcoded logic, this could be easily updated. This Event allows to abstract the Voice calls in Events based fashion.<br>
 This Event provides the Voice Sound Base which is requested to play.
 
-##### On Dialogue Voice Skip Request <a name="OnDialogueVoiceSkipRequest"></a>
-In the same manner as [On Dialogue Voice Start Request](#OnDialogueVoiceStartRequest) provides a way to start the voice, this Event is called once Skip is requested.<br>
+##### On Dialogue Voice Skip Request <a name="on-dialogue-voice-skip-request"></a>
+In the same manner as [On Dialogue Voice Start Request](#on-dialogue-voice-start-request) provides a way to start the voice, this Event is called once Skip is requested.<br>
 This Event provides the Voice Sound Base which is requested to play.
