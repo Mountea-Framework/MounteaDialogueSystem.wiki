@@ -489,7 +489,25 @@ To add Dialogue Participant Component to any Actor, all you need to do is open t
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232330556-c07f56a4-3651-4c00-98ad-792e38fd514d.png">
 </p>
 
-This is all you need to do in the Class definition.
+This is all you need to do in the Class definition.<br>
+❗ We strongly recommend to *not* define dialogues in Class defaults, unless very specific Actor is placed. Dialogue data should be updated on in-level instances.
 </details>
 
+## Setup Component <a name="setup-manager-component"></a>
+<details>
+<summary> <b><i>Setup Component</i> sub-section</b> </summary>
+
+Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
+As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232331243-5d762dd4-5b0d-41ab-8838-b4deaa353049.png">
+</p>
+
+### Dialogue Graph
+
+### Default Participant State
+
+### Audio Component ID
+
+</details>
 </details>
