@@ -469,4 +469,15 @@ This Event provides the Voice Sound Base which is requested to play.
 <details>
 <summary> <b><i>Dialogue Participant Component</i> section</b> </summary>
 
+Dialogue Participant Component is a helper Component, which identifies in-game Actors as Dialogue participants. Those Actors then can be used in Dialogues and being dialogued with.<br>
+Dialogue Participant Component implements the `IMounteaDialogueParticipantInterface` interface, which contains flow functions.<br>
+Dialogue Participant Component is an Actor Component, it has no transform and is attached directly to the Actor.
+
+❗ Unless Dialogue Manager Component, Participant can be attached to any Actor. This Actor does not need any other logic.<br>
+❗ In order to make Dialogue Participant work flawlessly, Audio Component is strongly recommended to add to the parent Actor.<br>
+❗ Player Pawn must be Dialogue Participant as well, as this component does not differentiate between Player and NPC.
+
+Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
+For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
+
 </details>
