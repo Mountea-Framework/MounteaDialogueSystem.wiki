@@ -40,6 +40,9 @@
 
 ***
 # 1. Download the Plugin <a name="download"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
 ## Marketplace <a name="marketplace-download"></a>
 If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).<br>
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
@@ -51,9 +54,13 @@ There are always two versions:
 * MounteaDialogueSystem_Binaries
 
 The _Binaries_ version skips the code build when opening the project and is recommended for Blueprint-based projects.
+</details>
 
 ***
 # 2. Instal the Plugin <a name="install"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
 ## Marketplace <a name="marketplace-install"></a>
 Epic Games Launcher does the job for you, so you can continue to another chapter.
 
@@ -69,9 +76,13 @@ If you have no `Plugins` folder, simply create a new one.
 If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.<br>
 Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/<br>
 Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
+</details>
 
 ***
 # 3. Enable the Plugin <a name="enable"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
 ## Marketplace <a name="marketplace-enable"></a>
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
@@ -85,9 +96,13 @@ It will ask you to restart your Editor.
 ## GitHub <a name="github-enable"></a>
 If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`<br>
 It will ask you to restart your Editor.
+</details>
 
 ***
 # 4. Open the Project <a name="open-project"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
 If you are opening the project for the first time, you will be greeted by a `Welcome Screen`. This popup window shows:
 * If you open the project for the first time
 * If a new version is released
@@ -98,9 +113,13 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/229512281-8acbbfc9-4c66-4f50-96ce-51c20c1100c0.png">
 </p>
+</details>
 
 ***
 # 5. Before you Start <a name="before-start"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
 Before you start creating any super complex dialogue, there are a few steps that must be done. In order to make everything work, you should set up default values and. So let's start with those annoying configurations before so we can focus on dialogues later.<br>
 Dialogue System comes with two configurations, one for Runtime (Game) and the other for Editor. We will go over both configurations in more detail in a second.
 
@@ -303,9 +322,13 @@ Defines how far Dialogue nodes should stay apart.<br>
 The lower the value, the closer the nodes are together. This can lead to clipping!
 
 Default: 100
+</details>
 
 ***
 # 6. Dialogue Manager Component <a name="manager-component"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
 Dialogue Manager Component is one of the major components, responsible for handling the Dialogue flow. This component implements `IMounteaDialogueManagerInterface`, which contains flow functions.<br>
 Dialogue Manager Component is an Actor Component, it has no transform and is attached directly to the Actor.
 
@@ -417,6 +440,11 @@ This Event provides the Voice Sound Base which is requested to play.
 ##### On Dialogue Voice Skip Request <a name="on-dialogue-voice-skip-request"></a>
 In the same manner as [On Dialogue Voice Start Request](#on-dialogue-voice-start-request) provides a way to start the voice, this Event is called once Skip is requested.<br>
 This Event provides the Voice Sound Base which is requested to play.
+</details>
 
 ***
 # 7. Dialogue Participant Component <a name="participant-component"></a>
+<details>
+<summary> <b>Expand this section</b> </summary>
+
+</details>
