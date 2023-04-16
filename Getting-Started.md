@@ -348,6 +348,9 @@ Dialogue Manager Component is blueprintable, which means, that you can create ch
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
 ## Add Component <a name="add-manager-component"></a>
+<details>
+<summary> <b><i>Add Component</i> sub-section</b> </summary>
+
 To add Dialogue Manager Component to any Actor (again, best is to add it to **Player Controller**), all you need to do is open the Actor and use the *Add Component* button, then search for `Mountea Dialogue Manager` and use whatever fits you the best.<br>
 ❗ BP version contains a predefined WBP class, otherwise has no extra settings.
 <p align="center" width="100%">
@@ -355,8 +358,12 @@ To add Dialogue Manager Component to any Actor (again, best is to add it to **Pl
 </p>
 
 This is all you need to do in order to enable the Player Controller side.
+</details>
 
 ## Setup Component <a name="setup-manager-component"></a>
+<details>
+<summary> <b><i>Setup Component</i> sub-section</b> </summary>
+
 Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
 As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
 <p align="center" width="100%">
@@ -378,8 +385,12 @@ Default Manager State defines which state will be set once this component's Begi
 
 ***
 All other variables in **Dialogue Manager Component** are read-only values shown for debugging purposes.
+</details>
 
 ## Events <a name="dialoguemanagerevents"></a>
+<details>
+<summary> <b><i>Dialogue Manager Component Events</i> sub-section</b> </summary>
+
 Dialogue Manager Component comes with a handful amount of Events, which can help either debug or tie logic to them.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232324852-772d99ab-9a06-4db1-ab11-6318eb35a321.png">
@@ -450,6 +461,7 @@ This Event provides the Voice Sound Base which is requested to play.
 ##### On Dialogue Voice Skip Request <a name="on-dialogue-voice-skip-request"></a>
 In the same manner as [On Dialogue Voice Start Request](#on-dialogue-voice-start-request) provides a way to start the voice, this Event is called once Skip is requested.<br>
 This Event provides the Voice Sound Base which is requested to play.
+</details>
 </details>
 
 ***
