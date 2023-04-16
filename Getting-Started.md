@@ -129,6 +129,9 @@ Default settings can be found here: `Window`/`Project Settings`/`Mountea Framewo
 </p>
 
 ## Dialogue Defaults<a name="dialogue-before-start"></a>
+<details>
+<summary> <b><i>Dialogue Defaults</i> sub-section</b> </summary>
+
 Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality. Runtime settings contain two categories, which are:
 * User Interface
 * Subtitles
@@ -206,8 +209,12 @@ This way you can specify for each Dialogue Row what unique ID it has (in the ran
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230912666-29ae74df-5646-40f4-830b-7e576c5f071c.png">
 </p>
 This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
+</details>
 
 ## Dialogue Editor Defaults <a name="dialogue-editor-defaults"></a>
+<details>
+<summary> <b><i>Dialogue Editor Defaults</i> sub-section</b> </summary>
+
 Same way as Runtime values have their default values saved in the Project Settings, Editor values are saved there as well. Those values are per-project, therefore once set up for one project, all other projects won't reflect those changes (unless using default config files, explained later).<br>
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/231805019-f974f845-05a2-4b7d-bad5-93e0d3a73158.png">
@@ -282,10 +289,12 @@ The two values define what info is visible in the Dialogue Node itself. In the s
 3. False/False
 4. False/Yes
 <p align="center" width="100%">
-    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089789-069be029-697e-498f-9fd8-d35e8383ef33.png">
-    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089844-c669ce32-22f4-4387-b5fb-c5fed66db7a3.png">
-    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089884-623c5f18-3b3a-49e4-b0be-76caa74d4ad8.png">
-    <img width="23%" src="https://user-images.githubusercontent.com/37410226/232089974-b585061d-aa5a-4984-b441-9ac1d95e946f.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/232089789-069be029-697e-498f-9fd8-d35e8383ef33.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/232089844-c669ce32-22f4-4387-b5fb-c5fed66db7a3.png">
+</p>
+<p align="center" width="100%">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/232089884-623c5f18-3b3a-49e4-b0be-76caa74d4ad8.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/232089974-b585061d-aa5a-4984-b441-9ac1d95e946f.png">
 </p>
 
 Default: Yes/Yes
@@ -322,6 +331,7 @@ Defines how far Dialogue nodes should stay apart.<br>
 The lower the value, the closer the nodes are together. This can lead to clipping!
 
 Default: 100
+</details>
 </details>
 
 ***
