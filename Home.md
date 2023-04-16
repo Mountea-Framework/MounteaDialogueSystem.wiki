@@ -11,3 +11,6 @@ _Mountea Dialogue System_ is and will be always free, expanding its abilities ov
 * Dialogue Data Validations
 * Dynamic Dialogue Events
 * Switching dialogues in runtime
+
+To start with _Mountea Dialogue System_ go to [Getting Started](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Getting-Started) page which covers (not just) the basic setup and most use-cases.<br>
+If looking for simple answers, go to [FAQ](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/FAQ).
