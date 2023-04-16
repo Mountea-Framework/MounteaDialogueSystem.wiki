@@ -475,9 +475,21 @@ Dialogue Participant Component is an Actor Component, it has no transform and is
 
 ❗ Unless Dialogue Manager Component, Participant can be attached to any Actor. This Actor does not need any other logic.<br>
 ❗ In order to make Dialogue Participant work flawlessly, Audio Component is strongly recommended to add to the parent Actor.<br>
-❗ Player Pawn must be Dialogue Participant as well, as this component does not differentiate between Player and NPC.
+❗ Player Pawn must be Dialogue Participant as well, as this component does not differentiate between Player and NPC Actors.
 
 Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
+
+## Add Component <a name="add-participant-component"></a>
+<details>
+<summary> <b><i>Add Component</i> sub-section</b> </summary>
+
+To add Dialogue Participant Component to any Actor, all you need to do is open the Actor and use the *Add Component* button, then search for `Mountea Dialogue Participant` and use whatever fits you the best.<br>
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232330556-c07f56a4-3651-4c00-98ad-792e38fd514d.png">
+</p>
+
+This is all you need to do in the Class definition.
+</details>
 
 </details>
