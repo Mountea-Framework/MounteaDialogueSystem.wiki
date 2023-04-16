@@ -1,5 +1,5 @@
 <details>
-<summary>Table of contents</summary>
+<summary> <h1>Table of contents</h1> </summary>
 
 1. [Download the Plugin](#download)
     1. [Marketplace](#marketplace-download)
