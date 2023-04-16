@@ -117,11 +117,11 @@ User Interface category contains options to tweak what UI is displayed for the D
 * Default Dialogue Widget Class
 * Input Mode
 
-#### Default Dialogue Widget Class
+#### Default Dialogue Widget Class <a name="defaultdialoguewidgetclass"></a>
 Default Dialogue Widget Class is used to determine what User Interface class is used for Dialogue. 
 
 ❗ This value is not mandatory for functionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.<br>
-❗ Default Dialogie Widget class must implement `IMounteaDialogueManagerInterface` in order to be displayed in the dropdown.<br>
+❗ Default Dialogie Widget class must implement `IMounteaDialogueWBPInterface` in order to be displayed in the dropdown.<br>
 ❗ This value is by default empty and must be populated by hand.
 
 #### Input Mode
@@ -175,7 +175,7 @@ What options do Subtitles Settings provide you with? Basically the same you know
 All those settings are useful for making a nice font, which is readable while being editable using config write in runtime.
 
 ##### Subtitles Settings Override
-Subtitles Settings Override do nothing different than Subtitles Settings, but provides ability to specify **Row ID**.<br>
+Subtitles Settings Override do nothing different than Subtitles Settings but provides the ability to specify **Row ID**.<br>
 But what actually is **Row ID**? Row ID is a unique identifier which consists of:
 * int index
 * Widget Class
@@ -199,28 +199,28 @@ Dialogue Editor Defaults are split into three main categories:
 Updating any value affects the Dialogue Editor in real-time.
 
 ### Nodes Settings<a name="nodes-dialogue-editor-defaults"></a>
-This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set different colour for specific Node Classes!<br>
-In the screenshots below, you can see difference between different settings, affecting the Nodes.
+This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set a different colour for specific Node Classes!<br>
+In the screenshots below, you can see a difference between different settings, affecting the Nodes.
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082141-629994fb-a48c-4355-ac95-48e7ac2c4a02.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082487-21b206d0-ac03-4f54-a001-270074ea074f.png">
 </p>
-All settings in this category have just and only visual impact and has no effect on functionality whatsoever. We made those to give you more room to make the system easier to adopt and fit your style.
+All settings in this category have just and only visual impact and have no effect on functionality whatsoever. We made those to give you more room to make the system easier to adopt and fit your style.
 
 ##### Node Type
 Node type defines whether nodes will have Hard Corners or Soft corners.<br>
 Default: Soft Corners
 
 ##### Node Theme
-Node theme defines whether node foreground colour is bright or dark. This affects Node Validation too!<br>
+Node theme defines whether the node foreground colour is bright or dark. This affects Node Validation too!<br>
 Default: Dark Theme
 
 ##### Decorators Info Style
-This setting has quite visual impact. There are two options:
+This setting has quite a visual impact. There are two options:
 * Unified
 * Stack
 
-Unified display one large bubble, containin all text fields. This style comes with nice icons for Inheritance.<br>
+Unified displays one large bubble, containing all text fields. This style comes with nice icons for Inheritance.<br>
 Stack breaks texts into individual chunks, in order:
 1. Inheritance
 2. Implementation
@@ -229,7 +229,7 @@ Stack breaks texts into individual chunks, in order:
 Default: Unified
 
 ##### Display Automatic names
-This value allows showing node class name, instead of manual label. This is a non-destructive operation, therefore changing this from false to true and back again doesn't remove manual names.<br>
+This value allows showing node class names, instead of a manual label. This is a non-destructive operation, therefore changing this from false to true and back again doesn't remove manual names.<br>
 Default: false
 
 ##### Override Node Background Colours
@@ -242,8 +242,8 @@ Some nodes are not allowed to be selected, those are not visible in the graph an
 
 ##### Allow Native Decorator Edit
 True/false value, allowing opening Decorators in IDE if those decorators are C++ based.<br>
-In the screenshot below, you can see that last decorator doesn't have the tool icon next to it. That indicates it is native C++ decorator.<br>
-If Native Decorators Edit would be allowed, this decorator would have the tool icon next to it as well, opening default IDE when clicked on.
+In the screenshot below, you can see that the last decorator doesn't have the tool icon next to it. That indicates it is native C++ decorator.<br>
+If Native Decorators Edit would be allowed, this decorator would have the tool icon next to it as well, opening the default IDE when clicked on.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232087265-7cfa131b-bb3f-414f-830b-7a7a7fc9e936.png">
 </p>
@@ -255,7 +255,7 @@ Decorators info sub-category contains two options:
 1. Show Detailed Info: Number of Decorators
 2. Show Detailed Info: Does inherit Decorators
 
-Thow two values define what info is visible in the Dialogue Node itself. In the screenshot below, you can the following:
+The two values define what info is visible in the Dialogue Node itself. In the screenshot below, you can the following:
 1. Yes/Yes
 2. Yes/False
 3. False/False
@@ -271,7 +271,7 @@ Default: Yes/Yes
 
 ### Wiring Settings<a name="wiring-dialogue-editor-defaults"></a>
 Wiring settings affect only the edge wire, connecting Nodes together.<br>
-In the currect version, the edge is straight and goes directly from Node to Node, with no additional settings, logic or advanced visuals. For the next releases, we plan to add nicer wiring, where the edge wire would deform nicely based on tangents from point A to point B.<br>
+In the current version, the edge is straight and goes directly from Node to Node, with no additional settings, logic or advanced visuals. For the next releases, we plan to add nicer wiring, where the edge wire would deform nicely based on tangents from point A to point B.<br>
 
 In this category, there are only two settings:
 1. Wire Width
@@ -283,7 +283,7 @@ Range: 0.1 - 1.5<br>
 Default: 0.5
 
 ##### Arrow Type
-Arrow Type provides simple way to change the Wire arrow. There are the following options:
+Arrow Type provides a simple way to change the Wire arrow. There are the following options:
 * Simple Arrow
 * Hollow Arrow
 * Fancy Arrow
@@ -298,6 +298,34 @@ Advanced settings won't be covered in this part!
 
 ##### Optimal Distance
 Defines how far Dialogue nodes should stay apart.<br>
-The lower the value, closer the nodes are together. This can lead to clipping!
+The lower the value, the closer the nodes are together. This can lead to clipping!
 
 Default: 100
+
+***
+# 6. Dialogue Manager Component <a name="manager-component"></a>
+Dialogue Manager Component is one of the major components, responsible for handling the Dialogue flow. This component implements `IMounteaDialogueManagerInterface`, which contains flow functions.<br>
+Dialogue Manager Component is an Actor Component, it has no transform and is attached directly to the Actor.
+
+❗ Dialogue Manager Component should be attached to **Player Controller**, as the Controller is responsible for handling the dialogues.
+
+Dialogue Manager Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
+For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
+
+## Add Component <a name="add-manager-component"></a>
+To add Dialogue Manager Component to any Actor (again, best is to add it to **Player Controller**), all you need to do is open the Actor and use the *Add Component* button, then search for `Mountea Dialogue Manager` and use whatever fits you the best.<br>
+❗ BP version contains a predefined WBP class, otherwise has no extra settings.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232316811-0550019a-163c-4ac0-bc4e-11cbe6245660.png">
+</p>
+
+This is all you need to do in order to enable the Player Controller side.
+
+## Setup Component <a name="setup-manager-component"></a>
+Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
+As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232318851-d31ea7f8-e077-4846-8d44-df64ac9166af.png">
+</p>
+
+### Widget
