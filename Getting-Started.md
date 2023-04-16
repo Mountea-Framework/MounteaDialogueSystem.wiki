@@ -32,6 +32,7 @@
     1. [Prepare Actor](#prepare-participant-component)
     2. [Add Component](#add-participant-component)
     3. [Setup Component](#setup-participant-component)
+    4. [Component Events](#dialogueparticipantevents)
 8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
     2. [Fix Input](#input-play-editor)
@@ -416,3 +417,6 @@ This Event provides the Voice Sound Base which is requested to play.
 ##### On Dialogue Voice Skip Request <a name="on-dialogue-voice-skip-request"></a>
 In the same manner as [On Dialogue Voice Start Request](#on-dialogue-voice-start-request) provides a way to start the voice, this Event is called once Skip is requested.<br>
 This Event provides the Voice Sound Base which is requested to play.
+
+***
+# 7. Dialogue Participant Component <a name="participant-component"></a>
