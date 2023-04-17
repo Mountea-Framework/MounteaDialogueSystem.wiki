@@ -31,7 +31,7 @@
 7. [Participant Component](#participant-component)
     1. [Prepare Actor](#prepareparticipantactor)
     2. [Add Component](#addparticipantcomponent)
-    3. [Setup Component](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Getting-Started/#setup-component--1)
+    3. [Setup Component](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Getting-Started#setupparticipantcomponent)
     4. [Component Events](#dialogueparticipantevents)
 8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
