@@ -30,7 +30,7 @@
     3. [Component Events](#dialoguemanagerevents)
 7. [Participant Component](#participant-component)
     1. [Prepare Actor](#prepare-participant-component)
-    2. [Add Component](#add-participant-component)
+    2. [Add Component](#add-participant-component-)
     3. [Setup Component](#setup-participant-component)
     4. [Component Events](#dialogueparticipantevents)
 8. [Fix Issues](#play-editor)
