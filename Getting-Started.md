@@ -39,15 +39,15 @@
 </details>
 
 ***
-# 1. Download the Plugin <a name="download"></a>
+# 1. Download the Plugin <a id="download"></a>
 <details>
 <summary> <b><i>Download the Plugin</i> section</b> </summary>
 
-## Marketplace <a name="marketplace-download"></a>
+## Marketplace <a id="marketplace-download"></a>
 If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).<br>
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
 
-## GitHub release <a name="github-download"></a>
+## GitHub release <a id="github-download"></a>
 If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases).<br>
 There are always two versions:
 * MounteaDialogueSystem
@@ -57,33 +57,33 @@ The _Binaries_ version skips the code build when opening the project and is reco
 </details>
 
 ***
-# 2. Instal the Plugin <a name="install"></a>
+# 2. Instal the Plugin <a id="install"></a>
 <details>
 <summary> <b><i>Instal the Plugin</i> section</b> </summary>
 
-## Marketplace <a name="marketplace-install"></a>
+## Marketplace <a id="marketplace-install"></a>
 Epic Games Launcher does the job for you, so you can continue to another chapter.
 
-## GitHub <a name="github-install"></a>
+## GitHub <a id="github-install"></a>
 With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
 
-### Game Folder <a name="game-github-install"></a>
+### Game Folder <a id="game-github-install"></a>
 If you instal the plugin in Game Folder, this plugin will be available for this specific project only. If you are using the Blueprint project, it might require creating a dummy C++ class for packaging.<br>
 Installation to Game Folder requires you to drop the plugin into: `...`/`ProjectFolder`/`Plugins`<br>
 If you have no `Plugins` folder, simply create a new one.
 
-### Engine Folder <a name="engine-github-install"></a>
+### Engine Folder <a id="engine-github-install"></a>
 If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.<br>
 Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/<br>
 Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
 </details>
 
 ***
-# 3. Enable the Plugin <a name="enable"></a>
+# 3. Enable the Plugin <a id="enable"></a>
 <details>
 <summary> <b><i>Enable the Plugin</i> section</b> </summary>
 
-## Marketplace <a name="marketplace-enable"></a>
+## Marketplace <a id="marketplace-enable"></a>
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 <p align="center" width="100%">
@@ -93,13 +93,13 @@ If you are opening the project for the first time, you need to enable the plugin
 
 It will ask you to restart your Editor.
 
-## GitHub <a name="github-enable"></a>
+## GitHub <a id="github-enable"></a>
 If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`<br>
 It will ask you to restart your Editor.
 </details>
 
 ***
-# 4. Open the Project <a name="open-project"></a>
+# 4. Open the Project <a id="open-project"></a>
 <details>
 <summary> <b><i>Open the Project</i> section</b> </summary>
 
@@ -116,7 +116,7 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 </details>
 
 ***
-# 5. Before you Start <a name="before-start"></a>
+# 5. Before you Start <a id="before-start"></a>
 <details>
 <summary> <b><i>Before you Start</i> section</b> </summary>
 
@@ -128,7 +128,7 @@ Default settings can be found here: `Window`/`Project Settings`/`Mountea Framewo
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/229558550-e43385a7-079c-46b8-a969-f452de0020cc.png">
 </p>
 
-## Dialogue Defaults<a name="dialogue-before-start"></a>
+## Dialogue Defaults<a id="dialogue-before-start"></a>
 <details>
 <summary> <b><i>Dialogue Defaults</i> sub-section</b> </summary>
 
@@ -136,12 +136,12 @@ Dialogue Defaults are the Runtime (Game) default values we are using for in-game
 * User Interface
 * Subtitles
 
-### User Interface <a name="ui-dialogue-before-start"></a>
+### User Interface <a id="ui-dialogue-before-start"></a>
 User Interface category contains options to tweak what UI is displayed for the Dialogue. Version 1.0.0.x comes with this options:
 * Default Dialogue Widget Class
 * Input Mode
 
-#### Default Dialogue Widget Class <a name="defaultdialoguewidgetclass"></a>
+#### Default Dialogue Widget Class <a id="defaultdialoguewidgetclass"></a>
 Default Dialogue Widget Class is used to determine what User Interface class is used for Dialogue. 
 
 ❗ This value is not mandatory for functionality, however, if left empty, then each Dialogue Manager must implement Dialogue UI.<br>
@@ -152,7 +152,7 @@ Default Dialogue Widget Class is used to determine what User Interface class is 
 This value provides information on whether player is allowed to use just UI or Game and UI inputs during dialogues.<br>
 ❗ This value is only informative and does not provide any logic by its own.
 
-### Subtitles <a name="subtitles-collision-before-start"></a>
+### Subtitles <a id="subtitles-collision-before-start"></a>
 Subtitles settings provide a lot of options to tweak out various options which are then propagated to Widget Classes. Subtitle Settings can be ignored if better or different option is implemented, this serves just the __safe defaults__ purpose.<br>
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
 
@@ -162,7 +162,7 @@ This value defines how often (per second) is UI updated when using update events
 #### Skip Fade Duration
 This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally, this value should not be changed, as this provides a solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
 
-#### Dialogue Widget Commands <a name="commands-subtitles-collision-before-start"></a>
+#### Dialogue Widget Commands <a id="commands-subtitles-collision-before-start"></a>
 Dialogue Widget Commands are a list of string commands that define what actions are supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
 There are a few hard-coded values which are in use by the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
 * CreateDialogueWidget
@@ -180,7 +180,7 @@ Those values are used in this Widget Blueprint class:
 Quite a self-explanatory option, which drives if Subtitles can even be shown.<br>
 Currently, C++ function is driven by this specific value, which means if this value is changed/saved in runtime, it must be overridden!
 
-#### Subtitles Settings <a name="override-subtitles-collision-before-start"></a>
+#### Subtitles Settings <a id="override-subtitles-collision-before-start"></a>
 Subtitles Settings are useful, a very powerful tool providing a lot of versatility to tweak out subtitles visuals.<br>
 Subtitles Settings are split into two parts: 
 1. one is Subtitles Settings setting up the default subtitles
@@ -211,7 +211,7 @@ This way you can specify for each Dialogue Row what unique ID it has (in the ran
 This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
 </details>
 
-## Dialogue Editor Defaults <a name="dialogue-editor-defaults"></a>
+## Dialogue Editor Defaults <a id="dialogue-editor-defaults"></a>
 <details>
 <summary> <b><i>Dialogue Editor Defaults</i> sub-section</b> </summary>
 
@@ -226,7 +226,7 @@ Dialogue Editor Defaults are split into three main categories:
 
 Updating any value affects the Dialogue Editor in real-time.
 
-### Nodes Settings<a name="nodes-dialogue-editor-defaults"></a>
+### Nodes Settings<a id="nodes-dialogue-editor-defaults"></a>
 This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set a different colour for specific Node Classes!<br>
 In the screenshots below, you can see a difference between different settings, affecting the Nodes.
 <p align="center" width="100%">
@@ -278,7 +278,7 @@ If Native Decorators Edit would be allowed, this decorator would have the tool i
 
 Default: False
 
-##### Decorators Info <a name="decorators-editor-defaults"></a>
+##### Decorators Info <a id="decorators-editor-defaults"></a>
 Decorators info sub-category contains two options:
 1. Show Detailed Info: Number of Decorators
 2. Show Detailed Info: Does inherit Decorators
@@ -299,7 +299,7 @@ The two values define what info is visible in the Dialogue Node itself. In the s
 
 Default: Yes/Yes
 
-### Wiring Settings<a name="wiring-dialogue-editor-defaults"></a>
+### Wiring Settings<a id="wiring-dialogue-editor-defaults"></a>
 Wiring settings affect only the edge wire, connecting Nodes together.<br>
 In the current version, the edge is straight and goes directly from Node to Node, with no additional settings, logic or advanced visuals. For the next releases, we plan to add nicer wiring, where the edge wire would deform nicely based on tangents from point A to point B.<br>
 
@@ -322,7 +322,7 @@ Arrow Type provides a simple way to change the Wire arrow. There are the followi
 
 Default: Hollow Arrow
 
-### Auto Arrange Settings<a name="arrange-dialogue-editor-defaults"></a>
+### Auto Arrange Settings<a id="arrange-dialogue-editor-defaults"></a>
 Auto arrange settings contain one main value and multiple advanced ones.<br>
 Advanced settings won't be covered in this part!
 
@@ -335,7 +335,7 @@ Default: 100
 </details>
 
 ***
-# 6. Dialogue Manager Component <a name="manager-component"></a>
+# 6. Dialogue Manager Component <a id="manager-component"></a>
 <details>
 <summary> <b><i>Dialogue Manager Component</i> section</b> </summary>
 
@@ -347,7 +347,7 @@ Dialogue Manager Component is an Actor Component, it has no transform and is att
 Dialogue Manager Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
-## Add Component <a name="add-manager-component"></a>
+## Add Component <a id="add-manager-component"></a>
 <details>
 <summary> <b><i>Add Component</i> sub-section</b> </summary>
 
@@ -360,7 +360,7 @@ To add Dialogue Manager Component to any Actor (again, best is to add it to **Pl
 This is all you need to do in order to enable the Player Controller side.
 </details>
 
-## Setup Component <a name="setup-manager-component"></a>
+## Setup Component <a id="setup-manager-component"></a>
 <details>
 <summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
@@ -387,7 +387,7 @@ Default Manager State defines which state will be set once this component's Begi
 All other variables in **Dialogue Manager Component** are read-only values shown for debugging purposes.
 </details>
 
-## Events <a name="dialoguemanagerevents"></a>
+## Events <a id="dialoguemanagerevents"></a>
 <details>
 <summary> <b><i>Dialogue Manager Component Events</i> sub-section</b> </summary>
 
@@ -398,74 +398,74 @@ Dialogue Manager Component comes with a handful amount of Events, which can help
 
 Here is a list of Events with short explanations.
 
-##### On Dialogue Initialized <a name="on-dialogue-initialized"></a>
+##### On Dialogue Initialized <a id="on-dialogue-initialized"></a>
 This Event is called once Dialogue successfully initializes, which means that Participants can start a dialogue and all needs are met.<br>
 If Dialogue doesn't start, [On Dialogue Failed](#on-dialogue-failed) is called instead.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Started <a name="on-dialogue-started"></a>
+##### On Dialogue Started <a id="on-dialogue-started"></a>
 This Event is called once Dialogue successfully start, which means that Participants are now in dialogue with each other.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Closed <a name="on-dialogue-closed"></a>
+##### On Dialogue Closed <a id="on-dialogue-closed"></a>
 This Event is called once Dialogue is closed, no matter how this happened - either manually by ending the dialogue or by any other means.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Context Updated <a name="on-dialogue-context-updated"></a>
+##### On Dialogue Context Updated <a id="on-dialogue-context-updated"></a>
 This Event is called once Dialogue Context is updated, no matter what changes.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance. This data contains up-to-date values.
 
-##### On Dialogue UI Changed <a name="on-dialogue-ui-changed"></a>
+##### On Dialogue UI Changed <a id="on-dialogue-ui-changed"></a>
 This Event is called once Dialogue UI has changed, either by creating a new one or closing an existing one.<br>
 This Event is called once Dialogue Starts and once Dialogue is Closed.<br>
 This Event provides *Dialogue UI Class* and *Dialogue UI Reference* pins, which contain what UI data are in use.<br>
 ❗ Those pins might be Null, please validate them before using them
 
-##### On Dialogue Node Selected <a name="on-dialogue-node-selected"></a>
+##### On Dialogue Node Selected <a id="on-dialogue-node-selected"></a>
 This Event is called once any Dialogue Node is selected, therefore becoming the Active Node.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Node Started <a name="on-dialogue-node-started"></a>
+##### On Dialogue Node Started <a id="on-dialogue-node-started"></a>
 This Event is called once any Dialogue Node starts, indicating this is the Active Node.<br>
 This Event means that Dialogue Rows are being executed if any are attached. The same for Decorators.<br>
 If this Node has any Dialogue Rows, each will be executed, calling [On Dialogue Row Started](#on-dialogue-row-started).<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Node Finished <a name="on-dialogue-node-finished"></a>
+##### On Dialogue Node Finished <a id="on-dialogue-node-finished"></a>
 This Event is called once any Dialogue Node finishes, indicating this Node has no Dialogue Rows to be executed or any other logic.<br>
 This Event will be called after the last Row is finished, which is called from [On Dialogue Row Finished](#on-dialogue-row-finished).<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Row Started <a name="on-dialogue-row-started"></a>
+##### On Dialogue Row Started <a id="on-dialogue-row-started"></a>
 This Event is called for each Dialogue Row and its data to be processed.<br>
 Once Dialogue row is finished [On Dialogue Row Finished](#on-dialogue-row-finished) is called to close this Dialogue Row.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Row Finished <a name="on-dialogue-row-finished"></a>
+##### On Dialogue Row Finished <a id="on-dialogue-row-finished"></a>
 This Event is called for each Dialogue Row and its data once it is processed.<br>
 Once the last Dialogue Row is finished [On Dialogue Node Finished](#on-dialogue-node-finished) is called to close the Node itself.<br>
 This Event provides a *Dialogue Context* pin, which contains transient Dialogue data for this specific dialogue instance.
 
-##### On Dialogue Failed <a name="on-dialogue-failed"></a>
+##### On Dialogue Failed <a id="on-dialogue-failed"></a>
 This Event is called if Dialogue fails to proceed. This could be called during initialization or during gameplay for various reasons.<br>
 The reason, why the Dialogue failed, should be described in the `Error Message` pin this Event provides.
 
-##### On Dialogue Manager State Changed <a name="on-dialogue-manager-state-changed"></a>
+##### On Dialogue Manager State Changed <a id="on-dialogue-manager-state-changed"></a>
 This Event is called once Dialogue Manager State has changed in value, providing the new value as a pin.
 
-##### On Dialogue Voice Start Request <a name="on-dialogue-voice-start-request"></a>
+##### On Dialogue Voice Start Request <a id="on-dialogue-voice-start-request"></a>
 This Event is called once Voice is requested to start playing.<br>
 This plugin does provide a **Decorator** to handle voices, however, to avoid any hardcoded logic, this could be easily updated. This Event allows to abstract the Voice calls in Events based fashion.<br>
 This Event provides the Voice Sound Base which is requested to play.
 
-##### On Dialogue Voice Skip Request <a name="on-dialogue-voice-skip-request"></a>
+##### On Dialogue Voice Skip Request <a id="on-dialogue-voice-skip-request"></a>
 In the same manner as [On Dialogue Voice Start Request](#on-dialogue-voice-start-request) provides a way to start the voice, this Event is called once Skip is requested.<br>
 This Event provides the Voice Sound Base which is requested to play.
 </details>
 </details>
 
 ***
-# 7. Dialogue Participant Component <a name="participant-component"></a>
+# 7. Dialogue Participant Component <a id="participant-component"></a>
 <details>
 <summary> <b><i>Dialogue Participant Component</i> section</b> </summary>
 
@@ -480,14 +480,14 @@ Dialogue Participant Component is an Actor Component, it has no transform and is
 Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
-## Prepare Actor <a name="participant-component-1"></a>
+## Prepare Actor <a id="participant-component-1"></a>
 <details>
 <summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
 
 
 </details>
 
-## Add Participant Component <a name="participant-component-2"></a>
+## Add Participant Component <a id="participant-component-2"></a>
 <details>
 <summary> <b><i>Add Component</i> sub-section</b> </summary>
 
@@ -500,7 +500,7 @@ This is all you need to do in the Class definition.<br>
 ❗ We strongly recommend to *not* define dialogues in Class defaults, unless very specific Actor is placed. Dialogue data should be updated on in-level instances.
 </details>
 
-## Setup Participant Component <a name="setup-participant-component"></a>
+## Setup Participant Component <a id="setup-participant-component"></a>
 <details>
 <summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
