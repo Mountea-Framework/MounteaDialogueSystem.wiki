@@ -480,7 +480,7 @@ Dialogue Participant Component is an Actor Component, it has no transform and is
 Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
-<h2 name="add-participant-component"> Add Component </h2>
+## Add Component<a name="add-participant-component"></a>
 <details>
 <summary> <b><i>Add Component</i> sub-section</b> </summary>
 
@@ -493,7 +493,7 @@ This is all you need to do in the Class definition.<br>
 ❗ We strongly recommend to *not* define dialogues in Class defaults, unless very specific Actor is placed. Dialogue data should be updated on in-level instances.
 </details>
 
-<h2 name="setup-participant-component"> Setup Component </h2>
+## Setup Component<a name="setup-participant-component"></a>
 <details>
 <summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
