@@ -31,7 +31,7 @@
 7. [Participant Component](#participant-component)
     1. [Prepare Actor](#prepareparticipantactor)
     2. [Add Component](#addparticipantcomponent)
-    3. [Setup Component](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Getting-Started#setupparticipantcomponent)
+    3. [Setup Component](#setupparticipantcomponent)
     4. [Component Events](#dialogueparticipantevents)
 8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
@@ -40,14 +40,19 @@
 
 ***
 # 1. Download the Plugin <a id="download"></a>
-<details>
-<summary> <b><i>Download the Plugin</i> section</b> </summary>
 
 ## Marketplace <a id="marketplace-download"></a>
+<details>
+<summary> <b><i>Marketplace Download</i> sub-section</b> </summary>
+
 If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).<br>
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
+</details>
 
 ## GitHub release <a id="github-download"></a>
+<details>
+<summary> <b><i>GitHub Download</i> sub-section</b> </summary>
+
 If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases).<br>
 There are always two versions:
 * MounteaDialogueSystem
@@ -58,13 +63,18 @@ The _Binaries_ version skips the code build when opening the project and is reco
 
 ***
 # 2. Instal the Plugin <a id="install"></a>
-<details>
-<summary> <b><i>Instal the Plugin</i> section</b> </summary>
 
 ## Marketplace <a id="marketplace-install"></a>
+<details>
+<summary> <b><i>Instal from Marketplace</i> sub-section</b> </summary>
+
 Epic Games Launcher does the job for you, so you can continue to another chapter.
+</details>
 
 ## GitHub <a id="github-install"></a>
+<details>
+<summary> <b><i>Instal from GitHub</i> sub-section</b> </summary>
+
 With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
 
 ### Game Folder <a id="game-github-install"></a>
@@ -117,9 +127,6 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 
 ***
 # 5. Before you Start <a id="before-start"></a>
-<details>
-<summary> <b><i>Before you Start</i> section</b> </summary>
-
 Before you start creating any super complex dialogue, there are a few steps that must be done. In order to make everything work, you should set up default values and. So let's start with those annoying configurations before so we can focus on dialogues later.<br>
 Dialogue System comes with two configurations, one for Runtime (Game) and the other for Editor. We will go over both configurations in more detail in a second.
 
@@ -332,7 +339,6 @@ The lower the value, the closer the nodes are together. This can lead to clippin
 
 Default: 100
 </details>
-</details>
 
 ***
 # 6. Dialogue Manager Component <a id="manager-component"></a>
@@ -501,24 +507,22 @@ This is all you need to do in the Class definition.<br>
 </details>
 
 ## Setup Component <a id="setupparticipantcomponent"></a>
-
 <details>
-<summary><b><i>Setup Component</i> sub-section</b></summary>
+<summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
-Once you add the component to your Actor, you will see settings similar to those in the picture below. As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
-
-<p align="center">
-  <img width="65%" src="https://user-images.githubusercontent.com/37410226/232331243-5d762dd4-5b0d-41ab-8838-b4deaa353049.png" alt="dialogue-graph">
+Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
+As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232331243-5d762dd4-5b0d-41ab-8838-b4deaa353049.png">
 </p>
 
 ### Dialogue Graph
+This is the most important single variable of this Component.<br>
+This is the Dialogue Graph selector, which defines what Dialogue Graph is this Component using.
 
-This is the most important single variable of this Component. This is the Dialogue Graph selector, which defines what Dialogue Graph is this Component using.
+❗ In order to make Dialogue working, this value must be not Null.
 
-❗ In order to make Dialogue working, this value must not be `null`.
-
-This value can be changed during gameplay; however, limitations apply:
-
+This value can be changed during gameplay, however, limitations apply:
 * Changing value is not allowed during Dialogue (state is *Active*)
 
 Dialogue Graph is validated once Dialogue is requested to start.
@@ -526,17 +530,14 @@ Dialogue Graph is validated once Dialogue is requested to start.
 ❗ Should be updated per-instance in the Level
 
 ### Default Participant State
-
-Default Participant State defines which state will be set once this component's Begin Play is called.
-
+Default Participant State defines which state will be set once this component's Begin Play is called.<br>
 ❗ Active state is not allowed to be set as the Default state
 
 ### Audio Component ID
-
-Either `Name` or `Tag` of Audio Component of this Actor. This allows an easy way to pre-define relations between Participant and its Audio Component.
-
+Either `Name` or `Tag` of Audio Component of this Actor. This allows easy way to pre-define relations between Participant and its Audio Component.<br>
 `SetAudioComponent` can be used instead.
 
 ❗ Should be updated per-instance in the Level
 
+</details>
 </details>
