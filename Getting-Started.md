@@ -31,7 +31,7 @@
 7. [Participant Component](#participant-component)
     1. [Prepare Actor](#prepareparticipantactor)
     2. [Add Component](#addparticipantcomponent)
-    3. [Setup Component](#setupparticipantcomponent)
+    3. [Setup Component](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Getting-Started/#setup-component--1)
     4. [Component Events](#dialogueparticipantevents)
 8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
@@ -501,22 +501,24 @@ This is all you need to do in the Class definition.<br>
 </details>
 
 ## Setup Component <a id="setupparticipantcomponent"></a>
-<details>
-<summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
-Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
-As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
-<p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/232331243-5d762dd4-5b0d-41ab-8838-b4deaa353049.png">
+<details>
+<summary><b><i>Setup Component</i> sub-section</b></summary>
+
+Once you add the component to your Actor, you will see settings similar to those in the picture below. As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
+
+<p align="center">
+  <img width="65%" src="https://user-images.githubusercontent.com/37410226/232331243-5d762dd4-5b0d-41ab-8838-b4deaa353049.png" alt="dialogue-graph">
 </p>
 
 ### Dialogue Graph
-This is the most important single variable of this Component.<br>
-This is the Dialogue Graph selector, which defines what Dialogue Graph is this Component using.
 
-❗ In order to make Dialogue working, this value must be not Null.
+This is the most important single variable of this Component. This is the Dialogue Graph selector, which defines what Dialogue Graph is this Component using.
 
-This value can be changed during gameplay, however, limitations apply:
+❗ In order to make Dialogue working, this value must not be `null`.
+
+This value can be changed during gameplay; however, limitations apply:
+
 * Changing value is not allowed during Dialogue (state is *Active*)
 
 Dialogue Graph is validated once Dialogue is requested to start.
@@ -524,14 +526,17 @@ Dialogue Graph is validated once Dialogue is requested to start.
 ❗ Should be updated per-instance in the Level
 
 ### Default Participant State
-Default Participant State defines which state will be set once this component's Begin Play is called.<br>
+
+Default Participant State defines which state will be set once this component's Begin Play is called.
+
 ❗ Active state is not allowed to be set as the Default state
 
 ### Audio Component ID
-Either `Name` or `Tag` of Audio Component of this Actor. This allows easy way to pre-define relations between Participant and its Audio Component.<br>
+
+Either `Name` or `Tag` of Audio Component of this Actor. This allows an easy way to pre-define relations between Participant and its Audio Component.
+
 `SetAudioComponent` can be used instead.
 
 ❗ Should be updated per-instance in the Level
 
-</details>
 </details>
