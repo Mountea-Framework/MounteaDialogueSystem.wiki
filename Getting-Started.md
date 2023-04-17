@@ -29,10 +29,10 @@
     2. [Setup Component](#setup-manager-component)
     3. [Component Events](#dialoguemanagerevents)
 7. [Participant Component](#participant-component)
-    1. [Prepare Actor](#prepare-participant-component)
-    2. [Add Component](#add-participant-component)
+    1. [Prepare Actor](#participant-component-1)
+    2. [Add Component](#participant-component-2)
     3. [Setup Component](#setup-participant-component)
-    4. [Component Events](#dialogueparticipantevents)
+    4. [Component Events](#participant-component-4)
 8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
     2. [Fix Input](#input-play-editor)
@@ -480,7 +480,14 @@ Dialogue Participant Component is an Actor Component, it has no transform and is
 Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
-## Setup Component <a name="add-participant-component"></a>
+## Prepare Actor <a name="participant-component-1"></a>
+<details>
+<summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
+
+
+</details>
+
+## Add Participant Component <a name="participant-component-2"></a>
 <details>
 <summary> <b><i>Add Component</i> sub-section</b> </summary>
 
@@ -493,7 +500,7 @@ This is all you need to do in the Class definition.<br>
 ❗ We strongly recommend to *not* define dialogues in Class defaults, unless very specific Actor is placed. Dialogue data should be updated on in-level instances.
 </details>
 
-## Setup Component <a name="setup-participant-component"></a>
+## Setup Participant Component <a name="setup-participant-component"></a>
 <details>
 <summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
