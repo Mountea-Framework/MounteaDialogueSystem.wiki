@@ -480,7 +480,7 @@ Dialogue Participant Component is an Actor Component, it has no transform and is
 Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
-## Add Component <a name="add-participant-component"></a>
+<h2 name="add-participant-component"> Add Component </h2>
 <details>
 <summary> <b><i>Add Component</i> sub-section</b> </summary>
 
@@ -493,7 +493,7 @@ This is all you need to do in the Class definition.<br>
 ❗ We strongly recommend to *not* define dialogues in Class defaults, unless very specific Actor is placed. Dialogue data should be updated on in-level instances.
 </details>
 
-## Setup Component <a name="setup-manager-component"></a>
+<h2 name="setup-participant-component"> Setup Component </h2>
 <details>
 <summary> <b><i>Setup Component</i> sub-section</b> </summary>
 
@@ -504,10 +504,27 @@ As you can see, the Dialogue sub-category is under the **Mountea** category. Thi
 </p>
 
 ### Dialogue Graph
+This is the most important single variable of this Component.<br>
+This is the Dialogue Graph selector, which defines what Dialogue Graph is this Component using.
+
+❗ In order to make Dialogue working, this value must be not Null.
+
+This value can be changed during gameplay, however, limitations apply:
+* Changing value is not allowed during Dialogue (state is *Active*)
+
+Dialogue Graph is validated once Dialogue is requested to start.
+
+❗ Should be updated per-instance in the Level
 
 ### Default Participant State
+Default Participant State defines which state will be set once this component's Begin Play is called.<br>
+❗ Active state is not allowed to be set as the Default state
 
 ### Audio Component ID
+Either `Name` or `Tag` of Audio Component of this Actor. This allows easy way to pre-define relations between Participant and its Audio Component.<br>
+`SetAudioComponent` can be used instead.
+
+❗ Should be updated per-instance in the Level
 
 </details>
 </details>
