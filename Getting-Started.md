@@ -369,8 +369,6 @@ Default: 100
 
 ***
 # 6. Dialogue Manager Component <a id="manager-component"></a>
-<details>
-<summary> <b><i>Dialogue Manager Component</i> section</b> </summary>
 
 Dialogue Manager Component is one of the major components, responsible for handling the Dialogue flow. This component implements `IMounteaDialogueManagerInterface`, which contains flow functions.<br>
 Dialogue Manager Component is an Actor Component, it has no transform and is attached directly to the Actor.
@@ -495,12 +493,9 @@ This Event provides the Voice Sound Base which is requested to play.
 In the same manner as [On Dialogue Voice Start Request](#on-dialogue-voice-start-request) provides a way to start the voice, this Event is called once Skip is requested.<br>
 This Event provides the Voice Sound Base which is requested to play.
 </details>
-</details>
 
 ***
 # 7. Dialogue Participant Component <a id="participant-component"></a>
-<details>
-<summary> <b><i>Dialogue Participant Component</i> section</b> </summary>
 
 Dialogue Participant Component is a helper Component, which identifies in-game Actors as Dialogue participants. Those Actors then can be used in Dialogues and being dialogued with.<br>
 Dialogue Participant Component implements the `IMounteaDialogueParticipantInterface` interface, which contains flow functions.<br>
@@ -566,5 +561,4 @@ Either `Name` or `Tag` of Audio Component of this Actor. This allows easy way to
 
 ❗ Should be updated per-instance in the Level
 
-</details>
 </details>
