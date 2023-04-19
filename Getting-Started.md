@@ -538,18 +538,22 @@ Audio Component is a crucial component responsible for playing dialogue voices. 
 If there is no dubbing, however, there is no need for an audio component.
 
 #### Add Audio Component
-Adding audio component is as easy as it gets. The same way we are adding all components, we will add the `Audio`.
+Adding an audio component is as easy as it gets. In the same way, we are adding all components, we will add the `Audio`.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/233086997-40b600e4-5efd-4ca6-a0d8-417f211023b5.png">
 </p>
 
-❗ Feel free to use any child classes of Audio Component, but audio component must inherit from `Audio Component`
+❗ Feel free to use any child classes of Audio Component, but the audio component must inherit from `Audio Component`
 
-Once you have audio component, there are few steps that are neccessary to perform.
+Once you have an audio component, there are a few steps that are necessary to perform.
 1. Give your component a name
-2. Attach it to a socket (if you have a mesh component as parent)
-3. Add it a tag
+2. Attach it to a socket (if you have a mesh component as a parent)
+3. Add a tag
 4. Set `Auto Activate` to false
+
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233090794-25405c37-de67-4c28-8b6b-36ad8d262f0e.png">
+</p>
 
 This is all you need to do in order to prepare your Actor's audio component to be Mountea Dialogue ready!
 
