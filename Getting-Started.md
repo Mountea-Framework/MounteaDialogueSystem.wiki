@@ -682,11 +682,11 @@ Now, let's focus on the *Details Panel*. This is something you are probably fami
 </p>
 
 ##### Search
-Search bar in the Details panel provides a handy tool when searching for:
+The search bar in the Details panel provides a handy tool when searching for:
 * Decorators
 * Tags
 
-In the screenshot below you can see how does the Search work.
+In the screenshot below you can see how the Search works.
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/233149415-871ddd7f-ba21-4146-be22-86308279b844.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/233149618-813a5860-251e-4359-9b78-7950564c0fcc.png">
@@ -695,7 +695,7 @@ In the screenshot below you can see how does the Search work.
 
 ##### Decorators
 Decorators have their own [Chapter](#decorators-intro).<br>
-Each Graph can have its list of Decorators, which are actions performed upon execution of Active Dialogue Node. This is further explained in [Flow Graph](#flow-graph).
+Each Graph can have its list of Decorators, which are actions performed upon execution of the Active Dialogue Node. This is further explained in [Flow Graph](#flow-graph).
 
 You have those options with Decorators:
 * add a decorator to an array
@@ -714,23 +714,23 @@ To any Graph, you can add Gameplay Tags. Those have currently no additional logi
 
 ### Select Node
 Selecting any node is as easy as selecting anything in Unreal Engine. Simply *left click* on the Node.<br>
-All Nodes can be Selected and Hovered. You can hover over selected Node. Hovering over any Node will show a tooltip window with short description of the Node.
+All Nodes can be Selected and Hovered. You can hover over the selected Node. Hovering over any Node will show a tooltip window with a short description of the Node.
 
 #### Tooltip
 All tooltip Nodes consist of two parts:
 * Generic part
 * Specific part
 
-**Generic Part** tells you Name and whether this Node implements and inherits decorators.
+**Generic Part** tells you the Name and whether this Node implements and inherits decorators.
 
 **Specific Part** gives a brief explanation of the Node itself and how to use it.
 
 #### Node Details
 Once you select any Node, will see a Details Panel.<br>
-As you can see, Node Details Panel is customized, showing a custom buttons.
+As you can see, the Node Details Panel is customized, showing a custom button.
 
 ❗ Each Node type has its unique Node Details. Node types are displayed in the screenshot below
-❗ All Nodes have Documentation button
+❗ All Nodes have a Documentation button
 
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/233154460-ae7e8e9d-69c3-4490-90e3-3496a08eaf1c.png">
@@ -755,6 +755,8 @@ Once you have at least 2 Nodes in the Graph, you can connect them. Connection is
 
 ❗ Some Nodes cannot have input connections
 ❗ Some Nodes cannot have output connections
+❗ Some Nodes cannot be connected
+❗ Infinite loops are not supported
 
 To connect Nodes, you drag from the existing Node using the *left mouse button* and release the cursor above the other Node.<br>
 If the connection is allowed there will be a message. A such message will be displayed for invalid connections, too.
