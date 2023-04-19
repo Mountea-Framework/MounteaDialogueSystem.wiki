@@ -645,17 +645,15 @@ This Event provides a *New Start Node* pin, which holds the reference value of t
 
 # 8. How to make Dialogue <a id="how-to-dialogue"></a>
 
-Creating a new Dialogue Tree is easy, as all major Mountea Dialogue assets are exposed to right-click quick menu. You can see those in the screenshot below.
-<p align="center" height="20%">
-    <img height="20%" src="https://user-images.githubusercontent.com/37410226/233140695-806f7b02-30ca-4105-84c8-11586c764093.png">
-</p>
-
-Once Dialogue Tree is created, you can open the asset and start editing the Dialogue!
-
 ## Create Dialogue Tree <a id="makedialoguetree"></a>
 <details>
 <summary> <b><i>Create Dialogue Tree</i> sub-section</b> </summary>
-As you can see in the parent chapter, making the Dialogue Tree asset is very simple. But that is just the very first step in the journey of making an dialogue.<br>
+Creating a new Dialogue Tree is easy, as all major Mountea Dialogue assets are exposed to right-click quick menu. You can see those in the screenshot below.
+<p align="center" height="35%">
+    <img src="https://user-images.githubusercontent.com/37410226/233140695-806f7b02-30ca-4105-84c8-11586c764093.png">
+</p>
+
+Once Dialogue Tree is created, you can open the asset and start editing the Dialogue! But that is just the very first step in the journey of making an dialogue.<br>
 Let's now focus on creating actually playable Dialogue Tree.
 
 ### Open Dialogue Tree
