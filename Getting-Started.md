@@ -32,7 +32,11 @@
     2. [Add Component](#addparticipantcomponent)
     3. [Setup Component](#setupparticipantcomponent)
     4. [Component Events](#dialogueparticipantevents)
-8. [Fix Issues](#play-editor)
+8. [How to make Dialogue](#how-to-dialogue)
+    1. [Create Dialogue Tree](#makedialoguetree)
+    2. [Make dialogue data](#makedialoguedata)
+    3. [Intro to Decorators](#decorators-intro)
+9. [Fix Issues](#play-editor)
 
 </details>
 
