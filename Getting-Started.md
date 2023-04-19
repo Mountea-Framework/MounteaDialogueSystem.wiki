@@ -233,8 +233,6 @@ Those values are used in this Widget Blueprint class:
 </details>
 
 ## Dialogue Editor Defaults <a id="dialogue-editor-defaults"></a>
-<details>
-<summary> <b><i>Dialogue Editor Defaults</i> sub-section</b> </summary>
 
 Same way as Runtime values have their default values saved in the Project Settings, Editor values are saved there as well. Those values are per-project, therefore once set up for one project, all other projects won't reflect those changes (unless using default config files, explained later).<br>
 <p align="center" width="100%">
@@ -248,6 +246,9 @@ Dialogue Editor Defaults are split into three main categories:
 Updating any value affects the Dialogue Editor in real-time.
 
 ### Nodes Settings<a id="nodes-dialogue-editor-defaults"></a>
+<details>
+<summary> <b><i>Nodes Settings</i> sub-section</b> </summary>
+
 This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set a different colour for specific Node Classes!<br>
 In the screenshots below, you can see a difference between different settings, affecting the Nodes.
 <p align="center" width="100%">
@@ -298,9 +299,13 @@ If Native Decorators Edit would be allowed, this decorator would have the tool i
 </p>
 
 Default: False
+</details>
 
-##### Decorators Info <a id="decorators-editor-defaults"></a>
-Decorators info sub-category contains two options:
+### Decorators Info <a id="decorators-editor-defaults"></a>
+<details>
+<summary> <b><i>Decorators Info</i> sub-section</b> </summary>
+
+Decorators info is **Nodes Settings** sub-category and contains two options:
 1. Show Detailed Info: Number of Decorators
 2. Show Detailed Info: Does inherit Decorators
 
@@ -319,8 +324,12 @@ The two values define what info is visible in the Dialogue Node itself. In the s
 </p>
 
 Default: Yes/Yes
+</details>
 
 ### Wiring Settings<a id="wiring-dialogue-editor-defaults"></a>
+<details>
+<summary> <b><i>Wiring Settings</i> sub-section</b> </summary>
+
 Wiring settings affect only the edge wire, connecting Nodes together.<br>
 In the current version, the edge is straight and goes directly from Node to Node, with no additional settings, logic or advanced visuals. For the next releases, we plan to add nicer wiring, where the edge wire would deform nicely based on tangents from point A to point B.<br>
 
@@ -342,8 +351,12 @@ Arrow Type provides a simple way to change the Wire arrow. There are the followi
 * Nothing
 
 Default: Hollow Arrow
+</details>
 
 ### Auto Arrange Settings<a id="arrange-dialogue-editor-defaults"></a>
+<details>
+<summary> <b><i>Auto Arrange Settings</i> sub-section</b> </summary>
+
 Auto arrange settings contain one main value and multiple advanced ones.<br>
 Advanced settings won't be covered in this part!
 
