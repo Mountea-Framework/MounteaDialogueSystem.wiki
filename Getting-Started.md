@@ -36,6 +36,8 @@
     1. [Create Dialogue Tree](#makedialoguetree)
     2. [Make dialogue data](#makedialoguedata)
     3. [Intro to Decorators](#decorators-intro)
+9. [Dialogue Flow](#dialogue-flow)
+    1. [Flow Graph](#flow-graph)
 9. [Fix Issues](#play-editor)
 
 </details>
@@ -254,6 +256,7 @@ Updating any value affects the Dialogue Editor in real-time.
 
 This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set a different colour for specific Node Classes!<br>
 In the screenshots below, you can see a difference between different settings, affecting the Nodes.
+
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082141-629994fb-a48c-4355-ac95-48e7ac2c4a02.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/232082487-21b206d0-ac03-4f54-a001-270074ea074f.png">
@@ -658,9 +661,55 @@ Let's now focus on creating actually playable Dialogue Tree.
 
 ### Open Dialogue Tree
 Once you open Dialogue Tree, you will notice that there is already one Node created, and that is a *Start Node*.<br>
-This is what you are greet with upon first arrival to the Dialogue Tree.
+This is what you are greeted with upon the first arrival to the Dialogue Tree.
+
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/233145087-90df6a11-f067-4fc0-812c-7e6875667803.png">
 </p>
+
+#### Start Node
+Let's now explain why is there the Start Node and what does it do.<br>
+
+*Start Node* is a special type of Node, which indicates where the Dialogue starts. It is an anchor, helping the underlying system to get idea how the Dialogue flows. This node is specific in some other aspect, too:
+* you cannot copy this node
+* you cannot paste this node
+* you cannot delete this node
+
+#### Dialogue Tree Details
+Now, let's focus on the *Details Panel*. This is something you are probably familiar with from regular Blueprints, as this *Details Panel* is the same - a place to edit properties.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233148566-12d5f5dc-455d-4d6a-93af-c3ab7430c206.png">
+</p>
+
+##### Search
+Search bar in the Details panel provides a handy tool when searching for:
+* Decorators
+* Tags
+
+In the screenshot below you can see how does the Search work.
+<p align="center" width="100%">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/233149415-871ddd7f-ba21-4146-be22-86308279b844.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/233149618-813a5860-251e-4359-9b78-7950564c0fcc.png">
+</p>
+
+
+##### Decorators
+Decorators have their own [Chapter](#decorators-intro).<br>
+Each Graph can have its list of Decorators, which are actions performed upon execution of Active Dialogue Node. This is further explained in [Flow Graph](#flow-graph).
+
+You have those options with Decorators:
+* add decorator to array
+* clear decorators array
+
+With each Decorator you have those options:
+* delete entry
+* open documentation page
+
+With Blueprint Decorators you have extra options:
+* browse to asset folder
+* open blueprint
+
+##### Gameplay Tags
+To any Graph you can add Gameplay Tags. Those have currently no additional logic.
 
 </details>
