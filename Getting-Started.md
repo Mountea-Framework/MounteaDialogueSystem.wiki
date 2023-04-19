@@ -33,8 +33,7 @@
     3. [Setup Component](#setupparticipantcomponent)
     4. [Component Events](#dialogueparticipantevents)
 8. [Fix Issues](#play-editor)
-    1. [Widget Size](#widget-play-editor)
-    2. [Fix Input](#input-play-editor)
+
 </details>
 
 ***
