@@ -17,8 +17,7 @@
     1. [Dialogue Defaults](#dialogue-before-start)
         1. [User Interface](#ui-dialogue-before-start)
         2. [Subtitles](#subtitles-collision-before-start)
-            1. [UI Commands](#commands-subtitles-collision-before-start)
-            2. [Visual Overrides](#override-subtitles-collision-before-start)
+        3. [UI Commands](#commands-subtitles-collision-before-start)
     2. [Dialogue Editor Defaults](#dialogue-editor-defaults)
         1. [Nodes Settings](#nodes-dialogue-editor-defaults)
         2. [Decorators Settings](#decorators-editor-defaults)
@@ -90,10 +89,12 @@ Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_ve
 
 ***
 # 3. Enable the Plugin <a id="enable"></a>
-<details>
-<summary> <b><i>Enable the Plugin</i> section</b> </summary>
+
 
 ## Marketplace <a id="marketplace-enable"></a>
+<details>
+<summary> <b><i>Marketplace</i> sub-section</b> </summary>
+
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 <p align="center" width="100%">
@@ -102,8 +103,12 @@ If you are opening the project for the first time, you need to enable the plugin
 </p>
 
 It will ask you to restart your Editor.
+</details>
 
 ## GitHub <a id="github-enable"></a>
+<details>
+<summary> <b><i>GitHub</i> sub-section</b> </summary>
+
 If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`<br>
 It will ask you to restart your Editor.
 </details>
@@ -136,14 +141,15 @@ Default settings can be found here: `Window`/`Project Settings`/`Mountea Framewo
 </p>
 
 ## Dialogue Defaults<a id="dialogue-before-start"></a>
-<details>
-<summary> <b><i>Dialogue Defaults</i> sub-section</b> </summary>
 
 Dialogue Defaults are the Runtime (Game) default values we are using for in-game functionality. Runtime settings contain two categories, which are:
 * User Interface
 * Subtitles
 
 ### User Interface <a id="ui-dialogue-before-start"></a>
+<details>
+<summary> <b><i>User Interface</i> sub-section</b> </summary>
+
 User Interface category contains options to tweak what UI is displayed for the Dialogue. Version 1.0.0.x comes with this options:
 * Default Dialogue Widget Class
 * Input Mode
@@ -158,8 +164,12 @@ Default Dialogue Widget Class is used to determine what User Interface class is 
 #### Input Mode
 This value provides information on whether player is allowed to use just UI or Game and UI inputs during dialogues.<br>
 ❗ This value is only informative and does not provide any logic by its own.
+</details>
 
 ### Subtitles <a id="subtitles-collision-before-start"></a>
+<details>
+<summary> <b><i>Subtitles</i> sub-section</b> </summary>
+
 Subtitles settings provide a lot of options to tweak out various options which are then propagated to Widget Classes. Subtitle Settings can be ignored if better or different option is implemented, this serves just the __safe defaults__ purpose.<br>
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
 
@@ -168,20 +178,6 @@ This value defines how often (per second) is UI updated when using update events
 
 #### Skip Fade Duration
 This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally, this value should not be changed, as this provides a solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
-
-#### Dialogue Widget Commands <a id="commands-subtitles-collision-before-start"></a>
-Dialogue Widget Commands are a list of string commands that define what actions are supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
-There are a few hard-coded values which are in use by the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
-* CreateDialogueWidget
-* CloseDialogueWidget
-* ShowDialogueRow
-* UpdateDialogueRow
-* HideDialogueRow
-* AddDialogueOptions
-* RemoveDialogueOptions
-
-Those values are used in this Widget Blueprint class:
-`/MounteaDialogueSystem/WBP/WBP_Dialogue`
 
 #### Allow Subtitles
 Quite a self-explanatory option, which drives if Subtitles can even be shown.<br>
@@ -216,6 +212,24 @@ This way you can specify for each Dialogue Row what unique ID it has (in the ran
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/230912666-29ae74df-5646-40f4-830b-7e576c5f071c.png">
 </p>
 This is very useful to visually define story lines (let's say yellow colour) and non-story (white colour) without the need to define any new widgets or any complex logic in Blueprints.
+</details>
+
+### Dialogue Widget Commands <a id="commands-subtitles-collision-before-start"></a>
+<details>
+<summary> <b><i>Dialogue Widget Commands</i> sub-section</b> </summary>
+
+Dialogue Widget Commands are a list of string commands that define what actions are supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
+There are a few hard-coded values which are in use by the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
+* CreateDialogueWidget
+* CloseDialogueWidget
+* ShowDialogueRow
+* UpdateDialogueRow
+* HideDialogueRow
+* AddDialogueOptions
+* RemoveDialogueOptions
+
+Those values are used in this Widget Blueprint class:
+`/MounteaDialogueSystem/WBP/WBP_Dialogue`
 </details>
 
 ## Dialogue Editor Defaults <a id="dialogue-editor-defaults"></a>
