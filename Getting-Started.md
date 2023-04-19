@@ -607,3 +607,35 @@ Either `Name` or `Tag` of the Audio Component of this Actor. This allows an easy
 
 ❗ Should be updated per instance in the Level
 </details>
+
+## Events <a id="dialogueparticipantevents"></a>
+<details>
+<summary> <b><i>Dialogue Participant Component Events</i> sub-section</b> </summary>
+
+Dialogue Participant Component comes with a handful amount of Events, which can help either debug or tie logic to them.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233092190-d5ec71b0-37a6-4c39-ad81-67f7db6f811c.png">
+</p>
+
+Here is a list of Events with short explanations.
+
+##### On Dialogue Graph Changed <a id="on-dialogue-graph-changed"></a>
+This Event is called once Dialogue Graph has changed and only if changed.<br>
+This Event provides *New Graph* pin, which holds reference value of the Dialogue Graph that is set as new Graph.
+
+##### On Dialogue Participant State Changed <a id="on-dialogue-participant-state-changed"></a>
+This Event is called once Participant State has changed and only if changed.<br>
+This Event provides *New State* pin, which holds value of the Participant State that is set as new Participant State.
+
+##### On Audio Component Changed <a id="on-audio-component-changed"></a>
+This Event is called once Audio Component has changed and only if changed.<br>
+This Event is called even when value changes to Null.<br>
+This Event provides *New Component* pin, which holds reference value of the Audio Component that is set as new Audio Component.<br>
+❗ This Event might provide Null pin
+
+##### On Starting Node Saved <a id="on-starting-node-saved"></a>
+This Event is called once Audio Component has changed and only if changed.<br>
+This Event provides *New Start Node* pin, which holds reference value of the Audio Component that is set as new Audio Component.<br>
+❗ This Event might provide Null pin
+
+</details>
