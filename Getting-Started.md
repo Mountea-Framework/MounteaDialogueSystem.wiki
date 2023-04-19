@@ -624,21 +624,45 @@ Here is a list of Events with short explanations.
 
 ##### On Dialogue Graph Changed <a id="on-dialogue-graph-changed"></a>
 This Event is called once Dialogue Graph has changed and only if changed.<br>
-This Event provides *New Graph* pin, which holds reference value of the Dialogue Graph that is set as new Graph.
+This Event provides a *New Graph* pin, which holds the reference value of the Dialogue Graph that is set as a new Graph.
 
 ##### On Dialogue Participant State Changed <a id="on-dialogue-participant-state-changed"></a>
-This Event is called once Participant State has changed and only if changed.<br>
-This Event provides *New State* pin, which holds value of the Participant State that is set as new Participant State.
+This Event is called once Participant's State has changed and only if changed.<br>
+This Event provides a *New State* pin, which holds the value of the Participant State that is set as a new Participant State.
 
 ##### On Audio Component Changed <a id="on-audio-component-changed"></a>
 This Event is called once Audio Component has changed and only if changed.<br>
-This Event is called even when value changes to Null.<br>
-This Event provides *New Component* pin, which holds reference value of the Audio Component that is set as new Audio Component.<br>
-❗ This Event might provide Null pin
+This Event is called even when the value changes to Null.<br>
+This Event provides a *New Component* pin, which holds the reference value of the Audio Component that is set as a new Audio Component.<br>
+❗ This Event might provide a Null pin
 
 ##### On Starting Node Saved <a id="on-starting-node-saved"></a>
 This Event is called once Audio Component has changed and only if changed.<br>
-This Event provides *New Start Node* pin, which holds reference value of the Audio Component that is set as new Audio Component.<br>
-❗ This Event might provide Null pin
+This Event provides a *New Start Node* pin, which holds the reference value of the Audio Component that is set as a new Audio Component.<br>
+❗ This Event might provide a Null pin
+
+</details>
+
+# 8. How to make Dialogue <a id="how-to-dialogue"></a>
+
+Creating a new Dialogue Tree is easy, as all major Mountea Dialogue assets are exposed to right-click quick menu. You can see those in the screenshot below.
+<p align="center" height="20%">
+    <img height="20%" src="https://user-images.githubusercontent.com/37410226/233140695-806f7b02-30ca-4105-84c8-11586c764093.png">
+</p>
+
+Once Dialogue Tree is created, you can open the asset and start editing the Dialogue!
+
+## Create Dialogue Tree <a id="makedialoguetree"></a>
+<details>
+<summary> <b><i>Create Dialogue Tree</i> sub-section</b> </summary>
+As you can see in the parent chapter, making the Dialogue Tree asset is very simple. But that is just the very first step in the journey of making an dialogue.<br>
+Let's now focus on creating actually playable Dialogue Tree.
+
+### Open Dialogue Tree
+Once you open Dialogue Tree, you will notice that there is already one Node created, and that is a *Start Node*.<br>
+This is what you are greet with upon first arrival to the Dialogue Tree.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233145087-90df6a11-f067-4fc0-812c-7e6875667803.png">
+</p>
 
 </details>
