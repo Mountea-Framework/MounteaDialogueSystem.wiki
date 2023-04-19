@@ -698,18 +698,49 @@ Decorators have their own [Chapter](#decorators-intro).<br>
 Each Graph can have its list of Decorators, which are actions performed upon execution of Active Dialogue Node. This is further explained in [Flow Graph](#flow-graph).
 
 You have those options with Decorators:
-* add decorator to array
+* add a decorator to an array
 * clear decorators array
 
-With each Decorator you have those options:
+With each Decorator, you have the options:
 * delete entry
-* open documentation page
+* open the documentation page
 
 With Blueprint Decorators you have extra options:
-* browse to asset folder
+* browse to the asset folder
 * open blueprint
 
 ##### Gameplay Tags
-To any Graph you can add Gameplay Tags. Those have currently no additional logic.
+To any Graph, you can add Gameplay Tags. Those have currently no additional logic.
+
+### Select Node
+Selecting any node is as easy as selecting anything in Unreal Engine. Simply *left click* on the Node.<br>
+All Nodes can be Selected and Hovered. You can hover over selected Node. Hovering over any Node will show a tooltip window with short description of the Node.
+
+#### Tooltip
+All tooltip Nodes consist of two parts:
+* Generic part
+* Specific part
+
+**Generic Part** tells you Name and whether this Node implements and inherits decorators.
+
+**Specific Part** gives a brief explanation of the Node itself and how to use it.
+
+#### Node Details
+Once you select any Node, will see a Details Panel.<br>
+As you can see, Node Details Panel is customized, showing a custom buttons.
+
+❗ Each Node type has its unique Node Details. Node types are displayed in the screenshot below
+❗ All Nodes have Documentation button
+
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233154460-ae7e8e9d-69c3-4490-90e3-3496a08eaf1c.png">
+</p>
+
+In the screenshot below, you can see different Node types and their Details Panels.
+<p align="center" width="100%">
+    <img width="33%" src="https://user-images.githubusercontent.com/37410226/233154725-268e1025-54b4-47c3-80de-04712ec0ee9c.png">
+    <img width="33%" src="https://user-images.githubusercontent.com/37410226/233154881-20f43078-214d-4ddf-961a-e9cb05572efa.png">
+    <img width="33%" src="https://user-images.githubusercontent.com/37410226/233154972-ac9d02c5-c4c5-424c-81df-6174feb09242.png">
+</p>
 
 </details>
