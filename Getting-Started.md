@@ -509,6 +509,40 @@ Dialogue Participant Component is blueprintable, which means, that you can creat
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
 ## Prepare Actor <a id="prepareparticipantactor"></a>
+
+Actor preparation for Dialogue Participant is actually simple. There are two possible use-cases for this component:
+* Active Participant who can have its own dialogue
+* Active Participant who doesn't have any own dialogue
+
+First option is useful for NPCs that can be interacted with.<br>
+Seconds option works as check so Dialogue can jump between its participants. This one is supposed to be set for the Player.
+
+❗ In order to play voices all Actors involved in Dialogue must have Audio Component.<br>
+Dialogue won't fail without Audio Component, however, there will be no voices.
+
+### Prepare Player <a id="prepareparticipantactorplayer"></a>
+<details>
+<summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
+For this example, I will use **Pawn** class. Let's make a new Blueprint inheriting from Pawn and call it BP_PlayerPawn.<br>
+Once done, you will see something similar to this class.
+
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233084100-12586a77-de83-41a1-a9ad-057c84de70f3.png">
+</p>
+
+Now, we need to assign two components:
+1. [Dialogue Participant Component](#addparticipantcomponent)
+2. Audio Component
+
+❔ **Why Audio Component?** <br>
+Audio Component is crucial component responsible for playing dialogue voices. Without audio component, no voices can be heard, completely breaking the dialogue immersion.<br>
+If there is no dubbing, however, there is no need for audio component.
+
+#### Add Audio Component
+
+</details>
+
+### Prepare NPC <a id="prepareparticipantactornpc"></a>
 <details>
 <summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
 
@@ -560,5 +594,4 @@ Either `Name` or `Tag` of Audio Component of this Actor. This allows easy way to
 `SetAudioComponent` can be used instead.
 
 ❗ Should be updated per-instance in the Level
-
 </details>
