@@ -761,12 +761,12 @@ If the connection is allowed there will be a message. A such message will be dis
 
 Valid Connection.
 <p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233160750-cdef9ca4-0c1c-4b8c-a794-0400d749b659.gif">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233164142-23afdaf7-d31c-458d-a974-303a39d73f45.mp4">
 </p>
 
 Invalid Connection.
 <p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233160775-1df24929-e2ec-4b94-8db9-eb10e38c48f5.gif">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233164198-62892616-b148-4165-a583-649e803daafc.mp4">
 </p>
 
 </details>
