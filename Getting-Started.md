@@ -506,24 +506,23 @@ Dialogue Participant Component is an Actor Component, it has no transform and is
 ❗ Player Pawn must be Dialogue Participant as well, as this component does not differentiate between Player and NPC Actors.
 
 Dialogue Participant Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
-For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
+For easier implementation, there is one premade Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
 
 ## Prepare Actor <a id="prepareparticipantactor"></a>
+<details>
+<summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
 
-Actor preparation for Dialogue Participant is actually simple. There are two possible use-cases for this component:
-* Active Participant who can have its own dialogue
+Actor preparation for Dialogue Participant is actually simple. There are two possible use cases for this component:
+* Active Participant who can have their own dialogue
 * Active Participant who doesn't have any own dialogue
 
-First option is useful for NPCs that can be interacted with.<br>
-Seconds option works as check so Dialogue can jump between its participants. This one is supposed to be set for the Player.
+The first option is useful for NPCs that can be interacted with.<br>
+The second option works as a check so Dialogue can jump between its participants. This one is supposed to be set for the Player.
 
 ❗ In order to play voices all Actors involved in Dialogue must have Audio Component.<br>
 Dialogue won't fail without Audio Component, however, there will be no voices.
 
-### Prepare Player <a id="prepareparticipantactorplayer"></a>
-<details>
-<summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
-For this example, I will use **Pawn** class. Let's make a new Blueprint inheriting from Pawn and call it BP_PlayerPawn.<br>
+For this example, I will use **Character** class. Let's make a new Blueprint inheriting from Pawn and call it BP_NPC.<br>
 Once done, you will see something similar to this class.
 
 <p align="center" width="100%">
@@ -535,18 +534,27 @@ Now, we need to assign two components:
 2. Audio Component
 
 ❔ **Why Audio Component?** <br>
-Audio Component is crucial component responsible for playing dialogue voices. Without audio component, no voices can be heard, completely breaking the dialogue immersion.<br>
-If there is no dubbing, however, there is no need for audio component.
+Audio Component is a crucial component responsible for playing dialogue voices. Without an audio component, no voices can be heard, completely breaking the dialogue immersion.<br>
+If there is no dubbing, however, there is no need for an audio component.
 
 #### Add Audio Component
+Adding audio component is as easy as it gets. The same way we are adding all components, we will add the `Audio`.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233086997-40b600e4-5efd-4ca6-a0d8-417f211023b5.png">
+</p>
 
-</details>
+❗ Feel free to use any child classes of Audio Component, but audio component must inherit from `Audio Component`
 
-### Prepare NPC <a id="prepareparticipantactornpc"></a>
-<details>
-<summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
+Once you have audio component, there are few steps that are neccessary to perform.
+1. Give your component a name
+2. Attach it to a socket (if you have a mesh component as parent)
+3. Add it a tag
+4. Set `Auto Activate` to false
 
+This is all you need to do in order to prepare your Actor's audio component to be Mountea Dialogue ready!
 
+#### Add Participant Component
+[This part is covered here.](#addparticipantcomponent)
 </details>
 
 ## Add Component <a id="addparticipantcomponent"></a>
@@ -559,7 +567,7 @@ To add Dialogue Participant Component to any Actor, all you need to do is open t
 </p>
 
 This is all you need to do in the Class definition.<br>
-❗ We strongly recommend to *not* define dialogues in Class defaults, unless very specific Actor is placed. Dialogue data should be updated on in-level instances.
+❗ We strongly recommend *not* defining dialogues in Class defaults, unless a very specific Actor is placed. Dialogue data should be updated on in-level instances.
 </details>
 
 ## Setup Component <a id="setupparticipantcomponent"></a>
@@ -576,22 +584,22 @@ As you can see, the Dialogue sub-category is under the **Mountea** category. Thi
 This is the most important single variable of this Component.<br>
 This is the Dialogue Graph selector, which defines what Dialogue Graph is this Component using.
 
-❗ In order to make Dialogue working, this value must be not Null.
+❗ In order to make Dialogue work, this value must not be Null.
 
 This value can be changed during gameplay, however, limitations apply:
 * Changing value is not allowed during Dialogue (state is *Active*)
 
 Dialogue Graph is validated once Dialogue is requested to start.
 
-❗ Should be updated per-instance in the Level
+❗ Should be updated per instance in the Level
 
 ### Default Participant State
 Default Participant State defines which state will be set once this component's Begin Play is called.<br>
 ❗ Active state is not allowed to be set as the Default state
 
 ### Audio Component ID
-Either `Name` or `Tag` of Audio Component of this Actor. This allows easy way to pre-define relations between Participant and its Audio Component.<br>
+Either `Name` or `Tag` of the Audio Component of this Actor. This allows an easy way to pre-define relations between Participant and its Audio Component.<br>
 `SetAudioComponent` can be used instead.
 
-❗ Should be updated per-instance in the Level
+❗ Should be updated per instance in the Level
 </details>
