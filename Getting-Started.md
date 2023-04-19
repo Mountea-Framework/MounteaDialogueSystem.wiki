@@ -743,4 +743,30 @@ In the screenshot below, you can see different Node types and their Details Pane
     <img width="33%" src="https://user-images.githubusercontent.com/37410226/233154972-ac9d02c5-c4c5-424c-81df-6174feb09242.png">
 </p>
 
+### Create Node
+There are two ways how to create a Node in the Graph, and those are:
+1. Right-click and select a node from Menu
+2. Select a node, drag an edge from it and upon release select a node from Menu
+
+In the end, Node creation is the same, there are just two ways how to get to it.
+
+### Connect Nodes
+Once you have at least 2 Nodes in the Graph, you can connect them. Connection is automatically created if you create Nodes using edge release.
+
+❗ Some Nodes cannot have input connections
+❗ Some Nodes cannot have output connections
+
+To connect Nodes, you drag from the existing Node using the *left mouse button* and release the cursor above the other Node.<br>
+If the connection is allowed there will be a message. A such message will be displayed for invalid connections, too.
+
+Valid Connection.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233160750-cdef9ca4-0c1c-4b8c-a794-0400d749b659.gif">
+</p>
+
+Invalid Connection.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233160775-1df24929-e2ec-4b94-8db9-eb10e38c48f5.gif">
+</p>
+
 </details>
