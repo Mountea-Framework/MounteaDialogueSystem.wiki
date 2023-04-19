@@ -759,14 +759,12 @@ Once you have at least 2 Nodes in the Graph, you can connect them. Connection is
 To connect Nodes, you drag from the existing Node using the *left mouse button* and release the cursor above the other Node.<br>
 If the connection is allowed there will be a message. A such message will be displayed for invalid connections, too.
 
-Valid Connection.
-<p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233164142-23afdaf7-d31c-458d-a974-303a39d73f45.mp4">
-</p>
+**Valid Connection.**
 
-Invalid Connection.
-<p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/233164198-62892616-b148-4165-a583-649e803daafc.mp4">
-</p>
+https://user-images.githubusercontent.com/37410226/233164740-6956d105-350a-47b0-bc57-00e64bb42343.mp4
+
+**Invalid Connection.**
+
+https://user-images.githubusercontent.com/37410226/233164775-1ffb632a-23d9-45a5-9357-d4fea9b6b144.mp4
 
 </details>
