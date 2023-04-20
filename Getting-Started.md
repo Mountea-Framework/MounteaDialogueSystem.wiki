@@ -760,7 +760,7 @@ All tooltip Nodes consist of two parts:
 Once you select any Node, will see a Details Panel.<br>
 As you can see, the Node Details Panel is customized, showing a custom button.
 
-❗ Each Node type has its unique Node Details. Node types are displayed in the screenshot below
+❗ Each Node type has its unique Node Details. Node types are displayed in the screenshot below<br>
 ❗ All Nodes have a Documentation button
 
 <p align="center" width="100%">
@@ -794,10 +794,10 @@ In the end, Node creation is the same, there are just two ways how to get to it.
 
 Once you have at least 2 Nodes in the Graph, you can connect them. Connection is automatically created if you create Nodes using edge release.
 
-❗ Some Nodes cannot have input connections
-❗ Some Nodes cannot have output connections
-❗ Some Nodes cannot be connected
-❗ Infinite loops are not supported
+❗ Some Nodes cannot have input connections<br>
+❗ Some Nodes cannot have output connections<br>
+❗ Some Nodes cannot be connected<br>
+❗ Infinite loops are not supported<br>
 
 To connect Nodes, you drag from the existing Node using the *left mouse button* and release the cursor above the other Node.<br>
 If the connection is allowed there will be a message. A such message will be displayed for invalid connections, too.
