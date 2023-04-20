@@ -651,6 +651,7 @@ This Event provides a *New Start Node* pin, which holds the reference value of t
 ## Create Dialogue Tree <a id="makedialoguetree"></a>
 <details>
 <summary> <b><i>Create Dialogue Tree</i> sub-section</b> </summary>
+
 Creating a new Dialogue Tree is easy, as all major Mountea Dialogue assets are exposed to right-click quick menu. You can see those in the screenshot below.
 <p align="center" height="35%">
     <img src="https://user-images.githubusercontent.com/37410226/233140695-806f7b02-30ca-4105-84c8-11586c764093.png">
@@ -660,6 +661,9 @@ Once Dialogue Tree is created, you can open the asset and start editing the Dial
 Let's now focus on creating actually playable Dialogue Tree.
 
 ### Open Dialogue Tree
+<details>
+<summary> <b><i>Open Dialogue Tree</i> sub-section</b> </summary>
+
 Once you open Dialogue Tree, you will notice that there is already one Node created, and that is a *Start Node*.<br>
 This is what you are greeted with upon the first arrival to the Dialogue Tree.
 
@@ -668,6 +672,9 @@ This is what you are greeted with upon the first arrival to the Dialogue Tree.
 </p>
 
 #### Start Node
+<details>
+<summary> <b><i>Start Node</i> sub-section</b> </summary>
+
 Let's now explain why is there the Start Node and what does it do.<br>
 
 *Start Node* is a special type of Node, which indicates where the Dialogue starts. It is an anchor, helping the underlying system to get idea how the Dialogue flows. This node is specific in some other aspect, too:
@@ -675,13 +682,21 @@ Let's now explain why is there the Start Node and what does it do.<br>
 * you cannot paste this node
 * you cannot delete this node
 
+</details>
+
 #### Dialogue Tree Details
+<details>
+<summary> <b><i>Dialogue Tree Details</i> sub-section</b> </summary>
+
 Now, let's focus on the *Details Panel*. This is something you are probably familiar with from regular Blueprints, as this *Details Panel* is the same - a place to edit properties.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/233148566-12d5f5dc-455d-4d6a-93af-c3ab7430c206.png">
 </p>
 
 ##### Search
+<details>
+<summary> <b><i>Search</i> sub-section</b> </summary>
+
 The search bar in the Details panel provides a handy tool when searching for:
 * Decorators
 * Tags
@@ -692,8 +707,12 @@ In the screenshot below you can see how the Search works.
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/233149618-813a5860-251e-4359-9b78-7950564c0fcc.png">
 </p>
 
+</details>
 
 ##### Decorators
+<details>
+<summary> <b><i>Decorators</i> sub-section</b> </summary>
+
 Decorators have their own [Chapter](#decorators-intro).<br>
 Each Graph can have its list of Decorators, which are actions performed upon execution of the Active Dialogue Node. This is further explained in [Flow Graph](#flow-graph).
 
@@ -709,8 +728,17 @@ With Blueprint Decorators you have extra options:
 * browse to the asset folder
 * open blueprint
 
+</details>
+
 ##### Gameplay Tags
+<details>
+<summary> <b><i>Gameplay Tags</i> sub-section</b> </summary>
+
 To any Graph, you can add Gameplay Tags. Those have currently no additional logic.
+
+</details>
+</details>
+</details>
 
 ### Select Node
 Selecting any node is as easy as selecting anything in Unreal Engine. Simply *left click* on the Node.<br>
@@ -744,13 +772,21 @@ In the screenshot below, you can see different Node types and their Details Pane
 </p>
 
 ### Create Node
+<details>
+<summary> <b><i>Create Node</i> sub-section</b> </summary>
+
 There are two ways how to create a Node in the Graph, and those are:
 1. Right-click and select a node from Menu
 2. Select a node, drag an edge from it and upon release select a node from Menu
 
 In the end, Node creation is the same, there are just two ways how to get to it.
 
+</details>
+
 ### Connect Nodes
+<details>
+<summary> <b><i>Connect Nodes</i> sub-section</b> </summary>
+
 Once you have at least 2 Nodes in the Graph, you can connect them. Connection is automatically created if you create Nodes using edge release.
 
 ❗ Some Nodes cannot have input connections
@@ -769,4 +805,11 @@ https://user-images.githubusercontent.com/37410226/233164740-6956d105-350a-47b0-
 
 https://user-images.githubusercontent.com/37410226/233164775-1ffb632a-23d9-45a5-9357-d4fea9b6b144.mp4
 
+</details>
+
+### Make Graph
+<details>
+<summary> <b><i>Make Graph</i> sub-section</b> </summary>
+
+</details>
 </details>
