@@ -38,6 +38,7 @@
     3. [Intro to Decorators](#decorators-intro)
 9. [Dialogue Flow](#dialogue-flow)
     1. [Flow Graph](#flow-graph)
+    2. [Node Types](#node-types)
 9. [Fix Issues](#play-editor)
 
 </details>
@@ -179,7 +180,7 @@ Subtitles settings provide a lot of options to tweak out various options which a
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
 
 #### Update Frequency
-This value defines how often (per second) is UI updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, the higher the performance impact. The higher the value, less smooth the output is. Generally, good balance is 0.05s to achieve solid visual results combined with a small performance impact.
+This value defines how often (per second) is UI updated when using update events. This is used for progress bars, lerping colours etc. Lower the value, the higher the performance impact. The higher the value, less smooth the output is. Generally, a good balance is 0.05s to achieve solid visual results combined with a small performance impact.
 
 #### Skip Fade Duration
 This value defines how quickly (in seconds) the voice will be cut off once Skip is requested. Generally, this value should not be changed, as this provides a solid balance between the audio cutting and UI timing, however, you can always try what fits you the best.
@@ -828,5 +829,19 @@ Now, let's make this part in the Dialogue Tree editor.
 
 https://user-images.githubusercontent.com/37410226/233414073-82e9bbac-3617-4c43-8483-2e63af37cd71.mp4
 
+Now, let's discuss what just happened.
+1. *Lead Node* was created with the title "NPC"
+2. *Answer Node* was created with the title "Yes"
+3. *Answer Node* was created with the title "No"
+4. *Complete Dialogue Node* was created from "No"
+5. *Lead Node* was created from "Yes" with the title "NPC"
+6. *Complete Dialogue Node* was created from "NPC"
+
+Different [Node Types](#node-types) are described in their own Chapter. So for this chapter let's assume the following:
+* Lead Node is NPC Node
+* Answer Node is Player Node
+* Complete Dialogue Node completes the dialogue with dialogue data
+
+If you save your Dialogue Tree now, you will see **Validation error**. That's correct behaviour, don't be scared. We will get through it in a moment in the next chapter.
 </details>
 </details>
