@@ -816,5 +816,17 @@ https://user-images.githubusercontent.com/37410226/233164775-1ffb632a-23d9-45a5-
 <details>
 <summary> <b><i>Make Graph</i> sub-section</b> </summary>
 
+Let's imagine a simple scenario:
+1. Player approaches NPC
+2. NPC asks if the Player can help it
+3. Player can choose if Yes (dialogue continues) or not (dialogue ends)
+4. If the player chooses No, then the dialogue ends
+5. If the player chooses Yes, then NPC tells the Player what he needs to do
+6. After that part is done, the Player tells the NPC he is going to do what he was asked for
+
+Now, let's make this part in the Dialogue Tree editor.
+
+https://user-images.githubusercontent.com/37410226/233414073-82e9bbac-3617-4c43-8483-2e63af37cd71.mp4
+
 </details>
 </details>
