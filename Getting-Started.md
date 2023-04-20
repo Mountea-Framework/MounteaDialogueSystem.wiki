@@ -882,5 +882,19 @@ https://user-images.githubusercontent.com/37410226/233425773-54422112-3394-4633-
 
 https://user-images.githubusercontent.com/37410226/233425976-f55310b7-f303-4f54-9ca1-05b79ad5c8f5.mp4
 
+#### Understand Graph Validation
+<details>
+<summary> <b><i>Understand Graph Validation</i> sub-section</b> </summary>
+
+Graph Validation, either Graph or Asset Validation, have the same format:
+```
+{name}: {error message}
+```
+
+Attribute | Explanation
+-------------- | --------------
+`name`    | Name attribute is dynamically populated, based on which component threw the error message. It returns displayed Name of the component (for Nodes) or user friendly name (for Decorators).
+`error message`    | Error message attribute is populated by the component, explaining what is wrong with it
+</details>
 </details>
 </details>
