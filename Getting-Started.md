@@ -34,8 +34,9 @@
     4. [Component Events](#dialogueparticipantevents)
 8. [How to make Dialogue](#how-to-dialogue)
     1. [Create Dialogue Tree](#makedialoguetree)
-    2. [Make dialogue data](#makedialoguedata)
-    3. [Intro to Decorators](#decorators-intro)
+    2. [Graph Functions](#graph-functions)
+    3. [Make dialogue data](#makedialoguedata)
+    4. [Intro to Decorators](#decorators-intro)
 9. [Dialogue Flow](#dialogue-flow)
     1. [Flow Graph](#flow-graph)
     2. [Node Types](#node-types)
@@ -842,6 +843,41 @@ Different [Node Types](#node-types) are described in their own Chapter. So for t
 * Answer Node is Player Node
 * Complete Dialogue Node completes the dialogue with dialogue data
 
-If you save your Dialogue Tree now, you will see **Validation error**. That's correct behaviour, don't be scared. We will get through it in a moment in the next chapter.
+If you save your Dialogue Tree now, you will see **Validation error**. That's correct behaviour, don't be scared. We will get through it in a moment in the [Graph Validation](#graph-validation) chapter.
+</details>
+
+## Graph Functions
+There are currently two Graph functions available to buttons in the ribbon.
+1. Auto Arrange
+2. Validate Graph
+
+### Auto Arrange
+<details>
+<summary> <b><i>Auto Arrange</i> sub-section</b> </summary>
+
+Auto Arrange helps with Nodes arrangement in the Dialogue Tree, rendering all Nodes in easier to read fashion.<br>
+❗ This is currently **Alpha** version and may lead to crashing the Editor
+
+https://user-images.githubusercontent.com/37410226/233423106-359f3158-26f8-4276-8af9-1c7c09d22929.mp4
+
+As you can see, all Nodes are now easier to read. This function is using settings described in [Auto Arrange](#arrange-dialogue-editor-defaults) chapter.
+
+### Graph Validation <a id="graph-validation"></a>
+<details>
+<summary> <b><i>Graph Validation</i> sub-section</b> </summary>
+
+Graph Validation is split into two parts:
+1. Asset Validation
+2. Graph Validation
+
+Actually, both validations show the same data, those are just two ways to display whether anything is wrong with Dialogue Tree or not.
+
+**Graph Validation**
+https://user-images.githubusercontent.com/37410226/233425773-54422112-3394-4633-9c5a-c76445e72aef.mp4
+
+**Asset Validation**
+https://user-images.githubusercontent.com/37410226/233425976-f55310b7-f303-4f54-9ca1-05b79ad5c8f5.mp4
+
+</details>
 </details>
 </details>
