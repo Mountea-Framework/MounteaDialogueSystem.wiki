@@ -845,6 +845,7 @@ Different [Node Types](#node-types) are described in their own Chapter. So for t
 
 If you save your Dialogue Tree now, you will see **Validation error**. That's correct behaviour, don't be scared. We will get through it in a moment in the [Graph Validation](#graph-validation) chapter.
 </details>
+</details>
 
 ## Graph Functions
 There are currently two Graph functions available to buttons in the ribbon.
@@ -861,6 +862,7 @@ Auto Arrange helps with Nodes arrangement in the Dialogue Tree, rendering all No
 https://user-images.githubusercontent.com/37410226/233423106-359f3158-26f8-4276-8af9-1c7c09d22929.mp4
 
 As you can see, all Nodes are now easier to read. This function is using settings described in [Auto Arrange](#arrange-dialogue-editor-defaults) chapter.
+</details>
 
 ### Graph Validation <a id="graph-validation"></a>
 <details>
@@ -873,11 +875,12 @@ Graph Validation is split into two parts:
 Actually, both validations show the same data, those are just two ways to display whether anything is wrong with Dialogue Tree or not.
 
 **Graph Validation**
+
 https://user-images.githubusercontent.com/37410226/233425773-54422112-3394-4633-9c5a-c76445e72aef.mp4
 
 **Asset Validation**
+
 https://user-images.githubusercontent.com/37410226/233425976-f55310b7-f303-4f54-9ca1-05b79ad5c8f5.mp4
 
-</details>
 </details>
 </details>
