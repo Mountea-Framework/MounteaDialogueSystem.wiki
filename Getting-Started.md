@@ -741,6 +741,9 @@ To any Graph, you can add Gameplay Tags. Those have currently no additional logi
 </details>
 
 ### Select Node
+<details>
+<summary> <b><i>Select Node</i> sub-section</b> </summary>
+
 Selecting any node is as easy as selecting anything in Unreal Engine. Simply *left click* on the Node.<br>
 All Nodes can be Selected and Hovered. You can hover over the selected Node. Hovering over any Node will show a tooltip window with a short description of the Node.
 
@@ -770,6 +773,8 @@ In the screenshot below, you can see different Node types and their Details Pane
     <img width="33%" src="https://user-images.githubusercontent.com/37410226/233154881-20f43078-214d-4ddf-961a-e9cb05572efa.png">
     <img width="33%" src="https://user-images.githubusercontent.com/37410226/233154972-ac9d02c5-c4c5-424c-81df-6174feb09242.png">
 </p>
+
+</details>
 
 ### Create Node
 <details>
