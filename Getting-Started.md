@@ -843,7 +843,7 @@ Different [Node Types](#node-types) are described in their own Chapter. So for t
 * Answer Node is Player Node
 * Complete Dialogue Node completes the dialogue with dialogue data
 
-If you save your Dialogue Tree now, you will see **Validation error**. That's correct behaviour, don't be scared. We will get through it in a moment in the [Graph Validation](#graph-validation) chapter.
+If you save your Dialogue Tree now, you will see **Validation error**. That's correct behaviour, don't be scared. We will get through it in a moment in the [Graph Validation](#graph-validation) chapter. To skip a bit up further, we will need to [Make dialogue data](#makedialoguedata).
 </details>
 </details>
 
