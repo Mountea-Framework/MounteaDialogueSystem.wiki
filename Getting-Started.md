@@ -1052,5 +1052,5 @@ Magnifying Glass | Opens decorator's folder | 🟥
 Wrench | Opens decorator for edit | 🟨
 Question Mark | Opens decorator's documentation page | 🟩
 
-🟨 means customizable in [Editor Defaults](#dialogue-editor-defaults). If enabled, open IDE.
+🟨 means customizable in [Editor Defaults](#nodes-settings), **Allow Native Decorator Edit** config.. If enabled, open IDE.
 </details>
