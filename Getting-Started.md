@@ -927,9 +927,23 @@ Dialogue Participant | Text | Override name of Participant. Currently has no log
 Row Title | Text | This value is displayed for the player to choose from. Short title describing the underlying dialogue.
 Dialogue Row Data | Set of `FDialogueRowData` | `FDialogueRowData` contains the actual dialogue sounds and texts. Each `FDialogueRow` can have multiple of those.
 Dialogue Row Additional Data | DataAsset | Optional Data Asset which can contain more data. This is a way to easily extend C++ based structures in Blueprints.
+Row GUID | GUID | Unique Dialogue Row GUID. Read-only.
 
 To make a new data table right click, select `Miscellaneous` and select Data Table. Then select the `DialogueRow` option. You can follow the video below.
 
 https://user-images.githubusercontent.com/37410226/233574255-5d1a8221-de00-4d67-9fbb-4c3e67e4b334.mp4
 
 </details>
+
+### Fill Data Table
+<details>
+<summary> <b><i>Data Table</i> sub-section</b> </summary>
+
+Once you have your [Data Table](#dialoguedatatable) created, you can start filling in the data.
+
+❗ If you plan to localize your Game, use [String Tables](https://docs.unrealengine.com/5.1/en-US/using-string-tables-for-text-in-unreal-engine/) to hold your texts
+
+If you don't understand how to fill Data Table, you can take a look at [Examples](https://github.com/Mountea-Framework/Examples) project, which contains playable Dialogue. Or you can take a look at how `DT_TestDialogue` is filled.
+</details>
+</details>
+
