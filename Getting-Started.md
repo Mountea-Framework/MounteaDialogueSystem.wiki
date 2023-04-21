@@ -649,6 +649,7 @@ This Event provides a *New Start Node* pin, which holds the reference value of t
 
 </details>
 
+***
 # 8. How to make Dialogue <a id="how-to-dialogue"></a>
 
 ## Create Dialogue Tree <a id="makedialoguetree"></a>
@@ -1054,3 +1055,4 @@ Question Mark | Opens decorator's documentation page | 🟩
 
 🟨 means customizable in [Editor Defaults](#nodes-settings), **Allow Native Decorator Edit** config.. If enabled, open IDE.
 </details>
+
