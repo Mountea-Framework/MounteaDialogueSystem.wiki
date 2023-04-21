@@ -947,3 +947,18 @@ If you don't understand how to fill Data Table, you can take a look at [Examples
 </details>
 </details>
 
+### Use Dialogue Data
+<details>
+<summary> <b><i>Data Table</i> sub-section</b> </summary>
+
+Previous chapters explained how to make and fill Dialogue Data, now it's time to use that data in the Dialogue Tree.
+
+You can simply follow the video. Only the following Node Types require Dialogue Data:
+* Answer Node
+* Lead Node
+* Complete Dialogue
+
+https://user-images.githubusercontent.com/37410226/233580694-cd751e50-ca80-4c52-ba0e-0fbe57e5bdce.mp4
+
+
+</details>
