@@ -960,5 +960,6 @@ You can simply follow the video. Only the following Node Types require Dialogue 
 
 https://user-images.githubusercontent.com/37410226/233580694-cd751e50-ca80-4c52-ba0e-0fbe57e5bdce.mp4
 
-
 </details>
+
+## Intro to Decorators <a id="decorators-intro"></a>
