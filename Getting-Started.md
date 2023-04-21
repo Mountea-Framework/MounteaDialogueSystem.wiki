@@ -40,7 +40,7 @@
 9. [Dialogue Flow](#dialogue-flow)
     1. [Flow Graph](#flow-graph)
     2. [Node Types](#node-types)
-9. [Fix Issues](#play-editor)
+9. [Fix Issues](#fixes)
 
 </details>
 
@@ -847,7 +847,7 @@ If you save your Dialogue Tree now, you will see **Validation error**. That's co
 </details>
 </details>
 
-## Graph Functions
+## Graph Functions <a id="graphfunctions">
 There are currently two Graph functions available to buttons in the ribbon.
 1. Auto Arrange
 2. Validate Graph
@@ -893,8 +893,43 @@ Graph Validation, either Graph or Asset Validation, have the same format:
 
 Attribute | Explanation
 -------------- | --------------
-`name`    | Name attribute is dynamically populated, based on which component threw the error message. It returns displayed Name of the component (for Nodes) or user friendly name (for Decorators).
+`name`    | Name attribute is dynamically populated, based on which component threw the error message. It returns the displayed Name of the component (for Nodes) or a user-friendly name (for Decorators).
 `error message`    | Error message attribute is populated by the component, explaining what is wrong with it
 </details>
 </details>
+</details>
+
+
+## Make dialogue data <a id="makedialoguedata">
+Mountea Dialogue System is a *soft-reference* system. What does it mean? Well, you don't type dialogue lines and data to each Node, you use centralized data source ([Data Tables](https://docs.unrealengine.com/5.1/en-US/data-driven-gameplay-elements-in-unreal-engine/)) in order to achieve as *data-driven* approach as possible.
+
+Advantages | Disadvantages
+-------------- | --------------
+Using data-driven approach allows you to have one source *truth* that remains the same for everything | Requires creating a lot of data
+When reusing the same data for different Node, eliminates chances of human error | Not as flexible as customizable containers
+Add once, use everywhere | -
+If something changes, only one place needs to be updated | -
+
+Mountea Dialogue System is using one Data Table with two structures. The plugin comes with an empty Data Table, so an easier way to start making your data is to copy that Data Table and use that copy. But let me explain how this works before we add some data.
+
+### Data Table <a id="dialoguedatatable">
+<details>
+<summary> <b><i>Data Table</i> sub-section</b> </summary>
+
+Dialogue Data Table is located here: `/Plugins/MounteaDialogueSystem_Binaries/Content/Data/` and contains example data.<br>
+This Data Table is using `FDialogueRow` structure, which is C++ based. This structure consists of:
+
+Attribue | Type | Comment
+-------------- | -------------- | --------------
+Row Type ID | int32 | Value between 0-255, defines a specific type of Row, eg. *Open shop* or *Close dialogue* row.
+Row Optional Icon | Texture | Optional texture which can be associated with Dialogue Row.
+Dialogue Participant | Text | Override name of Participant. Currently has no logic applied to it.
+Row Title | Text | This value is displayed for the player to choose from. Short title describing the underlying dialogue.
+Dialogue Row Data | Set of `FDialogueRowData` | `FDialogueRowData` contains the actual dialogue sounds and texts. Each `FDialogueRow` can have multiple of those.
+Dialogue Row Additional Data | DataAsset | Optional Data Asset which can contain more data. This is a way to easily extend C++ based structures in Blueprints.
+
+To make a new data table right click, select `Miscellaneous` and select Data Table. Then select the `DialogueRow` option. You can follow the video below.
+
+https://user-images.githubusercontent.com/37410226/233574255-5d1a8221-de00-4d67-9fbb-4c3e67e4b334.mp4
+
 </details>
