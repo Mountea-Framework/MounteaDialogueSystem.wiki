@@ -1061,8 +1061,8 @@ Question Mark | Opens decorator's documentation page | 🟩
 
 Dialogue Flow explains how the Dialogue works, how to Start the dialogue, and what actions are done covers briefly Node Types as well.
 
-## Flow
-<details>
+## Flow <a name="flow-graph"></a>
+<details open>
 <summary> <b><i>Create Dialogue Tree</i></b> </summary>
 
 Here is simplified flow of the Dialogue. Keep in mind that his flowchart is meant to roughly explain what happens and when rather than give you deep understanting of the code. 
@@ -1100,7 +1100,7 @@ flowchart TD;
     K1{Is Last?}-->K1_1[Yes];
     K1{Is Last?}-->K1_2[No];
     K1_1[Yes]-->L1[Complete Dialogue];
-    K1_2[No]-->D2[For Each Node];
+    K1_2[No]-- Next Dialogue Node -->D2[For Each Node];
     L1[Complete Dialogue]-->L1_1[Close Dialogue UI];
     L1[Complete Dialogue]-->L1_2[Cleanup Decorators];
     L1[Complete Dialogue]-->L1_3[Save Traversed Path];
