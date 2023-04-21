@@ -50,7 +50,7 @@
 
 ## Marketplace <a id="marketplace-download"></a>
 <details>
-<summary> <b><i>Marketplace Download</i> sub-section</b> </summary>
+<summary> <b><i>Marketplace Download</i></b> </summary>
 
 If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).<br>
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
@@ -58,7 +58,7 @@ If you don't see your Engine version listed on the Marketplace, you can always d
 
 ## GitHub release <a id="github-download"></a>
 <details>
-<summary> <b><i>GitHub Download</i> sub-section</b> </summary>
+<summary> <b><i>GitHub Download</i></b> </summary>
 
 If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases).<br>
 There are always two versions:
@@ -73,14 +73,14 @@ The _Binaries_ version skips the code build when opening the project and is reco
 
 ## Marketplace <a id="marketplace-install"></a>
 <details>
-<summary> <b><i>Instal from Marketplace</i> sub-section</b> </summary>
+<summary> <b><i>Instal from Marketplace</i></b> </summary>
 
 Epic Games Launcher does the job for you, so you can continue to another chapter.
 </details>
 
 ## GitHub <a id="github-install"></a>
 <details>
-<summary> <b><i>Instal from GitHub</i> sub-section</b> </summary>
+<summary> <b><i>Instal from GitHub</i></b> </summary>
 
 With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
 
@@ -101,7 +101,7 @@ Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_ve
 
 ## Marketplace <a id="marketplace-enable"></a>
 <details>
-<summary> <b><i>Marketplace</i> sub-section</b> </summary>
+<summary> <b><i>Marketplace</i></b> </summary>
 
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
@@ -115,7 +115,7 @@ It will ask you to restart your Editor.
 
 ## GitHub <a id="github-enable"></a>
 <details>
-<summary> <b><i>GitHub</i> sub-section</b> </summary>
+<summary> <b><i>GitHub</i></b> </summary>
 
 If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`<br>
 It will ask you to restart your Editor.
@@ -156,7 +156,7 @@ Dialogue Defaults are the Runtime (Game) default values we are using for in-game
 
 ### User Interface <a id="ui-dialogue-before-start"></a>
 <details>
-<summary> <b><i>User Interface</i> sub-section</b> </summary>
+<summary> <b><i>User Interface</i></b> </summary>
 
 User Interface category contains options to tweak what UI is displayed for the Dialogue. Version 1.0.0.x comes with this options:
 * Default Dialogue Widget Class
@@ -176,7 +176,7 @@ This value provides information on whether player is allowed to use just UI or G
 
 ### Subtitles <a id="subtitles-collision-before-start"></a>
 <details>
-<summary> <b><i>Subtitles</i> sub-section</b> </summary>
+<summary> <b><i>Subtitles</i></b> </summary>
 
 Subtitles settings provide a lot of options to tweak out various options which are then propagated to Widget Classes. Subtitle Settings can be ignored if better or different option is implemented, this serves just the __safe defaults__ purpose.<br>
 Subtitles settings are already containing default values and those can be changed anytime. Here is a list of individual settings with their explanation.
@@ -224,7 +224,7 @@ This is very useful to visually define story lines (let's say yellow colour) and
 
 ### Dialogue Widget Commands <a id="commands-subtitles-collision-before-start"></a>
 <details>
-<summary> <b><i>Dialogue Widget Commands</i> sub-section</b> </summary>
+<summary> <b><i>Dialogue Widget Commands</i></b> </summary>
 
 Dialogue Widget Commands are a list of string commands that define what actions are supposed to happen. This is to simplify the code base and provide generic functionality which can be called with specific parameters, avoiding dozens of unique functions.<br>
 There are a few hard-coded values which are in use by the plugin's C++ libraries. Those values cannot be deleted from Editor and should not be deleted from the config file! Those values are:
@@ -255,7 +255,7 @@ Updating any value affects the Dialogue Editor in real-time.
 
 ### Nodes Settings<a id="nodes-dialogue-editor-defaults"></a>
 <details>
-<summary> <b><i>Nodes Settings</i> sub-section</b> </summary>
+<summary> <b><i>Nodes Settings</i></b> </summary>
 
 This category is the one which is probably most important and affects most visuals. In this category, you can switch Node Themes, you can switch Node Style and even set a different colour for specific Node Classes!<br>
 In the screenshots below, you can see a difference between different settings, affecting the Nodes.
@@ -312,7 +312,7 @@ Default: False
 
 ### Decorators Info <a id="decorators-editor-defaults"></a>
 <details>
-<summary> <b><i>Decorators Info</i> sub-section</b> </summary>
+<summary> <b><i>Decorators Info</i></b> </summary>
 
 Decorators info is **Nodes Settings** sub-category and contains two options:
 1. Show Detailed Info: Number of Decorators
@@ -337,7 +337,7 @@ Default: Yes/Yes
 
 ### Wiring Settings<a id="wiring-dialogue-editor-defaults"></a>
 <details>
-<summary> <b><i>Wiring Settings</i> sub-section</b> </summary>
+<summary> <b><i>Wiring Settings</i></b> </summary>
 
 Wiring settings affect only the edge wire, connecting Nodes together.<br>
 In the current version, the edge is straight and goes directly from Node to Node, with no additional settings, logic or advanced visuals. For the next releases, we plan to add nicer wiring, where the edge wire would deform nicely based on tangents from point A to point B.<br>
@@ -364,7 +364,7 @@ Default: Hollow Arrow
 
 ### Auto Arrange Settings<a id="arrange-dialogue-editor-defaults"></a>
 <details>
-<summary> <b><i>Auto Arrange Settings</i> sub-section</b> </summary>
+<summary> <b><i>Auto Arrange Settings</i></b> </summary>
 
 Auto arrange settings contain one main value and multiple advanced ones.<br>
 Advanced settings won't be covered in this part!
@@ -389,7 +389,7 @@ For easier implementation, there is premade one Blueprint, in folder `/MounteaDi
 
 ## Add Component <a id="add-manager-component"></a>
 <details>
-<summary> <b><i>Add Component</i> sub-section</b> </summary>
+<summary> <b><i>Add Component</i></b> </summary>
 
 To add Dialogue Manager Component to any Actor (again, best is to add it to **Player Controller**), all you need to do is open the Actor and use the *Add Component* button, then search for `Mountea Dialogue Manager` and use whatever fits you the best.<br>
 ❗ BP version contains a predefined WBP class, otherwise has no extra settings.
@@ -402,7 +402,7 @@ This is all you need to do in order to enable the Player Controller side.
 
 ## Setup Component <a id="setup-manager-component"></a>
 <details>
-<summary> <b><i>Setup Component</i> sub-section</b> </summary>
+<summary> <b><i>Setup Component</i></b> </summary>
 
 Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
 As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
@@ -429,7 +429,7 @@ All other variables in **Dialogue Manager Component** are read-only values shown
 
 ## Events <a id="dialoguemanagerevents"></a>
 <details>
-<summary> <b><i>Dialogue Manager Component Events</i> sub-section</b> </summary>
+<summary> <b><i>Dialogue Manager Component Events</i></b> </summary>
 
 Dialogue Manager Component comes with a handful amount of Events, which can help either debug or tie logic to them.
 <p align="center" width="100%">
@@ -519,7 +519,7 @@ For easier implementation, there is one premade Blueprint, in folder `/MounteaDi
 
 ## Prepare Actor <a id="prepareparticipantactor"></a>
 <details>
-<summary> <b><i>Prepare Actor</i> sub-section</b> </summary>
+<summary> <b><i>Prepare Actor</i></b> </summary>
 
 Actor preparation for Dialogue Participant is actually simple. There are two possible use cases for this component:
 * Active Participant who can have their own dialogue
@@ -572,7 +572,7 @@ This is all you need to do in order to prepare your Actor's audio component to b
 
 ## Add Component <a id="addparticipantcomponent"></a>
 <details>
-<summary> <b><i>Add Component</i> sub-section</b> </summary>
+<summary> <b><i>Add Component</i></b> </summary>
 
 To add Dialogue Participant Component to any Actor, all you need to do is open the Actor and use the *Add Component* button, then search for `Mountea Dialogue Participant` and use whatever fits you the best.<br>
 <p align="center" width="100%">
@@ -585,7 +585,7 @@ This is all you need to do in the Class definition.<br>
 
 ## Setup Component <a id="setupparticipantcomponent"></a>
 <details>
-<summary> <b><i>Setup Component</i> sub-section</b> </summary>
+<summary> <b><i>Setup Component</i></b> </summary>
 
 Once you add the component to your Actor, you will see settings similar to those in the picture below.<br>
 As you can see, the Dialogue sub-category is under the **Mountea** category. This is futureproofing, as other **Mountea Framework** plugins are added, they all are added to the same category and won't be scattered across the Actor's Details panel.
@@ -619,7 +619,7 @@ Either `Name` or `Tag` of the Audio Component of this Actor. This allows an easy
 
 ## Events <a id="dialogueparticipantevents"></a>
 <details>
-<summary> <b><i>Dialogue Participant Component Events</i> sub-section</b> </summary>
+<summary> <b><i>Dialogue Participant Component Events</i></b> </summary>
 
 Dialogue Participant Component comes with a handful amount of Events, which can help either debug or tie logic to them.
 <p align="center" width="100%">
@@ -653,7 +653,7 @@ This Event provides a *New Start Node* pin, which holds the reference value of t
 
 ## Create Dialogue Tree <a id="makedialoguetree"></a>
 <details>
-<summary> <b><i>Create Dialogue Tree</i> sub-section</b> </summary>
+<summary> <b><i>Create Dialogue Tree</i></b> </summary>
 
 Creating a new Dialogue Tree is easy, as all major Mountea Dialogue assets are exposed to right-click quick menu. You can see those in the screenshot below.
 <p align="center" height="35%">
@@ -665,7 +665,7 @@ Let's now focus on creating actually playable Dialogue Tree.
 
 ### Open Dialogue Tree
 <details>
-<summary> <b><i>Open Dialogue Tree</i> sub-section</b> </summary>
+<summary> <b><i>Open Dialogue Tree</i></b> </summary>
 
 Once you open Dialogue Tree, you will notice that there is already one Node created, and that is a *Start Node*.<br>
 This is what you are greeted with upon the first arrival to the Dialogue Tree.
@@ -676,7 +676,7 @@ This is what you are greeted with upon the first arrival to the Dialogue Tree.
 
 #### Start Node
 <details>
-<summary> <b><i>Start Node</i> sub-section</b> </summary>
+<summary> <b><i>Start Node</i></b> </summary>
 
 Let's now explain why is there the Start Node and what does it do.<br>
 
@@ -689,7 +689,7 @@ Let's now explain why is there the Start Node and what does it do.<br>
 
 #### Dialogue Tree Details
 <details>
-<summary> <b><i>Dialogue Tree Details</i> sub-section</b> </summary>
+<summary> <b><i>Dialogue Tree Details</i></b> </summary>
 
 Now, let's focus on the *Details Panel*. This is something you are probably familiar with from regular Blueprints, as this *Details Panel* is the same - a place to edit properties.
 <p align="center" width="100%">
@@ -698,7 +698,7 @@ Now, let's focus on the *Details Panel*. This is something you are probably fami
 
 ##### Search
 <details>
-<summary> <b><i>Search</i> sub-section</b> </summary>
+<summary> <b><i>Search</i></b> </summary>
 
 The search bar in the Details panel provides a handy tool when searching for:
 * Decorators
@@ -714,7 +714,7 @@ In the screenshot below you can see how the Search works.
 
 ##### Decorators
 <details>
-<summary> <b><i>Decorators</i> sub-section</b> </summary>
+<summary> <b><i>Decorators</i></b> </summary>
 
 Decorators have their own [Chapter](#decorators-intro).<br>
 Each Graph can have its list of Decorators, which are actions performed upon execution of the Active Dialogue Node. This is further explained in [Flow Graph](#flow-graph).
@@ -735,7 +735,7 @@ With Blueprint Decorators you have extra options:
 
 ##### Gameplay Tags
 <details>
-<summary> <b><i>Gameplay Tags</i> sub-section</b> </summary>
+<summary> <b><i>Gameplay Tags</i></b> </summary>
 
 To any Graph, you can add Gameplay Tags. Those have currently no additional logic.
 
@@ -745,7 +745,7 @@ To any Graph, you can add Gameplay Tags. Those have currently no additional logi
 
 ### Select Node
 <details>
-<summary> <b><i>Select Node</i> sub-section</b> </summary>
+<summary> <b><i>Select Node</i></b> </summary>
 
 Selecting any node is as easy as selecting anything in Unreal Engine. Simply *left click* on the Node.<br>
 All Nodes can be Selected and Hovered. You can hover over the selected Node. Hovering over any Node will show a tooltip window with a short description of the Node.
@@ -781,7 +781,7 @@ In the screenshot below, you can see different Node types and their Details Pane
 
 ### Create Node
 <details>
-<summary> <b><i>Create Node</i> sub-section</b> </summary>
+<summary> <b><i>Create Node</i></b> </summary>
 
 There are two ways how to create a Node in the Graph, and those are:
 1. Right-click and select a node from Menu
@@ -793,7 +793,7 @@ In the end, Node creation is the same, there are just two ways how to get to it.
 
 ### Connect Nodes
 <details>
-<summary> <b><i>Connect Nodes</i> sub-section</b> </summary>
+<summary> <b><i>Connect Nodes</i></b> </summary>
 
 Once you have at least 2 Nodes in the Graph, you can connect them. Connection is automatically created if you create Nodes using edge release.
 
@@ -817,7 +817,7 @@ https://user-images.githubusercontent.com/37410226/233164775-1ffb632a-23d9-45a5-
 
 ### Make Graph
 <details>
-<summary> <b><i>Make Graph</i> sub-section</b> </summary>
+<summary> <b><i>Make Graph</i></b> </summary>
 
 Let's imagine a simple scenario:
 1. Player approaches NPC
@@ -855,7 +855,7 @@ There are currently two Graph functions available to buttons in the ribbon.
 
 ### Auto Arrange
 <details>
-<summary> <b><i>Auto Arrange</i> sub-section</b> </summary>
+<summary> <b><i>Auto Arrange</i></b> </summary>
 
 Auto Arrange helps with Nodes arrangement in the Dialogue Tree, rendering all Nodes in easier to read fashion.<br>
 ❗ This is currently **Alpha** version and may lead to crashing the Editor
@@ -867,7 +867,7 @@ As you can see, all Nodes are now easier to read. This function is using setting
 
 ### Graph Validation <a id="graph-validation"></a>
 <details>
-<summary> <b><i>Graph Validation</i> sub-section</b> </summary>
+<summary> <b><i>Graph Validation</i></b> </summary>
 
 Graph Validation is split into two parts:
 1. Asset Validation
@@ -885,7 +885,7 @@ https://user-images.githubusercontent.com/37410226/233425976-f55310b7-f303-4f54-
 
 #### Understand Graph Validation
 <details>
-<summary> <b><i>Understand Graph Validation</i> sub-section</b> </summary>
+<summary> <b><i>Understand Graph Validation</i></b> </summary>
 
 Graph Validation, either Graph or Asset Validation, have the same format:
 ```
@@ -915,7 +915,7 @@ Mountea Dialogue System is using one Data Table with two structures. The plugin 
 
 ### Data Table <a id="dialoguedatatable">
 <details>
-<summary> <b><i>Data Table</i> sub-section</b> </summary>
+<summary> <b><i>Data Table</i></b> </summary>
 
 Dialogue Data Table is located here: `/Plugins/MounteaDialogueSystem_Binaries/Content/Data/` and contains example data.<br>
 This Data Table is using `FDialogueRow` structure, which is C++ based. This structure consists of:
@@ -938,7 +938,7 @@ https://user-images.githubusercontent.com/37410226/233574255-5d1a8221-de00-4d67-
 
 ### Fill Data Table
 <details>
-<summary> <b><i>Data Table</i> sub-section</b> </summary>
+<summary> <b><i>Data Table</i></b> </summary>
 
 Once you have your [Data Table](#dialoguedatatable) created, you can start filling in the data.
 
@@ -950,7 +950,7 @@ If you don't understand how to fill Data Table, you can take a look at [Examples
 
 ### Use Dialogue Data
 <details>
-<summary> <b><i>Data Table</i> sub-section</b> </summary>
+<summary> <b><i>Data Table</i></b> </summary>
 
 Previous chapters explained how to make and fill Dialogue Data, now it's time to use that data in the Dialogue Tree.
 
@@ -971,7 +971,7 @@ As you can see, once Row is selected the **Preview** is updated. Not all Node Ty
 </details>
 
 ## Intro to Decorators <a id="decorators-intro"></a>
-This will be the most abstract and toughest part of the meal to diggest. I will try my best to explain how Decorators work and what they are used for, however, chances are I will fail. Don't feel bad if you don't get it for the first try, this is intermediate concept. And if you feel OK with this, you are amazing!
+This will be the most abstract and toughest part of the meal to digest. I will try my best to explain how Decorators work and what they are used for, however, chances are I will fail. Don't feel bad if you don't get it on the first try, this is an intermediate concept. And if you feel OK with this, you are amazing!
 
 Before we start, if you feel lost, just jump into our [Support Discord Channel](https://discord.gg/2vXWEEN) where I will help you with anything as best as I can.
 
@@ -979,17 +979,43 @@ Now, let's start with Decorators.
 
 ### What are Decorators
 <details>
-<summary> <b><i>What are Decorators</i> sub-section</b> </summary>
+<summary> <b><i>What are Decorators</i></b> </summary>
 
-Decorators are abstract concept, additional functionality and/or added logic to existing foundamentals. Those base building blocks are in this case the Dialogue Nodes.
+Decorators are an abstract concept, additional functionality and/or added logic to existing fundamentals. Those base building blocks are in this case the Dialogue Nodes.
 
-Decorators are, in this scope, triggerable objects, which can implement all kind of logic. Decorators come with specific set of functions, which are expanded below.
+Decorators are, in this scope, triggerable objects, which can implement all kinds of logic. Decorators come with a specific set of functions, which are expanded below.
 Function | Description
 -------------- | --------------
 `InitializeDecorator` | Sets World context and context which `IMounteaDialogueParticipantInterface` requests this Decorator
-`CleanupDecorator` | This function is called once Dialogue has finished and is responsible of undoing/cleaning up dialogue-only logic (enabling input, switching back to player camera etc.)
-`ValidateDecorator` | Works as safety measure to avoid calling broken Decorators with invalid references. If returns false, the provides error message to [Graph Validation](#graph-validation). Invalid decorators disabled whole Dialogue Tree!
-`EvaluateDecorator` | Blocks `CanStartNode` function of its Node. Provides a way to hide/show dynamically options to player or progress unique dialogue paths.
-`ExecuteDecorator` | This funtion actually does the stuff, switching cameras, requestion animations to play etc.
+`CleanupDecorator` | This function is called once Dialogue has finished and is responsible for undoing/cleaning up dialogue-only logic (enabling input, switching back to player camera etc.)
+`ValidateDecorator` | Works as a safety measure to avoid calling broken Decorators with invalid references. If returns false, the provides an error message to [Graph Validation](#graph-validation). Invalid decorators disabled the whole Dialogue Tree!
+`EvaluateDecorator` | Blocks `CanStartNode` function of its Node. Provides a way to hide/show options dynamically to the player or progress unique dialogue paths.
+`ExecuteDecorator` | This function actually does the stuff, switching cameras, requestion animations to play etc.
 
+Those functions provide a way to make Decorators to basically anything you like.
+</details>
+
+### How to add Decorators
+<details>
+<summary> <b><i>How to add Decorators</i></b> </summary>
+
+Adding decorators is super easy, but before we cover how to do it, let me explain how they behave, so you know how and in which order to add them. You can add Decorators to:
+1. Dialogue Tree
+2. Dialogue Node
+
+Decorators are executed in the order as the list shows, starting from **Dialogue Tree Decorators** first, then going to **Dialogue Node Decorators**. Decorators are loaded in the order they are added to the list of Decorators.
+
+And now how to add them.<br>
+The system is actually the same for both **Dialogue Tree Decorators** and **Dialogue Node Decorators**.
+
+1. Select either Graph or a Node
+2. In Details, open the `Mountea|Dialogue` category
+3. Click on `+` icon in `GraphDecorators` field
+4. Select the Decorator type you want to add
+5. Fill dialogue data where needed
+
+https://user-images.githubusercontent.com/37410226/233712873-86d10eed-6ba7-4135-a582-957cb1b1d2f3.mp4
+
+As you can see in the video above, adding Decorators cannot be easier. The same logic applies to changing Decorator Type or adding some more.<br>
+❗ Save the Dialogue Tree or `Validate Graph` after you add Decorators to see if they require any data that you missed to fill out.
 </details>
