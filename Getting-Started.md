@@ -1115,3 +1115,16 @@ flowchart TD;
 ```
 
 </details>
+
+## Node Types <a name="node-types"></a>
+<details open>
+<summary> <b><i>Node Types</i></b> </summary>
+
+Node Type | Node Description | Node Details
+-------------- | --------------  | --------------
+Start Node |  * This Node will be added to the Dialogue Graph automatically when Graph is created.<br>* This Node cannot be created manually.<br>* This Node cannot be deleted from Graph.<br>* Does not implement any logic, works as an Anchor starting point. | * Documentation
+Answer Node |  * This Node represents Player's answers.<br>* This Node requires Player's input to be started.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
+Complete Dialogue Node |  * This Node will complete Dialogue after Player's input.<br>* Indicates that Dialogue can be manually closed.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
+Lead Node |  * This Node represents NPC lines.<br>* This Node starts automatically upon reaching in the Dialogue Tree.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
+Return To Node |  * Provides ability to return from Dialogue Node to different one.<br>* Useful when dialogue branching disallows pin connections. | * Documentation<br>* Return Node Preview
+</details>
