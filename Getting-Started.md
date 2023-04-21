@@ -1056,3 +1056,59 @@ Question Mark | Opens decorator's documentation page | 🟩
 🟨 means customizable in [Editor Defaults](#nodes-settings), **Allow Native Decorator Edit** config.. If enabled, open IDE.
 </details>
 
+***
+# 9. Dialogue Flow <a name="dialogue-flow"></a>
+
+Dialogue Flow explains how the Dialogue works, how to Start the dialogue, and what actions are done covers briefly Node Types as well.
+
+## Flow
+<details>
+<summary> <b><i>Create Dialogue Tree</i></b> </summary>
+
+```mermaid
+flowchart TD;
+    A[Initialize Dialogue]-->A1[Failed];
+    A[Initialize Dialogue]-->A2[OK];
+    A2[OK]-->B[ManagerVerifyData];
+    B[Manager Verify Data]-->B1[OK];
+    B[Manager Verify Data]-->B2[Failed];
+    B1[OK]-->C1[Open Dialogue UI];
+    B1[OK]-->C2[Evaluate Nodes];
+    C2[Evaulate Nodes]-->C2_1[Evaluate Decorators];
+    C2_1[Evaluate Decorators]-->C2_2[Filter only Available Nodes];
+    C2_2[Filter only Available Nodes]-->D2[For Each];
+    D2[For Each Node]-->D1[Execute Decorators];
+    D1[Execute Decorators]-->E1[Finish Up Data];
+    E1[Finish Up Data]-->D2_1[Execute Node];
+    D2_1[Execute Node]-->I1{Requires Input?};
+    I1{Requires Input?}-->I1_1[Yes];
+    I1{Requires Input?}-->I1_2[No];
+    I1_2[No]-->F1[Start Dialogue Row Data];
+    I1_1[Yes]-->I1_2_1[Wait for Selection...];
+    I1_2_1[Wait for Selection]-->I1_2_1_1[Node Selected];
+    I1_2_1_1[Node Selected]-->F1[Start Dialogue Row Data];
+    F1[Start Dialogue Row Data]-->F2[Complete Dialogue Row Data];
+    F2[Complete Dialogue Row Data]-->F3{Is Last?};
+    F3{Is Last?}-->H1[Yes];
+    F3{Is Last?}-->H2[No];
+    H2[No]-->H2_1[Get Next Dialogue Row Data];
+    H2_1[Get Next Dialogue Row Data]-- Next Dialogue Row Data -->F1[Start Dialogue Row Data];
+    H1[Yes]-->H1_1[Complete Node];
+    H1_1[Complete Node]-->K1{Is Last?};
+    K1{Is Last?}-->K1_1[Yes];
+    K1{Is Last?}-->K1_2[No];
+    K1_1[Yes]-->L1[Complete Dialogue];
+    K1_2[No]-->D2[For Each Node];
+    L1[Complete Dialogue]-->L1_1[Close Dialogue UI];
+    L1[Complete Dialogue]-->L1_2[Cleanup Decorators];
+    L1[Complete Dialogue]-->L1_3[Save Traversed Path];
+    L1[Complete Dialogue]-->L1_4[Reset States];
+
+    style A1 stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    style B2 stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    style D2 stroke:#fff,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    style C2 stroke:#ffff00,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    style C2_1 stroke:#ffff00,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+```
+
+</details>
