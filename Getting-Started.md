@@ -1019,3 +1019,38 @@ https://user-images.githubusercontent.com/37410226/233712873-86d10eed-6ba7-4135-
 As you can see in the video above, adding Decorators cannot be easier. The same logic applies to changing Decorator Type or adding some more.<br>
 ❗ Save the Dialogue Tree or `Validate Graph` after you add Decorators to see if they require any data that you missed to fill out.
 </details>
+
+### Stock Decorators
+<details>
+<summary> <b><i>Stock Decorators</i></b> </summary>
+
+As you can see, there are some pre-made Decorators that come with the Mountea Dialogue System out of the box. Here is a simple list explaining what those are and what they do.
+
+Decorator | Type | Description | Allowed for Graph | Allowed for Node
+-------------- | -------------- | -------------- | -------------- | --------------
+BPD_AllowOnlyFirstTime | Blueprint | This Decorator does nothing else but enables the selected Dialogue Node to be executable for the first time, therefore making that Node executable only once. | 🟥 | 🟩
+BPD_Debug_SwitchColour | Blueprint | Debug only Decorator, updates UE Mannequin Albedo Colour to see who is currently an Active Participant. | 🟩 | 🟩
+BPD_SwitchCameras | Blueprint | Switches between the Player's and NPC's camera according to who is the Active Participant at the moment. | 🟩 | 🟩
+Override Dialogue Participants | C++ | Allows to specify what Actors should replace current Dialogue Participants. This allows adding another party to the Dialogue, for example, switch from NPC 1 to NPC 2. | 🟩 | 🟩
+Override Dialogue Row Data | C++ | Allows to specify different Dialogue Row Data for selected Node. Useful for switching dialogue lines for very unique situations. | 🟩 | 🟩
+Override Only First Time | C++ | Allows new Dialogue Data, but only for the first time Node is being executed. | 🟩 | 🟩
+Save Node as Stat Node | C++ | Saves Active Node as Start Node, so next time Dialogue starts, this Node will be where it will start from. | 🟥 | 🟩
+Swap Participants | C++ | Sets the Active Participant to be the one who is not Active. | 🟩 | 🟩
+Use Random Dialogue Row Data | C++ | Uses random Dialogue Row Data with optional Range. Useful for repeated actions, like greetings or farewells. | 🟩 | 🟩
+</details>
+
+### Decorator Controls
+<details>
+<summary> <b><i>Decorators Controls</i></b> </summary>
+
+Decorator controls are customized buttons for the Decorator entry. There are currently up to four controls.
+
+Control | Description | Visible for C++
+-------------- | --------------  | --------------
+Arrow | Currently allows deletion only | 🟩
+Magnifying Glass | Opens decorator's folder | 🟥
+Wrench | Opens decorator for edit | 🟨
+Question Mark | Opens decorator's documentation page | 🟩
+
+🟨 means customizable in [Editor Defaults](#dialogue-editor-defaults). If enabled, open IDE.
+</details>
