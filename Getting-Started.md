@@ -1065,6 +1065,8 @@ Dialogue Flow explains how the Dialogue works, how to Start the dialogue, and wh
 <details>
 <summary> <b><i>Create Dialogue Tree</i></b> </summary>
 
+Here is simplified flow of the Dialogue. Keep in mind that his flowchart is meant to roughly explain what happens and when rather than give you deep understanting of the code. 
+
 ```mermaid
 flowchart TD;
     A[Initialize Dialogue]-->A1[Failed];
@@ -1109,6 +1111,7 @@ flowchart TD;
     style D2 stroke:#fff,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
     style C2 stroke:#ffff00,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
     style C2_1 stroke:#ffff00,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    style L1_2 stroke:#ffff00,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
 ```
 
 </details>
