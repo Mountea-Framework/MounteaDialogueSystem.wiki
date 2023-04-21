@@ -958,8 +958,15 @@ You can simply follow the video. Only the following Node Types require Dialogue 
 * Lead Node
 * Complete Dialogue
 
+Select the Node and in the Details, select `Data Table` and find your Dialogue Data Table.<br>
+❗ In **5.1** and newer versions there is an Engine bug which breaks filtration, so you have to choose the correct Data Table
+
+Once you have selected the Data Table, `Row Name` become editable and shows a list of Rows in the selected `Data Table`. This list shows names as they are set in the Data Table.<br>
+❗ If you change the name of the Row, it will break all Dialogues, so be careful with renaming Rows after they are used
+
 https://user-images.githubusercontent.com/37410226/233580694-cd751e50-ca80-4c52-ba0e-0fbe57e5bdce.mp4
 
+As you can see, once Row is selected the **Preview** is updated. Not all Node Types have this Preview feature, but those who do will always show localized content of the selected Row. This is to make your life easier, as you don't need to open the Data Table and search for the row just to see what is inside.
 </details>
 
 ## Intro to Decorators <a id="decorators-intro"></a>
