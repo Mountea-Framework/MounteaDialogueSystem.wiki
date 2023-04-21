@@ -1065,7 +1065,7 @@ Dialogue Flow explains how the Dialogue works, how to Start the dialogue, and wh
 <details open>
 <summary> <b><i>Create Dialogue Tree</i></b> </summary>
 
-Here is simplified flow of the Dialogue. Keep in mind that his flowchart is meant to roughly explain what happens and when rather than give you deep understanting of the code. 
+Here is the simplified flow of the Dialogue. Keep in mind that his flowchart is meant to roughly explain what happens and when rather than give you deep understanding of the code. 
 
 ```mermaid
 flowchart TD;
@@ -1122,9 +1122,9 @@ flowchart TD;
 
 Node Type | Node Description | Node Details
 -------------- | --------------  | --------------
-Start Node |  * This Node will be added to the Dialogue Graph automatically when Graph is created.<br>* This Node cannot be created manually.<br>* This Node cannot be deleted from Graph.<br>* Does not implement any logic, works as an Anchor starting point. | * Documentation
-Answer Node |  * This Node represents Player's answers.<br>* This Node requires Player's input to be started.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
-Complete Dialogue Node |  * This Node will complete Dialogue after Player's input.<br>* Indicates that Dialogue can be manually closed.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
-Lead Node |  * This Node represents NPC lines.<br>* This Node starts automatically upon reaching in the Dialogue Tree.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
-Return To Node |  * Provides ability to return from Dialogue Node to different one.<br>* Useful when dialogue branching disallows pin connections. | * Documentation<br>* Return Node Preview
+Start Node |  * This Node will be added to the Dialogue Graph automatically when the Graph is created.<br>* This Node cannot be created manually.<br>* This Node cannot be deleted from Graph.<br>* Does not implement any logic, works as an Anchor starting point. | * Documentation
+Answer Node |  * This Node represents the Player's answers.<br>* This Node requires the Player's input to be started.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
+Complete Dialogue Node |  * This Node will complete Dialogue after the Player's input.<br>* Indicates that Dialogue can be manually closed.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
+Lead Node |  * This Node represents NPC lines.<br>* This Node starts automatically upon reaching the Dialogue Tree.<br>* Requires Dialogue Data Table to work properly. | * Documentation<br>* Dialogue Data<br> * Data Preview
+Return To Node |  * Provides the ability to return from Dialogue Node to a different one.<br>* Useful when dialogue branching disallows pin connections. | * Documentation<br>* Return Node Preview
 </details>
