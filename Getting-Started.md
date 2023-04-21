@@ -41,6 +41,7 @@
     1. [Flow Graph](#flow-graph)
     2. [Node Types](#node-types)
 9. [Fix Issues](#fixes)
+    1. [How to start dialogue](#howtostartdialogue)
 
 </details>
 
@@ -970,3 +971,25 @@ As you can see, once Row is selected the **Preview** is updated. Not all Node Ty
 </details>
 
 ## Intro to Decorators <a id="decorators-intro"></a>
+This will be the most abstract and toughest part of the meal to diggest. I will try my best to explain how Decorators work and what they are used for, however, chances are I will fail. Don't feel bad if you don't get it for the first try, this is intermediate concept. And if you feel OK with this, you are amazing!
+
+Before we start, if you feel lost, just jump into our [Support Discord Channel](https://discord.gg/2vXWEEN) where I will help you with anything as best as I can.
+
+Now, let's start with Decorators.
+
+### What are Decorators
+<details>
+<summary> <b><i>What are Decorators</i> sub-section</b> </summary>
+
+Decorators are abstract concept, additional functionality and/or added logic to existing foundamentals. Those base building blocks are in this case the Dialogue Nodes.
+
+Decorators are, in this scope, triggerable objects, which can implement all kind of logic. Decorators come with specific set of functions, which are expanded below.
+Function | Description
+-------------- | --------------
+`InitializeDecorator` | Sets World context and context which `IMounteaDialogueParticipantInterface` requests this Decorator
+`CleanupDecorator` | This function is called once Dialogue has finished and is responsible of undoing/cleaning up dialogue-only logic (enabling input, switching back to player camera etc.)
+`ValidateDecorator` | Works as safety measure to avoid calling broken Decorators with invalid references. If returns false, the provides error message to [Graph Validation](#graph-validation). Invalid decorators disabled whole Dialogue Tree!
+`EvaluateDecorator` | Blocks `CanStartNode` function of its Node. Provides a way to hide/show dynamically options to player or progress unique dialogue paths.
+`ExecuteDecorator` | This funtion actually does the stuff, switching cameras, requestion animations to play etc.
+
+</details>
