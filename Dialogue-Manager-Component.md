@@ -627,3 +627,74 @@ Returns the widget used to display the current dialogue.
 | meta=(Keywords="UI, Widget") | Provides additional metadata for the Blueprint editor. |
 
 </details>
+
+---
+
+## Dialogue Manager Flow
+
+A simplified graph showcasing how the Dialogue Manager process Dialogue Logic.
+
+### Binding
+
+```mermaid
+graph TD
+    BeginPlay -->|Initialize Bindings| InitializeBindings
+    InitializeBindings --> B[OnDialogueInitializedEvent_Internal]
+    InitializeBindings --> C[OnDialogueContextUpdatedEvent_Internal]
+    InitializeBindings --> D[OnDialogueUserInterfaceChangedEvent_Internal]
+    InitializeBindings --> E[OnDialogueStartedEvent_Internal]
+    InitializeBindings --> F[OnDialogueClosedEvent_Internal]
+    InitializeBindings --> G[OnDialogueNodeSelectedEvent_Internal]
+    InitializeBindings --> H[OnDialogueNodeStartedEvent_Internal]
+    InitializeBindings --> I[OnDialogueNodeFinishedEvent_Internal]
+    InitializeBindings --> J[OnDialogueRowStartedEvent_Internal]
+    InitializeBindings --> K[OnDialogueRowFinishedEvent_Internal]
+    InitializeBindings --> L[OnDialogueVoiceStartRequestEvent_Internal]
+    InitializeBindings --> M[OnDialogueVoiceSkipRequestEvent_Internal] 
+```
+
+### Begin Play
+
+```mermaid
+graph TD
+    BeginPlay --> SetDefaultState
+    SetDefaultState --> SetDialogueManagerState     
+```
+
+### Start Dialogue
+
+```mermaid
+graph TD
+    InitializeDialogue --> StartDialogue  
+    StartDialogue -.-> InvokeDialogueUI
+    StartDialogue --> ProcessNode
+    ProcessNode --> PrepareNode
+    PrepareNode --> StartExecuteDialogueRow
+    StartExecuteDialogueRow --> FinishedExecuteDialogueRow
+    StartExecuteDialogueRow -.-> |Update Dialogue Row UI| UpdateDialogueUI
+    FinishedExecuteDialogueRow --> Decide_LastRow{Is last Row?}
+    Decide_LastRow --> |No| NextDialogueRowDataRequested
+    Decide_LastRow --> |Yes| OnDialogueNodeFinishedEvent_Internal
+    NextDialogueRowDataRequested --> StartExecuteDialogueRow
+    
+    CallDialogueNodeSelected --> SetDialogueContext
+    CallDialogueNodeSelected --> OnDialogueNodeSelectedEvent_Internal
+
+    OnDialogueNodeFinishedEvent_Internal --> Decide_HasOtherNodes{Is Last Node?}
+
+    Decide_HasOtherNodes --> |No| Decide_DoesNextAutoStart{Does Next Node Auto Starts?}
+    Decide_HasOtherNodes --> |Yes| OnDialogueClosed
+
+    Decide_DoesNextAutoStart -.-> |Yes - Show Selectable Options| UpdateDialogueUI --> CallDialogueNodeSelected
+    Decide_DoesNextAutoStart --> |No| UpdateDialogueUI
+    
+    InvokeDialogueUI --> |CreateDialogueUI| UpdateDialogueUI
+    UpdateDialogueUI --> |string_command| ProcessDialogueUI
+    CloseDialogueUI --> |CloseDialogueUI| UpdateDialogueUI
+ 
+    OnDialogueClosed --> OnDialogueClosedEvent_Internal
+
+    OnDialogueClosedEvent_Internal -.-> CloseDialogueUI
+    OnDialogueNodeSelectedEvent_Internal --> StartExecuteDialogueRow
+    OnDialogueNodeStartedEvent_Internal --> ProcessNode    
+```
