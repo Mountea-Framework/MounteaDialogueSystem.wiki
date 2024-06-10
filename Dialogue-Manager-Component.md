@@ -9,9 +9,9 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 #### DialogueWidgetClass
 The widget class used for displaying the dialogue UI. Can be configured in project settings.
 
-| Type | TSubclassOf<UUserWidget> |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| TSubclassOf<UUserWidget> |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -22,9 +22,9 @@ The widget class used for displaying the dialogue UI. Can be configured in proje
 #### DefaultManagerState
 The default state of the dialogue manager, used to initialize the manager and as a fallback state once dialogue ends. 
 
-| Type | EDialogueManagerState |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| EDialogueManagerState |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -34,8 +34,9 @@ The default state of the dialogue manager, used to initialize the manager and as
 #### ManagerState
 The current state of the dialogue manager. Determines if the manager can start or close a dialogue.
 
-| Type | EDialogueManagerState |
-
+| Type | 
+|------| 
+| EDialogueManagerState |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -45,9 +46,9 @@ The current state of the dialogue manager. Determines if the manager can start o
 #### DialogueWidgetPtr
 A pointer to the currently active dialogue widget. Transient and used only at runtime.
 
-| Type | TObjectPtr<UUserWidget> |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| TObjectPtr<UUserWidget> |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -57,9 +58,9 @@ A pointer to the currently active dialogue widget. Transient and used only at ru
 #### DialogueContext
 Holds temporary data related to the current dialogue instance.
 
-| Type | TObjectPtr<UMounteaDialogueContext> |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| TObjectPtr<UMounteaDialogueContext> |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -68,9 +69,9 @@ Holds temporary data related to the current dialogue instance.
 #### ReplicatedDialogueContext
 A structure for replicating the dialogue context across the network.
 
-| Type | FMounteaDialogueContextReplicatedStruct |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| FMounteaDialogueContextReplicatedStruct |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -79,9 +80,9 @@ A structure for replicating the dialogue context across the network.
 #### TimerHandle_RowTimer
 Manages the timer for dialogue rows, ensuring they are processed correctly.
 
-| Type | FTimerHandle |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| FTimerHandle |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -91,9 +92,9 @@ Manages the timer for dialogue rows, ensuring they are processed correctly.
 #### bWasCursorVisible
 Saves the cursor visibility state when a dialogue starts, restoring it when the dialogue ends.
 
-| Type | uint8 |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| uint8 |
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -103,11 +104,12 @@ Saves the cursor visibility state when a dialogue starts, restoring it when the 
 #### DialogueContextReplicationKey
 A key used to manage replication of the dialogue context.
 
-| Type | int |
-|------|--------------------------|
-
+| Type | 
+|------| 
+| int |
 
 | Limitation | Explanation |
 |------------|-------------|
 | Transient | Not saved or loaded from disk. |
 | VisibleAnywhere | Read-only in the editor. |
+
