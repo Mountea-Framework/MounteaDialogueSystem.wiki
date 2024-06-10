@@ -11,6 +11,60 @@ This interface provides a comprehensive set of functions to handle dialogue proc
 
 ---
 
+## How to Use
+### C++
+To use the `IMounteaDialogueManagerInterface` in C++, follow these steps:
+
+#### Implementing the Interface
+Include the Interface Header:
+
+```
+#include "Interfaces/MounteaDialogueManagerInterface.h"
+```
+
+##### Inherit from the Interface:
+
+```
+class YourClass : public AActor, public IMounteaDialogueManagerInterface
+{
+    // Your class implementation
+};
+```
+
+##### Implement Required Functions:
+
+Implement all pure virtual functions defined in the interface.
+For example:
+
+```
+void YourClass::StartDialogue_Implementation()
+{
+    // Your implementation code
+}
+```
+
+### Calling Interface Methods
+#### Direct Calls:
+
+For methods with default implementations, you can call them directly:
+```
+YourClassInstance->StartDialogue();
+```
+
+#### Using Execute_ Prefix for BlueprintCallable Functions:
+
+For functions that are meant to be called from Blueprints and require BlueprintNativeEvent, use the Execute_ prefix:
+```
+IMounteaDialogueManagerInterface::Execute_CallDialogueNodeSelected(YourClassInstance, NodeGUID);
+```
+or
+```
+TScriptInterface<IMounteaDialogueManagerInterface> interface = YourClassInstance;
+interface->Execute_CallDialogueNodeSelected(YourClassInstance, NodeGUID);
+```
+
+---
+
 ## Variables
 
 - **FDialogueParticipants**
