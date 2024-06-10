@@ -638,7 +638,6 @@ A simplified graph showcasing how the Dialogue Manager process Dialogue Logic.
 
 ```mermaid
 graph TD
-    BeginPlay -->|Initialize Bindings| InitializeBindings
     InitializeBindings --> B[OnDialogueInitializedEvent_Internal]
     InitializeBindings --> C[OnDialogueContextUpdatedEvent_Internal]
     InitializeBindings --> D[OnDialogueUserInterfaceChangedEvent_Internal]
@@ -657,8 +656,8 @@ graph TD
 
 ```mermaid
 graph TD
-    BeginPlay --> SetDefaultState
-    SetDefaultState --> SetDialogueManagerState     
+    BeginPlay --> InitializeBindings 
+    BeginPlay --> SetDialogueManagerState
 ```
 
 ### Start Dialogue
