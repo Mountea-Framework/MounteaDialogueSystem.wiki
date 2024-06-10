@@ -66,14 +66,14 @@ This interface provides a comprehensive set of functions to handle dialogue proc
 
 ## Events
 
-| Name                                  | Description                                                              |
-|---------------------------------------|--------------------------------------------------------------------------|
-| **FDialogueInitialized**              | Event triggered when the dialogue is initialized.                        |
-| **FDialogueEvent**                    | General event for dialogue actions such as start or close.               |
-| **FDialogueContextUpdated**           | Event triggered when the dialogue context is updated.                    |
-| **FDialogueUserInterfaceChanged**     | Event triggered when the dialogue user interface changes.                |
-| **FDialogueNodeEvent**                | Event triggered when a dialogue node is interacted with.                 |
-| **FDialogueRowEvent**                 | Event triggered when a dialogue row is interacted with.                  |
-| **FDialogueFailed**                   | Event triggered when a dialogue action fails.                            |
-| **FDialogueManagerStateChanged**      | Event triggered when the dialogue manager state changes.                 |
-| **FDialogueVoiceEvent**               | Event triggered for dialogue voice actions.                              |
+| Name                                  | Inputs                                                  | Description                                                               |
+|---------------------------------------|---------------------------------------------------------|---------------------------------------------------------------------------|
+| **FDialogueInitialized**              | `UMounteaDialogueContext* Context`                      | Event triggered when the dialogue is initialized.                         |
+| **FDialogueEvent**                    | `UMounteaDialogueContext* Context`                      | General event for dialogue actions such as start or close.                |
+| **FDialogueContextUpdated**           | `UMounteaDialogueContext* Context`                      | Event triggered when the dialogue context is updated.                     |
+| **FDialogueUserInterfaceChanged**     | `TSubclassOf<UUserWidget> DialogueWidgetClass`, `UUserWidget* DialogueWidget` | Event triggered when the dialogue user interface changes. |
+| **FDialogueNodeEvent**                | `UMounteaDialogueContext* Context`                      | Event triggered when a dialogue node is interacted with.                  |
+| **FDialogueRowEvent**                 | `UMounteaDialogueContext* Context`                      | Event triggered when a dialogue row is interacted with.                   |
+| **FDialogueFailed**                   | `const FString& ErrorMessage`                           | Event triggered when a dialogue action fails.                             |
+| **FDialogueManagerStateChanged**      | `const EDialogueManagerState& NewState`                 | Event triggered when the dialogue manager state changes.                  |
+| **FDialogueVoiceEvent**               | `class USoundBase* NewDialogueVoice`                    | Event triggered for dialogue voice actions.                               |
