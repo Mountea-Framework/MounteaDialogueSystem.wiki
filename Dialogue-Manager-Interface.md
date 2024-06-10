@@ -18,13 +18,13 @@ To use the `IMounteaDialogueManagerInterface` in C++, follow these steps:
 #### Implementing the Interface
 Include the Interface Header:
 
-```
+```cpp
 #include "Interfaces/MounteaDialogueManagerInterface.h"
 ```
 
 ##### Inherit from the Interface:
 
-```
+```cpp
 class YourClass : public AActor, public IMounteaDialogueManagerInterface
 {
     // Your class implementation
@@ -36,7 +36,7 @@ class YourClass : public AActor, public IMounteaDialogueManagerInterface
 Implement all pure virtual functions defined in the interface.
 For example:
 
-```
+```cpp
 void YourClass::StartDialogue_Implementation()
 {
     // Your implementation code
@@ -47,18 +47,18 @@ void YourClass::StartDialogue_Implementation()
 #### Direct Calls:
 
 For methods with default implementations, you can call them directly:
-```
+```cpp
 YourClassInstance->StartDialogue();
 ```
 
 #### Using Execute_ Prefix for BlueprintCallable Functions:
 
 For functions that are meant to be called from Blueprints and require BlueprintNativeEvent, use the Execute_ prefix:
-```
+```cpp
 IMounteaDialogueManagerInterface::Execute_CallDialogueNodeSelected(YourClassInstance, NodeGUID);
 ```
 or
-```
+```cpp
 TScriptInterface<IMounteaDialogueManagerInterface> interface = YourClassInstance;
 interface->Execute_CallDialogueNodeSelected(YourClassInstance, NodeGUID);
 ```
