@@ -7,11 +7,11 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 ### Properties
 
 #### DialogueWidgetClass
+The widget class used for displaying the dialogue UI. Can be configured in project settings.
 
-|||
-|------|--------------------------|
 | Type | TSubclassOf<UUserWidget> |
-| Description | The widget class used for displaying the dialogue UI. Can be configured in project settings. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -20,11 +20,11 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 | MustImplement | Must implement `MounteaDialogueWBPInterface`. |
 
 #### DefaultManagerState
+The default state of the dialogue manager, used to initialize the manager and as a fallback state once dialogue ends. 
 
-|||
-|------|--------------------------|
 | Type | EDialogueManagerState |
-| Description | The default state of the dialogue manager, used to initialize the manager and as a fallback state once dialogue ends. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -32,11 +32,10 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 | EditAnywhere | Editable in the editor. |
 
 #### ManagerState
+The current state of the dialogue manager. Determines if the manager can start or close a dialogue.
 
-|||
-|------|--------------------------|
 | Type | EDialogueManagerState |
-| Description | The current state of the dialogue manager. Determines if the manager can start or close a dialogue. |
+
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -44,11 +43,11 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 | VisibleAnywhere | Read-only in the editor. |
 
 #### DialogueWidgetPtr
+A pointer to the currently active dialogue widget. Transient and used only at runtime.
 
-|||
-|------|--------------------------|
 | Type | TObjectPtr<UUserWidget> |
-| Description | A pointer to the currently active dialogue widget. Transient and used only at runtime. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -56,33 +55,33 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 | VisibleAnywhere | Read-only in the editor. |
 
 #### DialogueContext
+Holds temporary data related to the current dialogue instance.
 
-|||
-|------|--------------------------|
 | Type | TObjectPtr<UMounteaDialogueContext> |
-| Description | Holds temporary data related to the current dialogue instance. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
 | VisibleAnywhere | Read-only in the editor. |
 
 #### ReplicatedDialogueContext
+A structure for replicating the dialogue context across the network.
 
-|||
-|------|--------------------------|
 | Type | FMounteaDialogueContextReplicatedStruct |
-| Description | A structure for replicating the dialogue context across the network. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
 | None | None |
 
 #### TimerHandle_RowTimer
+Manages the timer for dialogue rows, ensuring they are processed correctly.
 
-|||
-|------|--------------------------|
 | Type | FTimerHandle |
-| Description | Manages the timer for dialogue rows, ensuring they are processed correctly. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -90,11 +89,11 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 | VisibleAnywhere | Read-only in the editor. |
 
 #### bWasCursorVisible
+Saves the cursor visibility state when a dialogue starts, restoring it when the dialogue ends.
 
-|||
-|------|--------------------------|
 | Type | uint8 |
-| Description | Saves the cursor visibility state when a dialogue starts, restoring it when the dialogue ends. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
@@ -102,11 +101,11 @@ The `UMounteaDialogueManager` is a component class designed to manage dialogues 
 | VisibleAnywhere | Read-only in the editor. |
 
 #### DialogueContextReplicationKey
+A key used to manage replication of the dialogue context.
 
-|||
-|------|--------------------------|
 | Type | int |
-| Description | A key used to manage replication of the dialogue context. |
+|------|--------------------------|
+
 
 | Limitation | Explanation |
 |------------|-------------|
