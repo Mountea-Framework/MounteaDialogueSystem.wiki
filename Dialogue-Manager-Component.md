@@ -634,66 +634,132 @@ Returns the widget used to display the current dialogue.
 
 A simplified graph showcasing how the Dialogue Manager process Dialogue Logic.
 
-### Binding
-
 ```mermaid
 graph TD
-    InitializeBindings --> B[OnDialogueInitializedEvent_Internal]
-    InitializeBindings --> C[OnDialogueContextUpdatedEvent_Internal]
-    InitializeBindings --> D[OnDialogueUserInterfaceChangedEvent_Internal]
-    InitializeBindings --> E[OnDialogueStartedEvent_Internal]
-    InitializeBindings --> F[OnDialogueClosedEvent_Internal]
-    InitializeBindings --> G[OnDialogueNodeSelectedEvent_Internal]
-    InitializeBindings --> H[OnDialogueNodeStartedEvent_Internal]
-    InitializeBindings --> I[OnDialogueNodeFinishedEvent_Internal]
-    InitializeBindings --> J[OnDialogueRowStartedEvent_Internal]
-    InitializeBindings --> K[OnDialogueRowFinishedEvent_Internal]
-    InitializeBindings --> L[OnDialogueVoiceStartRequestEvent_Internal]
-    InitializeBindings --> M[OnDialogueVoiceSkipRequestEvent_Internal] 
+
+subgraph Binding
+        A[InitializeBindings] --> B[OnDialogueInitializedEvent_Internal]
+        A --> C[OnDialogueContextUpdatedEvent_Internal]
+        A --> D[OnDialogueUserInterfaceChangedEvent_Internal]
+        A --> E[OnDialogueStartedEvent_Internal]
+        A --> F[OnDialogueClosedEvent_Internal]
+        A --> G[OnDialogueNodeSelectedEvent_Internal]
+        A --> H[OnDialogueNodeStartedEvent_Internal]
+        A --> I[OnDialogueNodeFinishedEvent_Internal]
+        A --> J[OnDialogueRowStartedEvent_Internal]
+        A --> K[OnDialogueRowFinishedEvent_Internal]
+        A --> L[OnDialogueVoiceStartRequestEvent_Internal]
+        A --> M[OnDialogueVoiceSkipRequestEvent_Internal] 
+    end
+
 ```
 
-### Begin Play
-
 ```mermaid
 graph TD
-    BeginPlay --> InitializeBindings 
-    BeginPlay --> SetDialogueManagerState
-```
-
-### Start Dialogue
-
-```mermaid
-graph TD
-    InitializeDialogue --> StartDialogue  
-    StartDialogue -.-> InvokeDialogueUI
-    StartDialogue --> ProcessNode
-    ProcessNode --> PrepareNode
-    PrepareNode --> StartExecuteDialogueRow
-    StartExecuteDialogueRow --> FinishedExecuteDialogueRow
-    StartExecuteDialogueRow -.-> |Update Dialogue Row UI| UpdateDialogueUI
-    FinishedExecuteDialogueRow --> Decide_LastRow{Is last Row?}
-    Decide_LastRow --> |No| NextDialogueRowDataRequested
-    Decide_LastRow --> |Yes| OnDialogueNodeFinishedEvent_Internal
-    NextDialogueRowDataRequested --> StartExecuteDialogueRow
     
-    CallDialogueNodeSelected --> SetDialogueContext
-    CallDialogueNodeSelected --> OnDialogueNodeSelectedEvent_Internal
+    subgraph Begin_Play
+        BeginPlay --> InitializeBindings
+        BeginPlay --> SetDialogueManagerState
+    end
 
-    OnDialogueNodeFinishedEvent_Internal --> Decide_HasOtherNodes{Is Last Node?}
+    subgraph Processing_Node
+        ProcessNode --> PrepareNode
 
-    Decide_HasOtherNodes --> |No| Decide_DoesNextAutoStart{Does Next Node Auto Starts?}
-    Decide_HasOtherNodes --> |Yes| OnDialogueClosed
+        PrepareNode --> StartExecuteDialogueRow
+    end
 
-    Decide_DoesNextAutoStart -.-> |Yes - Show Selectable Options| UpdateDialogueUI --> CallDialogueNodeSelected
-    Decide_DoesNextAutoStart --> |No| UpdateDialogueUI
-    
-    InvokeDialogueUI --> |CreateDialogueUI| UpdateDialogueUI
-    UpdateDialogueUI --> |string_command| ProcessDialogueUI
-    CloseDialogueUI --> |CloseDialogueUI| UpdateDialogueUI
- 
-    OnDialogueClosed --> OnDialogueClosedEvent_Internal
+    subgraph Dialogue_Node_Execution
+        StartExecuteDialogueRow --> FinishedExecuteDialogueRow
+        StartExecuteDialogueRow -.->|Update Dialogue Row UI| UpdateDialogueUI        
+        
+        CallDialogueNodeSelected --> SetDialogueContext
+        CallDialogueNodeSelected --> OnDialogueNodeSelectedEvent_Internal
 
-    OnDialogueClosedEvent_Internal -.-> CloseDialogueUI
-    OnDialogueNodeSelectedEvent_Internal --> StartExecuteDialogueRow
-    OnDialogueNodeStartedEvent_Internal --> ProcessNode    
+        SetDialogueContext --> NetPushDialogueContext
+
+        subgraph Dialogue_Rows_Execution
+            OnDialogueNodeFinishedEvent_Internal --> Decide_HasOtherNodes{Is Last Node?}
+            Decide_HasOtherNodes -->|No| Decide_DoesNextAutoStart{Does Next Node Auto Start?}
+            Decide_HasOtherNodes -->|Yes| OnDialogueClosed
+
+            Decide_DoesNextAutoStart -.->|Yes - Show Selectable Options| UpdateDialogueUI --> CallDialogueNodeSelected
+            Decide_DoesNextAutoStart -->|No| UpdateDialogueUI
+
+            FinishedExecuteDialogueRow --> Decide_FinishedAuthority{Has Authority?}
+            Decide_FinishedAuthority --> |No| FinishedExecuteDialogueRow_Server
+            Decide_FinishedAuthority --> |Yes| Decide_LastRow{Is last Row?}
+            FinishedExecuteDialogueRow_Server --> Decide_LastRow{Is last Row?}
+
+            Decide_LastRow -->|No| NextDialogueRowDataRequested
+            Decide_LastRow -->|Yes| OnDialogueNodeFinishedEvent_Internal
+            NextDialogueRowDataRequested --> StartExecuteDialogueRow
+        end
+    end
+     
+    subgraph Closed_Dialogue
+        OnDialogueClosed --> OnDialogueClosedEvent_Internal
+        OnDialogueClosedEvent_Internal -.-> CloseDialogueUI
+        OnDialogueNodeSelectedEvent_Internal --> StartExecuteDialogueRow
+        OnDialogueNodeStartedEvent_Internal --> ProcessNode
+    end
+
+    subgraph Delegates_Node_Selected
+        OnDialogueNodeSelectedEvent_Internal --> NetPushDialogueContext
+        OnDialogueNodeSelectedEvent_Internal --> UpdateDialogueUI
+        OnDialogueNodeSelectedEvent_Internal --> PrepareNode    
+    end
+
+    subgraph Delegates_Initialize        
+        OnDialogueInitializedEvent_Internal --> OnDialogueContextUpdatedEvent_Internal
+        OnDialogueInitializedEvent_Internal --> OnDialogueStartedEvent_Internal
+    end
+
+    subgraph Delegates_Flow
+        OnDialogueContextUpdatedEvent_Internal --> SetDialogueContext
+        OnDialogueUserInterfaceChangedEvent_Internal --> OnDialogueUserInterfaceChangedEvent        
+        OnDialogueNodeStartedEvent_Internal --> StartExecuteDialogueRow
+        OnDialogueNodeFinishedEvent_Internal --> OnDialogueClosed
+        OnDialogueRowStartedEvent_Internal --> OnDialogueVoiceStartRequest
+        OnDialogueRowFinishedEvent_Internal --> OnDialogueRowFinished
+        OnDialogueVoiceStartRequestEvent_Internal --> PlayParticipantVoice
+        OnDialogueVoiceSkipRequestEvent_Internal --> SkipParticipantVoice
+    end
+
+    subgraph Main_Flow
+        InitializeDialogue --> InitDialogueCheck{Has Authority}
+        InitDialogueCheck --> |Yes| StartDialogue
+        InitDialogueCheck --> |No| InitializeDialogue_Server
+        InitializeDialogue_Server --> StartDialogue
+        SetDialogueContext --> SetDialogueContext_Server
+
+        subgraph Starting_Dialogue
+            StartDialogue --> StartDialogueCheck{Has Authority}
+            StartDialogueCheck --> |Yes| SetDialogueManagerState
+            StartDialogueCheck --> |No| StartDialogue_Server
+            StartDialogue_Server --> SetDialogueManagerState
+            StartDialogue -.-> InvokeDialogueUI
+            StartDialogue --> ProcessNode
+            StartDialogue --> OnDialogueStartedEvent_Internal
+        end
+
+        subgraph Closing_Dialogue
+            CloseDialogue --> CloseDialogueCheck{Has Authority}
+            CloseDialogue --> CloseDialogueUI
+            CloseDialogueCheck --> |Yes| SetDialogueManagerState
+            CloseDialogueCheck --> |No| CloseDialogue_Server
+            CloseDialogue_Server --> SetDialogueManagerState
+            CloseDialogue --> OnDialogueClosedEvent_Internal
+        end
+        
+        subgraph Processsing_UI
+            InvokeDialogueUI --> InvokeDialogueUI_Client
+            UpdateDialogueUI --> UpdateDialogueUI_Client
+            CloseDialogueUI --> CloseDialogueUI_Client            
+            SetDialogueWidgetClass --> SetDialogueWidgetClass_Server            
+
+            InvokeDialogueUI_Client --> UpdateDialogueUI
+            CloseDialogueUI_Client --> UpdateDialogueUI
+            UpdateDialogueUI -->|string_command| ProcessDialogueUI
+        end
+    end
 ```
