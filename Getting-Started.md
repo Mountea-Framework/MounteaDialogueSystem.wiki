@@ -382,7 +382,7 @@ Default: 100
 Dialogue Manager Component is one of the major components, responsible for handling the Dialogue flow. This component implements `IMounteaDialogueManagerInterface`, which contains flow functions.<br>
 Dialogue Manager Component is an Actor Component, it has no transform and is attached directly to the Actor.
 
-❗ Dialogue Manager Component should be attached to **Player Controller**, as the Controller is responsible for handling the dialogues.
+❗ Dialogue Manager Component must be attached to **Player State**, as the Player State is responsible for handling the dialogues and replication.
 
 Dialogue Manager Component is blueprintable, which means, that you can create child Blueprint classes using this class. This is useful in cases when some specific logic is not implemented or new attributes are needed to better drive the dialogue flow.<br>
 For easier implementation, there is premade one Blueprint, in folder `/MounteaDialoguePlugin/Blueprints/Components`.
@@ -391,13 +391,13 @@ For easier implementation, there is premade one Blueprint, in folder `/MounteaDi
 <details>
 <summary> <b><i>Add Component</i></b> </summary>
 
-To add Dialogue Manager Component to any Actor (again, best is to add it to **Player Controller**), all you need to do is open the Actor and use the *Add Component* button, then search for `Mountea Dialogue Manager` and use whatever fits you the best.<br>
+To add Dialogue Manager Component to any Player State, all you need to do is open the Player State Blueprint and use the *Add Component* button, then search for `Mountea Dialogue Manager` and use whatever fits you the best.<br>
 ❗ BP version contains a predefined WBP class, otherwise has no extra settings.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/232316811-0550019a-163c-4ac0-bc4e-11cbe6245660.png">
 </p>
 
-This is all you need to do in order to enable the Player Controller side.
+This is all you need to do in order to enable the Player State side.
 </details>
 
 ## Setup Component <a id="setup-manager-component"></a>
