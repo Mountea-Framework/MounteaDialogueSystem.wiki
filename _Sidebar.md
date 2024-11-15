@@ -4,6 +4,7 @@
 * [Home](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki)
 * * [Roadmap](https://github.com/orgs/Mountea-Framework/projects/3)
 * * [Getting Started](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Getting-Started)
+* * [Dialogue Flow](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Dialogue-Flow)
 * * [Interfaces](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Interfaces)
 * * * [Dialogue Manager Interface](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Dialogue-Manager-Interface)
 * * * [Dialogue Participant Interface](https://github.com/Mountea-Framework/MounteaDialogueSystem/wiki/Dialogue-Participant-Interface)
