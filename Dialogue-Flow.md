@@ -1,4 +1,9 @@
-## Single-Player Scenario
+# How does Dialogue Flow
+In this chapter, I would like to describe how the dialogue works in high-level abstract detail. I will use two scenarios: the **Single-Player** and **Multi-Player** situations.
+
+Both scenarios use the same code and functions; the only differentiating factor is the server overhead. So diagram flows will showcase both scenarios we have established, however, the description of each step will be generic to fit both situations. With this information provided, let's take a look at the actual Dialogue Flow.
+
+### Single-Player Scenario
 
 ```mermaid
 sequenceDiagram
@@ -37,7 +42,7 @@ sequenceDiagram
 
 ---
 
-## Multi-Player Scenario
+### Multi-Player Scenario
 
 ```mermaid
 sequenceDiagram
