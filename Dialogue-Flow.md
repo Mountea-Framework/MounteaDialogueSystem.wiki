@@ -3,7 +3,28 @@ In this chapter, I would like to describe how the dialogue works in high-level a
 
 Both scenarios use the same code and functions; the only differentiating factor is the server overhead. So diagram flows will showcase both scenarios we have established, however, the description of each step will be generic to fit both situations. With this information provided, let's take a look at the actual Dialogue Flow.
 
-### Single-Player Scenario
+## Starting Dialogue
+Dialogues can be started using the `RequestStartDialogue` function, which is exposed to Blueprints using the `MounteaDialogueManagerStatics` library. This is the very beginning of the dialogue flow, where the Dialogue Manager is asked whether dialogue can even start. Multiple validations are processed for each step of the request. This process goes through the whole function to gather as much information as possible so the user is informed about all failed reasons at once.
+
+Some validation steps vary between Dialogue Manager types, but those are technical details which will be explained in different chapters.
+
+After all validations are passed, the evaluation returns whether any errors occurred. If so, the `OnDialogueFailed` event is triggered with gathered information from all failed steps. Otherwise `OnDialogueStartRequested` is triggered, marking a successful validation. No matter the Request result Manager's state is updated.
+
+### Set Manager State
+The `SetManagerState` function is responsible for updating the state of the dialogue manager and triggering necessary updates when the state changes. The state transition logic ensures that updates only occur when the new state differs from the current state. If the transition is valid, appropriate actions are performed based on the new state.
+
+- **New State Validation:** If the new state matches the current state, the update is aborted, and no further action is taken.
+- **State Update:** The state change is processed and validated. For server-authoritative systems, the state is updated directly and processed further.
+
+### Process State Updated
+This function processes the state update once it has been applied, ensuring the necessary actions are performed for the new state.
+
+- **Context Handling:** For the active state, if the dialogue context is not ready, the process is deferred until it becomes valid.
+- **State-Specific Actions:**
+- - *Disabled/Enabled:* Ensures the dialogue is closed.
+- - *Active:* Initiates the actual dialogue flow.
+
+## Single-Player Scenario
 
 ```mermaid
 sequenceDiagram
@@ -42,7 +63,7 @@ sequenceDiagram
 
 ---
 
-### Multi-Player Scenario
+## Multi-Player Scenario
 
 ```mermaid
 sequenceDiagram
