@@ -11,18 +11,21 @@ Some validation steps vary between Dialogue Manager types, but those are technic
 After all validations are passed, the evaluation returns whether any errors occurred. If so, the `OnDialogueFailed` event is triggered with gathered information from all failed steps. Otherwise `OnDialogueStartRequested` is triggered, marking a successful validation. No matter the Request result Manager's state is updated.
 
 ### Set Manager State
-The `SetManagerState` function is responsible for updating the state of the dialogue manager and triggering necessary updates when the state changes. The state transition logic ensures that updates only occur when the new state differs from the current state. If the transition is valid, appropriate actions are performed based on the new state.
+The `SetManagerState` function is called right after the `OnDialogueStartRequested` event. The state transition logic ensures that updates only occur when the new state differs from the current state. If the transition is valid, appropriate actions are performed based on the new state.
 
 - **New State Validation:** If the new state matches the current state, the update is aborted, and no further action is taken.
 - **State Update:** The state change is processed and validated. For server-authoritative systems, the state is updated directly and processed further.
 
 ### Process State Updated
-This function processes the state update once it has been applied, ensuring the necessary actions are performed for the new state.
+If the state is valid to be updated, this function handles what happens within the Manager.
 
 - **Context Handling:** For the active state, if the dialogue context is not ready, the process is deferred until it becomes valid.
 - **State-Specific Actions:**
 - - *Disabled/Enabled:* Ensures the dialogue is closed.
 - - *Active:* Initiates the actual dialogue flow.
+
+### Start Dialogue Preparation
+At this moment we know that dialogue is starting and some preparation must be set up. First, we start by requesting Dialogue UI to be created, be it `Player Space` or `World Space` UI.
 
 ## Single-Player Scenario
 
