@@ -25,7 +25,10 @@ If the state is valid to be updated, this function handles what happens within t
 - - *Active:* Initiates the actual dialogue flow.
 
 ### Start Dialogue Preparation
-At this moment we know that dialogue is starting and some preparation must be set up. First, we start by requesting Dialogue UI to be created, be it `Player Space` or `World Space` UI.
+At this moment we know that dialogue is starting and some preparation must be set up. First, we start by requesting Dialogue UI to be created, be it `Player Space` or `World Space` UI. If we don not have `Dialogue Context` yet, then we await a few frames, until it is created (this applies to Clients only!).
+
+#### Starting Participants
+During Starting of the Dialogue we need to setup Participants, so they know World context etc.
 
 ## Single-Player Scenario
 
